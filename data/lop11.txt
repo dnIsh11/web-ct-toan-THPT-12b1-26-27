@@ -1,0 +1,195 @@
+@lv1 TỔNG HỢP KIẾN THỨC ĐẠI SỐ VÀ GIẢI TÍCH LỚP 11
+{p} Theo chương trình SGK Kết nối tri thức với cuộc sống • Ký hiệu và công thức chuẩn LaTeX &e
+{p} Hướng dẫn chuyển nhanh mã LaTeX sang Equation chuẩn trong Word: &e
+{p} 1. Bôi đen đoạn mã LaTeX (bỏ dấu $ ở hai đầu nếu cần) hoặc nhấn tổ hợp phím Alt + = để mở khung Equation. &e
+{p} 2. Dán mã LaTeX vào khung Equation -> chọn tab Equation trên thanh công cụ -> chọn LaTeX -> nhấn Convert (Current - Linear/Professional). &e
+@lv2 CHƯƠNG I. HÀM SỐ LƯỢNG GIÁC VÀ PHƯƠNG TRÌNH LƯỢNG GIÁC
+@lv3 1. Lịch sử hình thành và phát triển
+{p} Lượng giác học khởi nguồn từ thiên văn học cổ đại Babylon và Hy Lạp vào khoảng thế kỷ II TCN, với nhà thiên văn Hipparchus (người được mệnh danh là cha đẻ của lượng giác) khi ông lập bảng dây cung đầu tiên để tính toán quỹ đạo các thiên thể. Đến thế kỷ V, nhà toán học Ấn Độ Aryabhata giới thiệu khái niệm nửa dây cung (tiền thân của hàm $\sin$). Vào thế kỷ XVIII, Leonhard Euler đã chuẩn hóa các ký hiệu $\sin x, \cos x, \tan x$, định nghĩa hàm lượng giác thông qua đường tròn đơn vị và gắn kết chúng với số phức qua công thức $e^{ix} = \cos x + i\sin x$. &e
+@/lv3
+@lv3 2. Các khái niệm cơ bản
+{p} Góc lượng giác: Cho hai tia $Ou, Ov$. Nếu tia $Om$ quay quanh gốc $O$ từ vị trí $Ou$ đến vị trí $Ov$ theo một chiều nhất định thì tạo ra một góc lượng giác, ký hiệu $(Ou, Ov)$. Quy ước chiều ngược kim đồng hồ là chiều dương, chiều cùng kim đồng hồ là chiều âm. &e
+{p} Đơn vị Radian: Trên đường tròn tùy ý, cung có độ dài bằng bán kính $R$ được gọi là cung có số đo $1\text{ rad}$. &e
+{p} Đường tròn lượng giác: Là đường tròn định hướng tâm $O(0;0)$, bán kính $R = 1$, lấy điểm $A(1;0)$ làm điểm gốc. &e
+{p} Giá trị lượng giác của góc $\alpha$: Với điểm $M(x_0; y_0)$ trên đường tròn lượng giác sao cho $(OA, OM) = \alpha$, ta định nghĩa: $\cos\alpha = x_0$, $\sin\alpha = y_0$, $\tan\alpha = \frac{\sin\alpha}{\cos\alpha}$ ($\alpha \neq \frac{\pi}{2} + k\pi$), $\cot\alpha = \frac{\cos\alpha}{\sin\alpha}$ ($\alpha \neq k\pi$, $k \in \mathbb{Z}$). &e
+{p} Hàm số lượng giác: Hàm $y = \sin x$ và $y = \cos x$ có tập xác định $\mathbb{R}$, tập giá trị $[-1; 1]$, tuần hoàn với chu kì $T = 2\pi$. Hàm $y = \tan x$ (TXĐ: $\mathbb{R} \setminus \{\frac{\pi}{2} + k\pi\}$) và $y = \cot x$ (TXĐ: $\mathbb{R} \setminus \{k\pi\}$) tuần hoàn với chu kì $T = \pi$. &e
+@/lv3
+@lv3 3. Hệ thống công thức trọng tâm
+{p} Bảng công thức Lượng giác & Phương trình lượng giác cơ bản ($k \in \mathbb{Z}$) &e
+{p} • Đổi đơn vị & Độ dài cung tròn: $180^\circ = \pi\text{ rad} \Rightarrow \alpha^\circ = \frac{\alpha\pi}{180}\text{ rad}$; $l = R|\alpha|$ ($\alpha$ tính bằng $\text{rad}$). &e
+{p} • Hệ thức cơ bản: $\sin^2\alpha + \cos^2\alpha = 1$; $\tan\alpha \cdot \cot\alpha = 1$; $1 + \tan^2\alpha = \frac{1}{\cos^2\alpha}$; $1 + \cot^2\alpha = \frac{1}{\sin^2\alpha}$. &e
+{p} • Công thức cộng: $\cos(a \pm b) = \cos a\cos b \mp \sin a\sin b$; $\sin(a \pm b) = \sin a\cos b \pm \cos a\sin b$; $\tan(a \pm b) = \frac{\tan a \pm \tan b}{1 \mp \tan a\tan b}$. &e
+{p} • Công thức nhân đôi: $\sin 2a = 2\sin a\cos a$; $\cos 2a = \cos^2 a - \sin^2 a = 2\cos^2 a - 1 = 1 - 2\sin^2 a$; $\tan 2a = \frac{2\tan a}{1 - \tan^2 a}$. &e
+{p} • Công thức hạ bậc: $\cos^2 a = \frac{1 + \cos 2a}{2}$; $\sin^2 a = \frac{1 - \cos 2a}{2}$; $\tan^2 a = \frac{1 - \cos 2a}{1 + \cos 2a}$. &e
+{p} • Biến đổi tích thành tổng: $\cos a\cos b = \frac{1}{2}[\cos(a-b) + \cos(a+b)]$; $\sin a\sin b = \frac{1}{2}[\cos(a-b) - \cos(a+b)]$; $\sin a\cos b = \frac{1}{2}[\sin(a-b) + \sin(a+b)]$. &e
+{p} • Biến đổi tổng thành tích: $\cos u + \cos v = 2\cos\frac{u+v}{2}\cos\frac{u-v}{2}$; $\cos u - \cos v = -2\sin\frac{u+v}{2}\sin\frac{u-v}{2}$; $\sin u \pm \sin v = 2\sin\frac{u\pm v}{2}\cos\frac{u\mp v}{2}$. &e
+{p} • Phương trình lượng giác cơ bản ($m \in [-1; 1]$): &e
+{p} - $\sin x = \sin\alpha \Leftrightarrow \left[\begin{array}{l} x = \alpha + k2\pi \\ x = \pi - \alpha + k2\pi \end{array}\right.$ &e
+{p} - $\cos x = \cos\alpha \Leftrightarrow x = \pm\alpha + k2\pi$ &e
+{p} - $\tan x = \tan\alpha \Leftrightarrow x = \alpha + k\pi$; $\quad \cot x = \cot\alpha \Leftrightarrow x = \alpha + k\pi$ &e
+@/lv3
+@/lv2
+@lv2 CHƯƠNG II. DÃY SỐ. CẤP SỐ CỘNG VÀ CẤP SỐ NHÂN
+@lv3 1. Lịch sử hình thành và phát triển
+{p} Các quy luật dãy số đã được người Ai Cập và Babylon nghiên cứu từ thiên niên kỷ II TCN qua các bài toán chia lúa mì (cấp số cộng) và bài toán nhân đôi hạt thóc trên bàn cờ vua (cấp số nhân). Giai thoại nổi tiếng gắn liền với nhà toán học Carl Friedrich Gauss: năm 1785, khi mới 8 tuổi, ông đã tìm ra công thức tính tổng các số nguyên từ $1$ đến $100$ chỉ trong vài giây bằng cách ghép cặp các số hạng đầu và cuối, đặt nền móng cho tư duy tổng cấp số cộng tổng quát. &e
+@/lv3
+@lv3 2. Các khái niệm cơ bản
+{p} Dãy số vô hạn & hữu hạn: Hàm số $u$ xác định trên tập số nguyên dương $\mathbb{N}^*$ được gọi là một dãy số vô hạn, ký hiệu $(u_n) = u_1, u_2, \dots, u_n, \dots$. Nếu xác định trên tập $\{1, 2, \dots, m\}$ thì gọi là dãy số hữu hạn. &e
+{p} Tính đơn điệu và bị chặn: Dãy $(u_n)$ tăng nếu $u_{n+1} > u_n$, giảm nếu $u_{n+1} < u_n$ với mọi $n \in \mathbb{N}^*$. Dãy bị chặn nếu tồn tại hai số $m, M$ sao cho $m \le u_n \le M, \forall n \in \mathbb{N}^*$. &e
+{p} Cấp số cộng (CSC): Là dãy số (hữu hạn hoặc vô hạn) trong đó kể từ số hạng thứ hai, mỗi số hạng đều bằng số hạng đứng ngay trước nó cộng với một số không đổi $d$ gọi là công sai. &e
+{p} Cấp số nhân (CSN): Là dãy số (hữu hạn hoặc vô hạn) trong đó kể từ số hạng thứ hai, mỗi số hạng đều bằng số hạng đứng ngay trước nó nhân với một số không đổi $q$ gọi là công bội. &e
+@/lv3
+@lv3 3. Hệ thống công thức trọng tâm
+{p} Công thức Cấp số cộng và Cấp số nhân ($n \in \mathbb{N}^*$) &e
+{p} • Cấp số cộng (công sai $d$): &e
+{p} - Định nghĩa: $u_{n+1} = u_n + d$ &e
+{p} - Số hạng tổng quát: $u_n = u_1 + (n - 1)d$ &e
+{p} - Tính chất ba số hạng liên tiếp: $u_k = \frac{u_{k-1} + u_{k+1}}{2}$ ($k \ge 2$) &e
+{p} - Tổng $n$ số hạng đầu: $S_n = \frac{n(u_1 + u_n)}{2} = \frac{n[2u_1 + (n - 1)d]}{2}$ &e
+{p} • Cấp số nhân (công bội $q$): &e
+{p} - Định nghĩa: $u_{n+1} = u_n \cdot q$ &e
+{p} - Số hạng tổng quát: $u_n = u_1 \cdot q^{n-1}$ &e
+{p} - Tính chất ba số hạng liên tiếp: $u_k^2 = u_{k-1} \cdot u_{k+1}$ ($k \ge 2$) &e
+{p} - Tổng $n$ số hạng đầu: $S_n = \frac{u_1(1 - q^n)}{1 - q}$ (với $q \neq 1$); nếu $q = 1$ thì $S_n = n \cdot u_1$ &e
+@/lv3
+@/lv2
+@lv2 CHƯƠNG III. CÁC SỐ ĐẶC TRƯNG ĐO XU THẾ TRUNG TÂM CỦA MẪU SỐ LIỆU GHÉP NHÓM
+@lv3 1. Lịch sử hình thành và phát triển
+{p} Thống kê mô tả phát triển mạnh từ thế kỷ XVII qua các công trình điều tra dân số và bảng tử vong của John Graunt và Edmond Halley tại Anh. Đến thế kỷ XIX, Adolphe Quetelet và Francis Galton đã chuẩn hóa việc phân tổ dữ liệu lớn thành các lớp (nhóm) và dùng các đại lượng như số trung bình, trung vị, tứ phân vị để mô tả đặc trưng của quần thể khi không thể xử lý từng giá trị rời rạc. &e
+@/lv3
+@lv3 2. Các khái niệm cơ bản
+{p} Mẫu số liệu ghép nhóm: Là mẫu số liệu cho dưới dạng bảng tần số của các nhóm số liệu, mỗi nhóm gồm các giá trị được ghép theo một tiêu chí xác định có dạng nửa khoảng $[a_i; a_{i+1})$ với độ dài nhóm $h = a_{i+1} - a_i$. &e
+{p} Giá trị đại diện: Giá trị đại diện của nhóm $[a_i; a_{i+1})$ là trung điểm $c_i = \frac{a_i + a_{i+1}}{2}$. &e
+{p} Các số đặc trưng đo xu thế trung tâm: Gồm số trung bình cộng ($\bar{x}$), trung vị ($M_e$), tứ phân vị ($Q_1, Q_2, Q_3$) và mốt ($M_o$) dùng để xác định vị trí trung tâm và mức độ tập trung của phân bố dữ liệu. &e
+@/lv3
+@lv3 3. Hệ thống công thức trọng tâm
+{p} Công thức tính các số đặc trưng mẫu số liệu ghép nhóm (cỡ mẫu $n = m_1 + m_2 + \dots + m_k$) &e
+{p} • Số trung bình cộng: $\bar{x} = \frac{m_1c_1 + m_2c_2 + \dots + m_kc_k}{n} = \frac{1}{n}\sum_{i=1}^{k} m_i c_i$ &e
+{p} • Trung vị $M_e$: Gọi $[a_p; a_{p+1})$ là nhóm đầu tiên có tần số tích lũy $cf_p \ge \frac{n}{2}$. Khi đó: &e
+{p} $M_e = a_p + \frac{\frac{n}{2} - cf_{p-1}}{m_p} \cdot (a_{p+1} - a_p)$ &e
+{p} • Tứ phân vị $Q_1, Q_2, Q_3$: &e
+{p} - $Q_2 = M_e$ &e
+{p} - $Q_1 = a_p + \frac{\frac{n}{4} - cf_{p-1}}{m_p} \cdot (a_{p+1} - a_p)$ (với $[a_p; a_{p+1})$ là nhóm đầu tiên có $cf_p \ge \frac{n}{4}$) &e
+{p} - $Q_3 = a_q + \frac{\frac{3n}{4} - cf_{q-1}}{m_q} \cdot (a_{q+1} - a_q)$ (với $[a_q; a_{q+1})$ là nhóm đầu tiên có $cf_q \ge \frac{3n}{4}$) &e
+{p} • Mốt $M_o$: Gọi $[a_j; a_{j+1})$ là nhóm có tần số $m_j$ lớn nhất. Khi đó: &e
+{p} $M_o = a_j + \frac{m_j - m_{j-1}}{(m_j - m_{j-1}) + (m_j - m_{j+1})} \cdot (a_{j+1} - a_j)$ (quy ước $m_0 = m_{k+1} = 0$) &e
+@/lv3
+@/lv2
+@lv2 CHƯƠNG IV. QUAN HỆ SONG SONG TRONG KHÔNG GIAN
+@lv3 1. Lịch sử hình thành và phát triển
+{p} Hình học không gian được hệ thống hóa lần đầu tiên trong các quyển XI, XII, XIII của bộ tác phẩm kinh điển Cơ sở (Elements) do nhà toán học Hy Lạp Euclid biên soạn vào khoảng năm 300 TCN. Sang thế kỷ XVII, Gérard Desargues và Gaspard Monge phát triển hình học xạ ảnh và hình học họa hình, đặt nền móng toán học cho phép chiếu song song và bản vẽ kỹ thuật ba chiều. &e
+@/lv3
+@lv3 2. Các khái niệm cơ bản
+{p} Điểm, đường thẳng và mặt phẳng: Mặt phẳng $(P)$ được xác định duy nhất bởi 3 điểm không thẳng hàng, hoặc 1 điểm và 1 đường thẳng không đi qua nó, hoặc 2 đường thẳng cắt nhau. &e
+{p} Vị trí tương đối của hai đường thẳng trong không gian: Có 4 trường hợp: trùng nhau, cắt nhau, song song (cùng nằm trong một mặt phẳng và không có điểm chung), và chéo nhau (không cùng nằm trong bất kỳ mặt phẳng nào). &e
+{p} Đường thẳng song song mặt phẳng & Hai mặt phẳng song song: Đường thẳng $d \parallel (P)$ nếu $d \cap (P) = \emptyset$. Hai mặt phẳng $(P) \parallel (Q)$ nếu $(P) \cap (Q) = \emptyset$. &e
+{p} Hình lăng trụ và hình hộp: Hình lăng trụ có hai đáy là hai đa giác bằng nhau nằm trên hai mặt phẳng song song, các cạnh bên song song và bằng nhau. Hình hộp là hình lăng trụ có đáy là hình bình hành. &e
+{p} Phép chiếu song song: Cho mặt phẳng $(P)$ và đường thẳng $\Delta$ cắt $(P)$. Phép đặt tương ứng mỗi điểm $M$ trong không gian với điểm $M' \in (P)$ sao cho $MM' \parallel \Delta$ (hoặc $M' \equiv M$) gọi là phép chiếu song song lên $(P)$ theo phương $\Delta$. &e
+@/lv3
+@lv3 3. Các định lý và hệ thức biểu diễn bằng ký hiệu
+{p} Tóm tắt các định lý quan hệ song song &e
+{p} • Giao tuyến của ba mặt phẳng: $\left\{\begin{array}{l} (P) \cap (Q) = a \\ (Q) \cap (R) = b \\ (R) \cap (P) = c \end{array}\right. \Rightarrow a, b, c$ đồng quy hoặc đôi một song song. &e
+{p} • Điều kiện đường thẳng song song mặt phẳng: $\left\{\begin{array}{l} d \not\subset (P) \\ d \parallel d' \subset (P) \end{array}\right. \Rightarrow d \parallel (P)$. &e
+{p} • Tính chất giao tuyến: $\left\{\begin{array}{l} d \parallel (P) \\ d \subset (Q) \\ (P) \cap (Q) = \Delta \end{array}\right. \Rightarrow \Delta \parallel d$. &e
+{p} • Điều kiện hai mặt phẳng song song: $\left\{\begin{array}{l} a, b \subset (P),\; a \cap b = \{I\} \\ a \parallel (Q),\; b \parallel (Q) \end{array}\right. \Rightarrow (P) \parallel (Q)$. &e
+{p} • Định lý Thales trong không gian: Ba mặt phẳng đôi một song song chắn trên hai cát tuyến bất kỳ những đoạn thẳng tương ứng tỉ lệ: $\frac{AB}{A'B'} = \frac{BC}{B'C'} = \frac{AC}{A'C'}$. &e
+@/lv3
+@/lv2
+@lv2 CHƯƠNG V. GIỚI HẠN. HÀM SỐ LIÊN TỤC
+@lv3 1. Lịch sử hình thành và phát triển
+{p} Ý tưởng về giới hạn xuất hiện từ thời cổ đại qua phương pháp vét cạn của Eudoxus và Archimedes để tính diện tích hình tròn. Tuy nhiên, phải đến đầu thế kỷ XIX, Augustin-Louis Cauchy (năm 1821) và Karl Weierstrass mới đưa ra định nghĩa chặt chẽ bằng ngôn ngữ $\varepsilon - \delta$, loại bỏ hoàn toàn các nghịch lý vô cùng bé và đặt nền móng vững chắc cho Giải tích hiện đại. &e
+@/lv3
+@lv3 2. Các khái niệm cơ bản
+{p} Giới hạn hữu hạn của dãy số: $\lim_{n \to +\infty} u_n = L$ nếu $|u_n - L|$ có thể nhỏ hơn một số dương bé tùy ý kể từ một số hạng nào đó trở đi. &e
+{p} Giới hạn của hàm số tại một điểm: Cho hàm số $y = f(x)$ xác định trên khoảng $K$ chứa $x_0$ (có thể trừ $x_0$). Ta nói $\lim_{x \to x_0} f(x) = L$ nếu với mọi dãy $(x_n)$ trong $K \setminus \{x_0\}$ mà $\lim x_n = x_0$ thì $\lim f(x_n) = L$. &e
+{p} Hàm số liên tục: Hàm số $y = f(x)$ liên tục tại điểm $x_0$ khi và chỉ khi $\lim_{x \to x_0} f(x) = f(x_0)$. &e
+@/lv3
+@lv3 3. Hệ thống công thức trọng tâm
+{p} Các giới hạn đặc biệt và định lý hàm số liên tục &e
+{p} • Giới hạn dãy số cơ bản: $\lim_{n \to +\infty} \frac{1}{n^k} = 0$ ($k \in \mathbb{N}^*$); $\lim_{n \to +\infty} q^n = 0$ ($|q| < 1$). &e
+{p} • Tổng cấp số nhân lùi vô hạn ($|q| < 1$): $S = u_1 + u_1q + u_1q^2 + \dots = \frac{u_1}{1 - q}$. &e
+{p} • Giới hạn một bên: $\lim_{x \to x_0} f(x) = L \Leftrightarrow \lim_{x \to x_0^+} f(x) = \lim_{x \to x_0^-} f(x) = L$. &e
+{p} • Quy tắc vô định thường gặp: $\frac{0}{0}$ (phân tích nhân tử hoặc nhân liên hợp), $\frac{\infty}{\infty}$ (chia tử và mẫu cho lũy thừa bậc cao nhất). &e
+{p} • Định lý giá trị trung gian: Nếu $y = f(x)$ liên tục trên $[a; b]$ và $f(a) \cdot f(b) < 0$ thì tồn tại ít nhất một điểm $c \in (a; b)$ sao cho $f(c) = 0$. &e
+@/lv3
+@/lv2
+@lv2 CHƯƠNG VI. HÀM SỐ MŨ VÀ HÀM SỐ LÔGARIT
+@lv3 1. Lịch sử hình thành và phát triển
+{p} Lôgarit được nhà toán học Scotland John Napier phát minh và công bố năm 1614 nhằm biến các phép nhân, chia số lớn trong thiên văn học và hàng hải thành các phép cộng, trừ đơn giản. Không lâu sau, Henry Briggs phát triển lôgarit thập phân cơ số $10$, và Leonhard Euler (thế kỷ XVIII) đã thiết lập mối quan hệ nghịch đảo giữa hàm số mũ $y = a^x$ và hàm số lôgarit $y = \log_a x$, đồng thời giới thiệu hằng số tự nhiên $e \approx 2,71828$. &e
+@/lv3
+@lv3 2. Các khái niệm cơ bản
+{p} Lũy thừa với số mũ thực: Mở rộng từ số mũ nguyên sang số mũ hữu tỉ $a^{\frac{m}{n}} = \sqrt[n]{a^m}$ ($a > 0$) và số mũ vô tỉ $\alpha$ thông qua giới hạn của dãy số hữu tỉ. &e
+{p} Lôgarit: Cho hai số thực dương $a, b$ với $a \neq 1$. Số thực $\alpha$ thỏa mãn $a^\alpha = b$ được gọi là lôgarit cơ số $a$ của $b$, ký hiệu $\alpha = \log_a b$. &e
+{p} Hàm số mũ và hàm số lôgarit: Hàm số mũ $y = a^x$ ($a > 0, a \neq 1$) có TXĐ $\mathbb{R}$, TGT $(0; +\infty)$. Hàm số lôgarit $y = \log_a x$ ($a > 0, a \neq 1$) có TXĐ $(0; +\infty)$, TGT $\mathbb{R}$. Cả hai đều đồng biến khi $a > 1$ và nghịch biến khi $0 < a < 1$. &e
+@/lv3
+@lv3 3. Hệ thống công thức trọng tâm
+{p} Công thức Lũy thừa, Lôgarit và Phương trình cơ bản ($a, b, c > 0; a, c \neq 1$) &e
+{p} • Quy tắc lũy thừa: $a^x \cdot a^y = a^{x+y}$; $\quad \frac{a^x}{a^y} = a^{x-y}$; $\quad (a^x)^y = a^{xy}$; $\quad (ab)^x = a^x b^x$. &e
+{p} • Định nghĩa & tính chất lôgarit: $a^{\log_a b} = b$; $\quad \log_a(a^\alpha) = \alpha$; $\quad \log_a 1 = 0$; $\quad \log_a a = 1$. &e
+{p} • Lôgarit của tích, thương, lũy thừa: $\log_a(bc) = \log_a b + \log_a c$; $\quad \log_a\left(\frac{b}{c}\right) = \log_a b - \log_a c$; $\quad \log_a(b^\alpha) = \alpha\log_a b$. &e
+{p} • Công thức đổi cơ số: $\log_a b = \frac{\log_c b}{\log_c a}$; $\quad \log_a b = \frac{1}{\log_b a}$ ($b \neq 1$); $\quad \log_{a^\alpha} b = \frac{1}{\alpha}\log_a b$ ($\alpha \neq 0$). &e
+{p} • Phương trình mũ & lôgarit cơ bản: $a^x = b \Leftrightarrow x = \log_a b$ ($b > 0$); $\quad \log_a x = b \Leftrightarrow x = a^b$. &e
+@/lv3
+@/lv2
+@lv2 CHƯƠNG VII. QUAN HỆ VUÔNG GÓC TRONG KHÔNG GIAN
+@lv3 1. Lịch sử hình thành và phát triển
+{p} Các khái niệm trực giao trong không gian ba chiều đã được ứng dụng từ thời cổ đại trong kiến trúc kim tự tháp Ai Cập và được Euclid chứng minh chặt chẽ trong bộ Cơ sở. Đến thế kỷ XIX, nhà toán học Đức Hermann Grassmann mở rộng tính chất vuông góc thành đại số ngoại và không gian tích trong tổng quát. &e
+@/lv3
+@lv3 2. Các khái niệm cơ bản
+{p} Góc giữa hai đường thẳng: Góc giữa hai đường thẳng $a$ và $b$ trong không gian là góc giữa hai đường thẳng $a'$ và $b'$ cùng đi qua một điểm $O$ và lần lượt song song (hoặc trùng) với $a$ và $b$, ký hiệu $(a, b) \in [0^\circ; 90^\circ]$. &e
+{p} Đường thẳng vuông góc với mặt phẳng: Đường thẳng $d \perp (P)$ nếu $d$ vuông góc với mọi đường thẳng nằm trong $(P)$. &e
+{p} Góc giữa đường thẳng và mặt phẳng: Nếu $d \not\perp (P)$ thì góc giữa $d$ và $(P)$ là góc giữa $d$ và hình chiếu vuông góc $d'$ của nó trên $(P)$. &e
+{p} Góc nhị diện: Là hình gồm hai nửa mặt phẳng có chung bờ $d$, ký hiệu $[P, d, Q]$. Góc phẳng nhị diện có số đo thuộc $[0^\circ; 180^\circ]$. &e
+{p} Khoảng cách trong không gian: Gồm khoảng cách từ điểm đến mặt phẳng $d(M, (P))$, khoảng cách giữa đường thẳng và mặt phẳng song song, và khoảng cách giữa hai đường thẳng chéo nhau (độ dài đoạn vuông góc chung). &e
+@/lv3
+@lv3 3. Hệ thống công thức tính thể tích & hệ thức vuông góc
+{p} Định lý vuông góc và Công thức Thể tích khối đa diện &e
+{p} • Điều kiện đường vuông góc mặt: $\left\{\begin{array}{l} d \perp a,\; d \perp b \\ a, b \subset (P),\; a \cap b = \{I\} \end{array}\right. \Rightarrow d \perp (P)$. &e
+{p} • Định lý ba đường vuông góc: Cho $a \subset (P)$ và $b \not\subset (P)$ ($b \not\perp (P)$) có hình chiếu vuông góc trên $(P)$ là $b'$. Khi đó: $a \perp b \Leftrightarrow a \perp b'$. &e
+{p} • Điều kiện hai mặt phẳng vuông góc: $\left\{\begin{array}{l} d \subset (P) \\ d \perp (Q) \end{array}\right. \Rightarrow (P) \perp (Q)$. &e
+{p} • Thể tích khối lăng trụ: $V = B \cdot h$ ($B$: diện tích đáy, $h$: chiều cao). &e
+{p} • Thể tích khối hộp chữ nhật: $V = a \cdot b \cdot c$; $\quad$ Thể tích khối lập phương: $V = a^3$. &e
+{p} • Thể tích khối chóp: $V = \frac{1}{3} B \cdot h$. &e
+{p} • Thể tích khối chóp cụt đều: $V = \frac{1}{3} h \left(B + \sqrt{BB'} + B'\right)$ ($B, B'$: diện tích hai đáy). &e
+@/lv3
+@/lv2
+@lv2 CHƯƠNG VIII. CÁC QUY TẮC TÍNH XÁC SUẤT
+@lv3 1. Lịch sử hình thành và phát triển
+{p} Lý thuyết xác suất hiện đại ra đời vào năm 1654 từ cuộc trao đổi thư từ nổi tiếng giữa hai nhà toán học Pháp Blaise Pascal và Pierre de Fermat nhằm giải quyết bài toán chia tiền cược trong trò chơi may rủi của hiệp sĩ De Méré. Đến năm 1933, nhà toán học Liên Xô Andrey Kolmogorov đã tiên đề hóa toàn bộ lý thuyết xác suất trên nền tảng lý thuyết độ đo. &e
+@/lv3
+@lv3 2. Các khái niệm cơ bản
+{p} Biến cố hợp và biến cố giao: Cho hai biến cố $A$ và $B$. Biến cố "$A$ hoặc $B$ xảy ra" gọi là biến cố hợp $A \cup B$. Biến cố "cả $A$ và $B$ đều xảy ra" gọi là biến cố giao $A \cap B$ (hay $AB$). &e
+{p} Biến cố xung khắc: $A$ và $B$ xung khắc nếu chúng không bao giờ cùng xảy ra trong một phép thử, tức là $A \cap B = \emptyset$. &e
+{p} Biến cố độc lập: $A$ và $B$ độc lập nếu việc xảy ra hay không xảy ra của biến cố này không làm ảnh hưởng tới xác suất xảy ra của biến cố kia. &e
+@/lv3
+@lv3 3. Hệ thống công thức trọng tâm
+{p} Các quy tắc tính xác suất &e
+{p} • Xác suất cổ điển & Biến cố đối: $P(A) = \frac{n(A)}{n(\Omega)}$; $\quad P(\bar{A}) = 1 - P(A)$. &e
+{p} • Quy tắc cộng xác suất tổng quát: $P(A \cup B) = P(A) + P(B) - P(A \cap B)$. &e
+{p} • Quy tắc cộng cho hai biến cố xung khắc ($A \cap B = \emptyset$): $P(A \cup B) = P(A) + P(B)$. &e
+{p} • Quy tắc nhân cho hai biến cố độc lập: $P(A \cap B) = P(A) \cdot P(B)$. &e
+@/lv3
+@/lv2
+@lv2 CHƯƠNG IX. ĐẠO HÀM
+@lv3 1. Lịch sử hình thành và phát triển
+{p} Phép tính vi phân và khái niệm đạo hàm được phát minh độc lập vào cuối thế kỷ XVII bởi Isaac Newton (thông qua bài toán vận tốc tức thời trong cơ học, gọi là phương pháp fluxion) và Gottfried Wilhelm Leibniz (thông qua bài toán tiếp tuyến của đường cong). Chính Leibniz là người sáng tạo ra ký hiệu vi phân chuẩn mực $\frac{dy}{dx}$, còn Joseph-Louis Lagrange sau này đưa ra ký hiệu $f'(x)$ phổ biến ngày nay. &e
+@/lv3
+@lv3 2. Các khái niệm cơ bản
+{p} Đạo hàm tại một điểm: Cho hàm số $y = f(x)$ xác định trên khoảng $(a; b)$ và $x_0 \in (a; b)$. Đạo hàm của $f(x)$ tại $x_0$ là giới hạn hữu hạn (nếu có): $f'(x_0) = \lim_{x \to x_0} \frac{f(x) - f(x_0)}{x - x_0} = \lim_{\Delta x \to 0} \frac{\Delta y}{\Delta x}$. &e
+{p} Ý nghĩa hình học: $f'(x_0)$ là hệ số góc của tiếp tuyến của đồ thị hàm số $y = f(x)$ tại tiếp điểm $M_0(x_0; f(x_0))$. &e
+{p} Ý nghĩa vật lý: Vận tốc tức thời của chuyển động có phương trình $s = s(t)$ tại thời điểm $t_0$ là $v(t_0) = s'(t_0)$; gia tốc tức thời là $a(t_0) = v'(t_0) = s''(t_0)$. &e
+{p} Đạo hàm cấp hai: Là đạo hàm của đạo hàm cấp một, ký hiệu $y'' = (y')'$ hoặc $f''(x) = [f'(x)]'$. &e
+@/lv3
+@lv3 3. Hệ thống công thức trọng tâm
+{p} Bảng công thức Đạo hàm và Phương trình tiếp tuyến &e
+{p} • Đạo hàm hàm sơ cấp cơ bản: &e
+{p} - $(C)' = 0$ ($C$ là hằng số); $\quad (x^n)' = n x^{n-1}$ ($n \in \mathbb{N}^*$); $\quad (\sqrt{x})' = \frac{1}{2\sqrt{x}}$ ($x > 0$) &e
+{p} - $(\sin x)' = \cos x$; $\quad (\cos x)' = -\sin x$; $\quad (\tan x)' = \frac{1}{\cos^2 x}$; $\quad (\cot x)' = -\frac{1}{\sin^2 x}$ &e
+{p} - $(e^x)' = e^x$; $\quad (a^x)' = a^x \ln a$; $\quad (\ln x)' = \frac{1}{x}$; $\quad (\log_a x)' = \frac{1}{x \ln a}$ &e
+{p} • Quy tắc tính đạo hàm ($u = u(x), v = v(x)$): &e
+{p} - $(u \pm v)' = u' \pm v'$; $\quad (ku)' = k u'$; $\quad (uv)' = u'v + uv'$; $\quad \left(\frac{u}{v}\right)' = \frac{u'v - uv'}{v^2}$ &e
+{p} • Đạo hàm hàm hợp $y = f(u(x))$: $y'_x = y'_u \cdot u'_x$ &e
+{p} • Phương trình tiếp tuyến của đồ thị $y = f(x)$ tại $M_0(x_0; y_0)$: $y - y_0 = f'(x_0)(x - x_0)$ &e
+@/lv3
+@/lv2
+@/lv1

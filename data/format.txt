@@ -1,14 +1,16 @@
-@lv1 Tiêu đề lớn 1
-@lv2 Tiêu đề nhỏ 1
-@lv3 Tiêu đề nhỏ hơn 1
+@lv1 tên Tiêu đề h1
+@lv2 tên Tiêu đề h2
+@lv3 tên Tiêu đề h3
 {p} đoạn văn bản 1 &e
 {p} đoạn văn bản 2 &e
 @/lv3
 {img} "hinhanh1" {left|center|right} &n tên ảnh
 {p} đoạn văn 3 &e
 @/lv2
-@lv2 Tiêu đề nhỏ 2
+@lv2 tên Tiêu đề h2
 ...
 @/lv1
-@lv1 Tiêu đề lớn 2
+@lv1 tên Tiêu đề h1
 ...
+
+

@@ -26,7 +26,8 @@ function parseParts(text,lv){
     let im;
     while ((im = Regex.exec(content)) !== null){
         if (im[1] !== undefined){
-            list.push({type:"section",level:lv,name:im[1],data:parseParts(im[2],lv+1)});
+            list.push({type:"section",level:lv,name:im[1],data:parseParts(im[2],lv+1),id:globalindex});
+            globalindex++;
         } else {
             if (im[3] !== undefined) list.push({type:"text",data:im[3]});
             if (im[4] !== undefined) list.push(parseImg(im[4]));
@@ -35,7 +36,9 @@ function parseParts(text,lv){
     return list;
 }
 
+let globalindex;
 function parseDocument(text) {
+    globalindex = 0
     return parseParts(text,1);
 }
 
@@ -64,7 +67,7 @@ function buildHtml(Doc){
             return (
                 `<section data-local-section-id="${index}">
                     <div class="heading-section heading-section-${part.level}">
-                        <h${part.level} id="${udlcase(part.name)}">${part.name}</h${part.level}>
+                        <h${part.level} id="${udlcase(part.name)}-lv${part.level}-${part.id}">${part.name}</h${part.level}>
                     </div>
                     ${buildHtml(part.data)}
                 </section>`
@@ -83,13 +86,13 @@ function buildTOCbox(Doc){
     .map((part,index) => {
         if (part.type === "section"){
             return (
-                `<li id="toc-${udlcase(part.name)}" class="vector-toc-list-item vector-toc-list-level-${part.level}">
-                    <a class="vector-toc-link" href="#${udlcase(part.name)}">
+                `<li id="toc-${udlcase(part.name)}-lv${part.level}-${index}" class="vector-toc-list-item vector-toc-list-level-${part.level}">
+                    <a class="vector-toc-link" href="#${udlcase(part.name)}-lv${part.level}-${part.id}">
                         <div class="vector-toc-text">
                             <span>${part.name}</span>
                         </div>
                     </a>
-                    <ul id="toc-${udlcase(part.name)}-sublist" class="vector-toc-list">${buildTOCbox(part.data)}</ul>
+                    <ul id="toc-${udlcase(part.name)}-lv${part.level}-${index}-sublist" class="vector-toc-list">${buildTOCbox(part.data)}</ul>
                 </li>`
             );
         }
@@ -118,7 +121,7 @@ function renderToBody(text, id, sidebox_id) {
     }
 }
 
-async function loadAndRender(url,content_body_id,content_vector_box_id='') {
+export async function loadAndRender(url,content_body_id,content_vector_box_id='') {
     const res = await fetch(url);
     if (!res.ok) throw new Error(`Không tải được file: ${url}`);
     renderToBody(await res.text(),content_body_id,content_vector_box_id);

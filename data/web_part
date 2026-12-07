@@ -1,0 +1,308 @@
+
+
+        <aside class="sidebar">
+            <h2>Mục lục</h2>
+            <div class="sidebox sticky">
+<div class="header-linkbox-buttons">
+    <button class="selectbutton selectbutton-onActive-true" id="daiso">Đại số</button>
+    <button class="selectbutton selectbutton-onActive-false" id="hinhhoc">Hình học</button>
+</div>
+<nav class="linkcontainer">
+    <ul class="container-show-true" id="ldaiso"><li id="toc-Hướng_Dẫn_Toàn_Diện_Về_Lập_Trình_Web_Hiện_Đại-lv1-0" class="vector-toc-list-item vector-toc-list-level-1">
+                    <a class="vector-toc-link" href="#Hướng_Dẫn_Toàn_Diện_Về_Lập_Trình_Web_Hiện_Đại-lv1-0">
+                        <div class="vector-toc-text">
+                            <span>Hướng Dẫn Toàn Diện Về Lập Trình Web Hiện Đại</span>
+                        </div>
+                    </a>
+                    <ul id="toc-Hướng_Dẫn_Toàn_Diện_Về_Lập_Trình_Web_Hiện_Đại-lv1-0-sublist" class="vector-toc-list"><li id="toc-Tổng_Quan_Về_Phát_Triển_Front-End-lv2-0" class="vector-toc-list-item vector-toc-list-level-2">
+                    <a class="vector-toc-link" href="#Tổng_Quan_Về_Phát_Triển_Front-End-lv2-0">
+                        <div class="vector-toc-text">
+                            <span>Tổng Quan Về Phát Triển Front-End</span>
+                        </div>
+                    </a>
+                    <ul id="toc-Tổng_Quan_Về_Phát_Triển_Front-End-lv2-0-sublist" class="vector-toc-list"><li id="toc-Ngôn_Ngữ_Đánh_Dấu_HTML5-lv3-0" class="vector-toc-list-item vector-toc-list-level-3">
+                    <a class="vector-toc-link" href="#Ngôn_Ngữ_Đánh_Dấu_HTML5-lv3-0">
+                        <div class="vector-toc-text">
+                            <span>Ngôn Ngữ Đánh Dấu HTML5</span>
+                        </div>
+                    </a>
+                    <ul id="toc-Ngôn_Ngữ_Đánh_Dấu_HTML5-lv3-0-sublist" class="vector-toc-list">
+</ul>
+                </li>
+
+
+<li id="toc-Trang_Trí_Với_CSS3_Và_Tailwind_CSS-lv3-3" class="vector-toc-list-item vector-toc-list-level-3">
+                    <a class="vector-toc-link" href="#Trang_Trí_Với_CSS3_Và_Tailwind_CSS-lv3-3">
+                        <div class="vector-toc-text">
+                            <span>Trang Trí Với CSS3 Và Tailwind CSS</span>
+                        </div>
+                    </a>
+                    <ul id="toc-Trang_Trí_Với_CSS3_Và_Tailwind_CSS-lv3-3-sublist" class="vector-toc-list">
+</ul>
+                </li>
+
+</ul>
+                </li>
+<li id="toc-Ngôn_Ngữ_Lập_Trình_JavaScript_Và_Ecosystem-lv2-1" class="vector-toc-list-item vector-toc-list-level-2">
+                    <a class="vector-toc-link" href="#Ngôn_Ngữ_Lập_Trình_JavaScript_Và_Ecosystem-lv2-1">
+                        <div class="vector-toc-text">
+                            <span>Ngôn Ngữ Lập Trình JavaScript Và Ecosystem</span>
+                        </div>
+                    </a>
+                    <ul id="toc-Ngôn_Ngữ_Lập_Trình_JavaScript_Và_Ecosystem-lv2-1-sublist" class="vector-toc-list"><li id="toc-JavaScript_ES6+-lv3-0" class="vector-toc-list-item vector-toc-list-level-3">
+                    <a class="vector-toc-link" href="#JavaScript_ES6+-lv3-0">
+                        <div class="vector-toc-text">
+                            <span>JavaScript ES6+</span>
+                        </div>
+                    </a>
+                    <ul id="toc-JavaScript_ES6+-lv3-0-sublist" class="vector-toc-list">
+</ul>
+                </li>
+<li id="toc-Các_Framework_Front-End_Phổ_Biến-lv3-1" class="vector-toc-list-item vector-toc-list-level-3">
+                    <a class="vector-toc-link" href="#Các_Framework_Front-End_Phổ_Biến-lv3-1">
+                        <div class="vector-toc-text">
+                            <span>Các Framework Front-End Phổ Biến</span>
+                        </div>
+                    </a>
+                    <ul id="toc-Các_Framework_Front-End_Phổ_Biến-lv3-1-sublist" class="vector-toc-list">
+</ul>
+                </li>
+
+</ul>
+                </li></ul>
+                </li>
+<li id="toc-Kiến_Trúc_Back-End_Và_Cơ_Sở_Dữ_Liệu-lv1-1" class="vector-toc-list-item vector-toc-list-level-1">
+                    <a class="vector-toc-link" href="#Kiến_Trúc_Back-End_Và_Cơ_Sở_Dữ_Liệu-lv1-1">
+                        <div class="vector-toc-text">
+                            <span>Kiến Trúc Back-End Và Cơ Sở Dữ Liệu</span>
+                        </div>
+                    </a>
+                    <ul id="toc-Kiến_Trúc_Back-End_Và_Cơ_Sở_Dữ_Liệu-lv1-1-sublist" class="vector-toc-list"><li id="toc-Xây_Dựng_Web_API_Với_Node.js-lv2-0" class="vector-toc-list-item vector-toc-list-level-2">
+                    <a class="vector-toc-link" href="#Xây_Dựng_Web_API_Với_Node.js-lv2-0">
+                        <div class="vector-toc-text">
+                            <span>Xây Dựng Web API Với Node.js</span>
+                        </div>
+                    </a>
+                    <ul id="toc-Xây_Dựng_Web_API_Với_Node.js-lv2-0-sublist" class="vector-toc-list"><li id="toc-Tổng_Quan_Về_Node.js_Runtime-lv3-0" class="vector-toc-list-item vector-toc-list-level-3">
+                    <a class="vector-toc-link" href="#Tổng_Quan_Về_Node.js_Runtime-lv3-0">
+                        <div class="vector-toc-text">
+                            <span>Tổng Quan Về Node.js Runtime</span>
+                        </div>
+                    </a>
+                    <ul id="toc-Tổng_Quan_Về_Node.js_Runtime-lv3-0-sublist" class="vector-toc-list">
+</ul>
+                </li>
+
+</ul>
+                </li>
+<li id="toc-Lựa_Chọn_Cơ_Sở_Dữ_Liệu-lv2-1" class="vector-toc-list-item vector-toc-list-level-2">
+                    <a class="vector-toc-link" href="#Lựa_Chọn_Cơ_Sở_Dữ_Liệu-lv2-1">
+                        <div class="vector-toc-text">
+                            <span>Lựa Chọn Cơ Sở Dữ Liệu</span>
+                        </div>
+                    </a>
+                    <ul id="toc-Lựa_Chọn_Cơ_Sở_Dữ_Liệu-lv2-1-sublist" class="vector-toc-list"><li id="toc-Cơ_Sở_Dữ_Liệu_Quan_Hệ_(Relational_DB)-lv3-0" class="vector-toc-list-item vector-toc-list-level-3">
+                    <a class="vector-toc-link" href="#Cơ_Sở_Dữ_Liệu_Quan_Hệ_(Relational_DB)-lv3-0">
+                        <div class="vector-toc-text">
+                            <span>Cơ Sở Dữ Liệu Quan Hệ (Relational DB)</span>
+                        </div>
+                    </a>
+                    <ul id="toc-Cơ_Sở_Dữ_Liệu_Quan_Hệ_(Relational_DB)-lv3-0-sublist" class="vector-toc-list">
+</ul>
+                </li>
+<li id="toc-Cơ_Sở_Dữ_Liệu_NoSQL-lv3-1" class="vector-toc-list-item vector-toc-list-level-3">
+                    <a class="vector-toc-link" href="#Cơ_Sở_Dữ_Liệu_NoSQL-lv3-1">
+                        <div class="vector-toc-text">
+                            <span>Cơ Sở Dữ Liệu NoSQL</span>
+                        </div>
+                    </a>
+                    <ul id="toc-Cơ_Sở_Dữ_Liệu_NoSQL-lv3-1-sublist" class="vector-toc-list">
+</ul>
+                </li>
+
+</ul>
+                </li></ul>
+                </li>
+<li id="toc-Quy_Trình_Triển_Khai_Và_DevOps-lv1-2" class="vector-toc-list-item vector-toc-list-level-1">
+                    <a class="vector-toc-link" href="#Quy_Trình_Triển_Khai_Và_DevOps-lv1-2">
+                        <div class="vector-toc-text">
+                            <span>Quy Trình Triển Khai Và DevOps</span>
+                        </div>
+                    </a>
+                    <ul id="toc-Quy_Trình_Triển_Khai_Và_DevOps-lv1-2-sublist" class="vector-toc-list"><li id="toc-Quản_Lý_Mã_Nguồn_Và_CI/CD-lv2-0" class="vector-toc-list-item vector-toc-list-level-2">
+                    <a class="vector-toc-link" href="#Quản_Lý_Mã_Nguồn_Và_CI/CD-lv2-0">
+                        <div class="vector-toc-text">
+                            <span>Quản Lý Mã Nguồn Và CI/CD</span>
+                        </div>
+                    </a>
+                    <ul id="toc-Quản_Lý_Mã_Nguồn_Và_CI/CD-lv2-0-sublist" class="vector-toc-list"><li id="toc-Git_Và_GitFlow-lv3-0" class="vector-toc-list-item vector-toc-list-level-3">
+                    <a class="vector-toc-link" href="#Git_Và_GitFlow-lv3-0">
+                        <div class="vector-toc-text">
+                            <span>Git Và GitFlow</span>
+                        </div>
+                    </a>
+                    <ul id="toc-Git_Và_GitFlow-lv3-0-sublist" class="vector-toc-list">
+</ul>
+                </li>
+<li id="toc-Tự_Động_Hóa_Với_CI/CD_Pipeline-lv3-1" class="vector-toc-list-item vector-toc-list-level-3">
+                    <a class="vector-toc-link" href="#Tự_Động_Hóa_Với_CI/CD_Pipeline-lv3-1">
+                        <div class="vector-toc-text">
+                            <span>Tự Động Hóa Với CI/CD Pipeline</span>
+                        </div>
+                    </a>
+                    <ul id="toc-Tự_Động_Hóa_Với_CI/CD_Pipeline-lv3-1-sublist" class="vector-toc-list">
+</ul>
+                </li>
+
+</ul>
+                </li></ul>
+                </li></ul>
+    <ul class="container-show-false" id="lhinhhoc"></ul>
+</nav>
+</div>
+        </aside>
+
+        <main class="m-content">
+            <h1 class="maintitle">Lớp 10</h1>
+            <p class="tagline">Từ Bách khoa Toán THPT, nơi tổng hợp chương trình Toán phổ thông</p>
+
+            <div class="page_container">
+                <div class="vector-content">
+                    <div class="body"><section data-local-section-id="0">
+                    <div class="heading-section heading-section-1">
+                        <h1 id="Hướng_Dẫn_Toàn_Diện_Về_Lập_Trình_Web_Hiện_Đại-lv1-0">Hướng Dẫn Toàn Diện Về Lập Trình Web Hiện Đại</h1>
+                    </div>
+                    <section data-local-section-id="0">
+                    <div class="heading-section heading-section-2">
+                        <h2 id="Tổng_Quan_Về_Phát_Triển_Front-End-lv2-0">Tổng Quan Về Phát Triển Front-End</h2>
+                    </div>
+                    <section data-local-section-id="0">
+                    <div class="heading-section heading-section-3">
+                        <h3 id="Ngôn_Ngữ_Đánh_Dấu_HTML5-lv3-0">Ngôn Ngữ Đánh Dấu HTML5</h3>
+                    </div>
+                    <p> HTML5 là nền tảng cốt lõi của mọi trang web hiện đại. Nó định hình cấu trúc và nội dung hiển thị trên trình duyệt. </p>
+<p> Việc sử dụng đúng các thẻ semantic như header, nav, article, và footer giúp tối ưu hóa SEO và tăng khả năng truy cập cho người dùng. </p>
+                </section>
+<figure class="figImg">
+        <img src="/assets/emergency-image-on-failedLoading.jpg" style="display:block" onerror="this.onerror=null; this.src='/assets/emergency-image-on-failedLoading.jpg';">
+        <figcaption> Sơ đồ cấu trúc Semantic trong HTML5 </figcaption>
+    </figure>
+<p> Qua sơ đồ trên, ta thấy việc phân chia bố cục rõ ràng giúp trình duyệt và các công cụ tìm kiếm dễ dàng hiểu được ngữ cảnh của trang web hơn. </p>
+<section data-local-section-id="3">
+                    <div class="heading-section heading-section-3">
+                        <h3 id="Trang_Trí_Với_CSS3_Và_Tailwind_CSS-lv3-3">Trang Trí Với CSS3 Và Tailwind CSS</h3>
+                    </div>
+                    <p> CSS3 mang lại khả năng tùy biến giao diện mạnh mẽ với Flexbox và Grid System. </p>
+<p> Ngày nay, các framework như Tailwind CSS đang trở nên phổ biến nhờ phương pháp Utility-First, giúp tăng tốc độ phát triển giao diện đáng kể. </p>
+                </section>
+<figure class="figImg">
+        <img src="/assets/emergency-image-on-failedLoading.jpg" style="float:left" onerror="this.onerror=null; this.src='/assets/emergency-image-on-failedLoading.jpg';">
+        <figcaption> Giao diện Responsive trên nhiều thiết bị </figcaption>
+    </figure>
+<p> Khả năng tương thích trên nhiều màn hình thiết bị khác nhau là tiêu chuẩn bắt buộc cho mọi ứng dụng web hiện đại. </p>
+                </section>
+<section data-local-section-id="1">
+                    <div class="heading-section heading-section-2">
+                        <h2 id="Ngôn_Ngữ_Lập_Trình_JavaScript_Và_Ecosystem-lv2-1">Ngôn Ngữ Lập Trình JavaScript Và Ecosystem</h2>
+                    </div>
+                    <section data-local-section-id="0">
+                    <div class="heading-section heading-section-3">
+                        <h3 id="JavaScript_ES6+-lv3-0">JavaScript ES6+</h3>
+                    </div>
+                    <p> JavaScript đã phát triển vượt bậc kể từ phiên bản ES6 với nhiều tính năng mới như Arrow Functions, Promises, và Async/Await. </p>
+<p> Quản lý bất đồng bộ trở nên dễ dàng và rõ ràng hơn, giảm thiểu tình trạng Callback Hell trong các ứng dụng phức tạp. </p>
+                </section>
+<section data-local-section-id="1">
+                    <div class="heading-section heading-section-3">
+                        <h3 id="Các_Framework_Front-End_Phổ_Biến-lv3-1">Các Framework Front-End Phổ Biến</h3>
+                    </div>
+                    <p> React, Vue.js và Angular là ba trụ cột chính trong việc xây dựng Single Page Applications (SPA). </p>
+<p> React nổi bật với cơ chế Virtual DOM và hệ sinh thái Hooks linh hoạt, giúp quản lý state hiệu quả. </p>
+                </section>
+<figure class="figImg">
+        <img src="/assets/emergency-image-on-failedLoading.jpg" style="float:right" onerror="this.onerror=null; this.src='/assets/emergency-image-on-failedLoading.jpg';">
+        <figcaption> Biểu đồ so sánh hiệu năng các Framework JS </figcaption>
+    </figure>
+<p> Lựa chọn framework phù hợp phụ thuộc vào quy mô dự án và năng lực của đội ngũ phát triển. </p>
+                </section>
+                </section>
+<section data-local-section-id="1">
+                    <div class="heading-section heading-section-1">
+                        <h1 id="Kiến_Trúc_Back-End_Và_Cơ_Sở_Dữ_Liệu-lv1-1">Kiến Trúc Back-End Và Cơ Sở Dữ Liệu</h1>
+                    </div>
+                    <section data-local-section-id="0">
+                    <div class="heading-section heading-section-2">
+                        <h2 id="Xây_Dựng_Web_API_Với_Node.js-lv2-0">Xây Dựng Web API Với Node.js</h2>
+                    </div>
+                    <section data-local-section-id="0">
+                    <div class="heading-section heading-section-3">
+                        <h3 id="Tổng_Quan_Về_Node.js_Runtime-lv3-0">Tổng Quan Về Node.js Runtime</h3>
+                    </div>
+                    <p> Node.js cho phép chạy JavaScript ở phía server dựa trên V8 Engine của Google Chrome. </p>
+<p> Kiến trúc Event-driven và Non-blocking I/O giúp Node.js xử lý hàng nghìn kết nối đồng thời với hiệu năng cao. </p>
+                </section>
+<figure class="figImg">
+        <img src="/assets/emergency-image-on-failedLoading.jpg" style="display:block" onerror="this.onerror=null; this.src='/assets/emergency-image-on-failedLoading.jpg';">
+        <figcaption> Cơ chế hoạt động của Event Loop trong Node.js </figcaption>
+    </figure>
+<p> Việc hiểu rõ Event Loop là chìa khóa để tối ưu hóa tốc độ xử lý của các ứng dụng Node.js. </p>
+                </section>
+<section data-local-section-id="1">
+                    <div class="heading-section heading-section-2">
+                        <h2 id="Lựa_Chọn_Cơ_Sở_Dữ_Liệu-lv2-1">Lựa Chọn Cơ Sở Dữ Liệu</h2>
+                    </div>
+                    <section data-local-section-id="0">
+                    <div class="heading-section heading-section-3">
+                        <h3 id="Cơ_Sở_Dữ_Liệu_Quan_Hệ_(Relational_DB)-lv3-0">Cơ Sở Dữ Liệu Quan Hệ (Relational DB)</h3>
+                    </div>
+                    <p> PostgreSQL và MySQL vẫn là sự lựa chọn hàng đầu cho các ứng dụng đòi hỏi tính toàn vẹn dữ liệu cao với chuẩn ACID. </p>
+<p> Thiết kế lược đồ bảng (Schema) và đánh chỉ mục (Index) hợp lý sẽ tối ưu hóa tốc độ truy vấn đáng kể. </p>
+                </section>
+<section data-local-section-id="1">
+                    <div class="heading-section heading-section-3">
+                        <h3 id="Cơ_Sở_Dữ_Liệu_NoSQL-lv3-1">Cơ Sở Dữ Liệu NoSQL</h3>
+                    </div>
+                    <p> MongoDB và Redis đại diện cho giải pháp lưu trữ dữ liệu phi cấu trúc và lưu trữ dữ liệu dạng Key-Value trong bộ nhớ tạm (Cache). </p>
+<p> NoSQL mang lại khả năng mở rộng hàng ngang (Horizontal Scaling) linh hoạt cho các ứng dụng Big Data. </p>
+                </section>
+<figure class="figImg">
+        <img src="/assets/emergency-image-on-failedLoading.jpg" style="display:block" onerror="this.onerror=null; this.src='/assets/emergency-image-on-failedLoading.jpg';">
+        <figcaption> Mô hình kết hợp SQL và NoSQL trong hệ thống lớn </figcaption>
+    </figure>
+<p> Việc kết hợp cả SQL và NoSQL trong một kiến trúc microservices giúp tối ưu hóa điểm mạnh của từng loại cơ sở dữ liệu. </p>
+                </section>
+                </section>
+<section data-local-section-id="2">
+                    <div class="heading-section heading-section-1">
+                        <h1 id="Quy_Trình_Triển_Khai_Và_DevOps-lv1-2">Quy Trình Triển Khai Và DevOps</h1>
+                    </div>
+                    <section data-local-section-id="0">
+                    <div class="heading-section heading-section-2">
+                        <h2 id="Quản_Lý_Mã_Nguồn_Và_CI/CD-lv2-0">Quản Lý Mã Nguồn Và CI/CD</h2>
+                    </div>
+                    <section data-local-section-id="0">
+                    <div class="heading-section heading-section-3">
+                        <h3 id="Git_Và_GitFlow-lv3-0">Git Và GitFlow</h3>
+                    </div>
+                    <p> Git là hệ thống quản lý phiên bản phân tán không thể thiếu trong quy trình làm việc của mọi nhóm phát triển phần mềm. </p>
+<p> Mô hình GitFlow giúp phân chia rõ ràng các nhánh feature, develop, release và hotfix. </p>
+                </section>
+<section data-local-section-id="1">
+                    <div class="heading-section heading-section-3">
+                        <h3 id="Tự_Động_Hóa_Với_CI/CD_Pipeline-lv3-1">Tự Động Hóa Với CI/CD Pipeline</h3>
+                    </div>
+                    <p> GitHub Actions và GitLab CI giúp tự động hóa quá trình kiểm thử (Automated Testing) và triển khai (Deployment). </p>
+<p> Mọi thay đổi mã nguồn được kiểm tra kỹ lưỡng trước khi đưa lên môi trường Production, giảm thiểu rủi ro lỗi hệ thống. </p>
+                </section>
+<figure class="figImg">
+        <img src="/assets/emergency-image-on-failedLoading.jpg" style="float:right" onerror="this.onerror=null; this.src='/assets/emergency-image-on-failedLoading.jpg';">
+        <figcaption> Quy trình hoạt động của một CI/CD Pipeline </figcaption>
+    </figure>
+<p> Việc thiết lập CI/CD hoàn chỉnh giúp rút ngắn thời gian phát hành sản phẩm và nâng cao chất lượng mã nguồn. </p>
+                </section>
+                </section></div>
+                </div>
+            </div>
+        </main>
+
+    

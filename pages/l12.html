@@ -1,11 +1,19 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
-    <script src="/scripts/init.js"></script>
-    <title>Lớp 12</title>
+    <title>Lớp 12 – Bách khoa Toán THPT</title>
+    <script type="module">
+        import { render_content_pages } from '/scripts/init.js';
+        render_content_pages('Toán Lớp 12', '/data/lop12.txt');
+    </script>
 </head>
 <body>
-    <div id="topbox"></div>
-    <script src="/scripts/index.js"></script>
+<header></header>
+    <div class="layout">
+        <aside class="sidebar"></aside>
+        <main class="m-content"></main>
+    </div>
+
+    <footer class="site-footer"></footer>
 </body>
 </html>

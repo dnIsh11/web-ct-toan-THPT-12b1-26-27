@@ -2,13 +2,15 @@
 <html lang="vi">
 <head>
     <title>Lớp 12 – Bách khoa Toán THPT</title>
+    <link rel="stylesheet" href="/styles/main.css">
     <script type="module">
         import { render_content_pages } from '/scripts/init.js';
         render_content_pages('Toán Lớp 12', '/data/lop12.txt');
     </script>
 </head>
 <body>
-<header></header>
+    <div id="loading-screen"><div class="spinner"></div></div>
+    <header></header>
     <div class="layout">
         <aside class="sidebar"></aside>
         <main class="m-content"></main>

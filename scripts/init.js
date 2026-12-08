@@ -15,30 +15,46 @@ mathJaxScript.async = true;
 document.head.appendChild(mathJaxScript);
 
 export function standard_render(){
-    const htmldata = 
+    // ô tìm kiếm
+    const htmlblock = document.querySelector('header');
+    const FOOTER = document.querySelector('.site-footer');
+    const HEAD = document.querySelector('head');
+
+
+    htmlblock.innerHTML = 
 `
 <a class="site-logo" href="/index.html">
-    <span class="logo-mark" aria-hidden="true">π</span>
-    <span class="logo-text">
-        <strong>WEB TỔNG HỢP CT TOÁN THPT</strong>
-        <small>Bách khoa toàn thư Toán học phổ thông</small>
-    </span>
+<span class="logo-mark" aria-hidden="true">π</span>
+<span class="logo-text">
+<strong>WEB TỔNG HỢP CT TOÁN THPT</strong>
+<small>Bách khoa toàn thư Toán học phổ thông</small>
+</span>
 </a>
-<nav id="topbox">
-    <a href='/index.html'>
-    <button>Trang chủ</button>
-    </a>
-    <a href='/pages/l10.html'>
-        <button>Lớp 10</button>
-    </a>
-    <a href='/pages/l11.html'>
-        <button>Lớp 11</button>
-    </a>
-    <a href='/pages/l12.html'>
-        <button>Lớp 12</button>
-    </a>
+<nav class="topbox">
+<a href='/index.html'>
+<button>Trang chủ</button>
+</a>
+<a href='/pages/l10.html'>
+<button>Lớp 10</button>
+</a>
+<a href='/pages/l11.html'>
+<button>Lớp 11</button>
+</a>
+<a href='/pages/l12.html'>
+<button>Lớp 12</button>
+</a>
 </nav>
+<form class="site-search">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" aria-hidden="true">
+        <circle cx="10.5" cy="10.5" r="6.5"></circle>
+        <line x1="15.5" y1="15.5" x2="21" y2="21"></line>
+    </svg>
+    <input type="search" name="q" placeholder="Tìm kiếm" autocomplete="off">
+</form>
 `;
+
+
     const header =
 `
 <meta charset="UTF-8">
@@ -46,20 +62,15 @@ export function standard_render(){
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="/styles/main.css">
 `;
-    const footer = 
+
+
+    FOOTER.innerHTML = 
 `
 <h4>Nhóm trại giáo dưỡng</h4>
 <p>Toán học toàn diện - bách khoa toán học THPT</p>
 `;
 
-    const htmlblock = document.querySelector('header');
-    htmlblock.innerHTML = htmldata;
-    
-    const FOOTER = document.querySelector('.site-footer');
-    const HEAD = document.querySelector('head');
-    FOOTER.innerHTML = footer;
     HEAD.insertAdjacentHTML("beforeend",header);
 }
 
@@ -113,3 +124,10 @@ export async function render_content_pages(html_name, data_path){
     
 }
 
+window.addEventListener('load', () => {
+  const loader = document.getElementById('loading-screen');
+  loader.style.opacity = '0';
+  setTimeout(() => {
+    loader.style.display = 'none';
+  }, 300);
+});

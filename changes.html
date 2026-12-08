@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Web tổng hợp chương trình Toán THPT: kiến thức Toán lớp 10, 11, 12 theo chương trình GDPT 2018.">
+    <title>Trang chủ – Bách khoa Toán THPT</title>
+    <!-- main.css do init.js (standard_render) nạp; changes.js dựng header/footer và ô tìm kiếm -->
+     <link rel="stylesheet" href="/styles/main1.css">
+    <script type="module" src="/scripts/changes.js"></script>
+        <script type="module">
+        import { standard_render } from '/scripts/init.js';
+        standard_render();
+    </script>
+</head>
+<body>
+    <header class="site-header"></header>
+
+    <div class="layout">
+        <main class="m-content">
+            <!-- Khung giới thiệu -->
+            <section aria-labelledby="trang-chu">
+                <h1 class="maintitle" id="trang-chu">Trang chủ</h1>
+                <p class="tagline">Từ Bách khoa Toán THPT, nơi tổng hợp chương trình Toán phổ thông</p>
+                <p class="lead">
+                    <b>Web tổng hợp chương trình Toán THPT</b> là nơi hệ thống hoá kiến thức Toán học
+                    phổ thông theo từng khối lớp, trình bày dưới dạng các mục từ có định nghĩa,
+                    định lí và ví dụ.
+                </p>
+            </section>
+
+            <!-- Ba hộp khối lớp -->
+            <div class="page_container">
+                <div class="vector-content">
+                    <div class="head"></div>
+                    <div class="main-body">
+                        <section aria-label="Chọn khối lớp">
+                            <div class="box-section">
+                                <div class="main-box" id="l10-main-box-container" style="order:0">
+                                    <div class="main-box-head">
+                                        <h3 class="main-box-title"><a href="/pages/l10.html">Lớp 10</a></h3>
+                                    </div>
+                                    <div class="main-box-body">
+                                        <p>Mệnh đề và tập hợp, bất phương trình bậc nhất hai ẩn, hệ thức lượng trong tam giác, vectơ, hàm số bậc hai, thống kê và xác suất.</p>
+                                    </div>
+                                </div>
+                                <div class="main-box" id="l11-main-box-container" style="order:1">
+                                    <div class="main-box-head">
+                                        <h3 class="main-box-title"><a href="/pages/l11.html">Lớp 11</a></h3>
+                                    </div>
+                                    <div class="main-box-body">
+                                        <p>Hàm số lượng giác, dãy số, giới hạn, hàm số liên tục, đạo hàm, quan hệ song song và quan hệ vuông góc trong không gian.</p>
+                                    </div>
+                                </div>
+                                <div class="main-box" id="l12-main-box-container" style="order:2">
+                                    <div class="main-box-head">
+                                        <h3 class="main-box-title"><a href="/pages/l12.html">Lớp 12</a></h3>
+                                    </div>
+                                    <div class="main-box-body">
+                                        <p>Ứng dụng đạo hàm, nguyên hàm và tích phân, phương pháp toạ độ trong không gian, xác suất có điều kiện.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                    <div class="footer"></div>
+                </div>
+            </div>
+
+            <!-- Hộp "Về chúng tôi" -->
+            <section aria-labelledby="ve-chung-toi">
+                <h2 id="ve-chung-toi"><a href="/pages/about.html">Về chúng tôi</a></h2>
+                <p>Nhóm biên soạn Web tổng hợp chương trình Toán THPT.</p>
+            </section>
+        </main>
+    </div>
+
+    <footer class="site-footer"></footer>
+</body>
+</html>

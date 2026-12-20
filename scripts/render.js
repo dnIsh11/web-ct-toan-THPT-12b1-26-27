@@ -58,7 +58,7 @@ function buildTOCbox(Doc){
                 `<li id="toc-${udlcase(part.name)}-lv${part.level}-${part.id}" class="vector-toc-list-item vector-toc-list-level-${part.level}" data-level="${part.level}">
                     <a class="vector-toc-link" href="#${udlcase(part.name)}-lv${part.level}-${part.id}">
                         <div class="vector-toc-text">
-                            <span>${part.name}</span>
+                            <span><p>${part.name}</p></span>
                         </div>
                     </a>
                     <ul id="toc-${udlcase(part.name)}-lv${part.level}-${part.id}-sublist" class="vector-toc-list">${buildTOCbox(part.data)}</ul>

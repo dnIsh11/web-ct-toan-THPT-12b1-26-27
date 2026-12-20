@@ -1,0 +1,62 @@
+@lv1 1. Tổng quan về website
+{p} Toán học toàn diện là website tổng hợp kiến thức trọng tâm và công thức Toán học bậc THPT (lớp 10, 11, 12), bám sát bộ sách giáo khoa Kết nối tri thức với cuộc sống theo chương trình GDPT 2018. Website được xây dựng như một thư viện Toán phổ thông, giúp người học tra cứu nhanh công thức mình đang cần thay vì phải lật tìm rời rạc trong sách vở. &e
+@/lv1
+
+@lv1 2. Mục đích và đối tượng sử dụng
+{p} Mục đích: hỗ trợ học tập và tra cứu nhanh kiến thức, công thức Toán; cung cấp nguồn tư liệu ôn tập có hệ thống cho các kỳ kiểm tra định kỳ và kỳ thi Tốt nghiệp THPT. &e
+{p} Đối tượng: học sinh THPT (đặc biệt khối 10, 11, 12 đang học bộ sách Kết nối tri thức với cuộc sống), giáo viên bộ môn Toán và phụ huynh muốn hỗ trợ con em tự học. &e
+@/lv1
+
+@lv1 3. Cấu trúc website
+{p} Website gồm 5 trang chính, liên kết với nhau qua thanh menu ngang. &e
+{p} Trang chủ: giới thiệu tổng quan, thanh tìm kiếm nhanh và lối tắt đến ba khối lớp. &e
+{p} Toán Lớp 10, Lớp 11, Lớp 12: mỗi lớp chia thành hai phần Đại số và Hình học, trong đó nội dung được tổ chức theo từng chương, kèm bảng công thức, điều kiện áp dụng và ví dụ minh họa. &e
+{p} Giới thiệu: mục tiêu của dự án và thông tin về các thành viên thực hiện. &e
+@/lv1
+
+@lv1 4. Điểm nổi bật và chức năng
+{p} Bám sát cấu trúc chương mục, ký hiệu và thuật ngữ chuẩn của sách giáo khoa; giao diện tối giản, không quảng cáo gây xao nhãng. &e
+{p} Có mục "Lưu ý bẫy thường gặp" ngay dưới mỗi nhóm công thức quan trọng để tránh nhầm lẫn khi làm bài. &e
+{p} Tìm kiếm thông tin là chức năng ưu tiên của nhóm, đặt ngay trên banner, bên phải logo. &e
+{p} Menu điều hướng giữa các trang, bảng mục lục (TOC) có thể ẩn, hiện, thu gọn, nút quay về đầu trang, liên kết đến các nguồn tham khảo bên ngoài và phương thức liên hệ của nhóm. &e
+@/lv1
+
+@lv1 5. Ý tưởng giao diện
+{p} Logo là chữ π nằm trong vòng tròn. Giao diện dùng tông màu xanh dương nhạt và trắng, phông chữ serif. Bố cục gồm Header, thanh Navigation, bảng mục lục (TOC) bên trái và phần nội dung chính ở giữa trang, kết thúc bằng Footer ghi tên nhóm. &e
+@/lv1
+
+@lv1 6. Thành viên và nhiệm vụ
+{p} Nhóm gồm 8 thành viên, mỗi người phụ trách một phần việc riêng. &e
+
+@lv2 Nội dung Toán lớp 10
+{p} Sản phẩm: file Word tổng hợp đầy đủ kiến thức lớp 10. &e
+{p} Phạm Đình Trung Kiên: biên soạn và kiểm duyệt nội dung Toán lớp 10. &e
+{p} Trần Huy Trung: biên soạn và kiểm duyệt nội dung Toán lớp 10. &e
+@/lv2
+
+@lv2 Nội dung Toán lớp 11
+{p} Sản phẩm: file Word tổng hợp đầy đủ kiến thức lớp 11. &e
+{p} Vũ Tuấn Anh: biên soạn và kiểm duyệt nội dung Toán lớp 11. &e
+{p} Trần Tuấn Nghĩa: biên soạn và kiểm duyệt nội dung Toán lớp 11. &e
+@/lv2
+
+@lv2 Nội dung Toán lớp 12
+{p} Sản phẩm: file Word tổng hợp đầy đủ kiến thức lớp 12. &e
+{p} Phạm Thị Yến Vy: biên soạn và kiểm duyệt nội dung Toán lớp 12. &e
+{p} Lê Phương Thảo: biên soạn và kiểm duyệt nội dung Toán lớp 12. &e
+{p} Lê Nguyễn Trúc Lan: biên soạn và kiểm duyệt nội dung Toán lớp 12. &e
+@/lv2
+
+@lv2 Thiết kế và lập trình website
+{p} Sản phẩm: website hoàn chỉnh. &e
+{p} Lê Trần Đức Dũng: thiết kế và viết mã cho website. &e
+@/lv2
+@/lv1
+
+@lv1 7. Lộ trình thực hiện
+{p} Chuẩn bị nội dung: chọn đề tài, xác định mục đích, cấu trúc và thu thập tư liệu. &e
+{p} Thiết kế giao diện: phác thảo bố cục, chọn màu sắc, kiểu chữ và cách trình bày. &e
+{p} Xây dựng website: dùng HTML tạo cấu trúc, CSS định dạng và bổ sung chức năng. &e
+{p} Kiểm thử và báo cáo: kiểm tra liên kết, nội dung, hình ảnh, hiển thị; hoàn thiện và thuyết trình. &e
+@/lv1
+

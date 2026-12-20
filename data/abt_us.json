@@ -1,0 +1,206 @@
+[
+  {
+    "type": "section",
+    "level": 1,
+    "name": "1. Tổng quan về website",
+    "data": [
+      {
+        "type": "text",
+        "data": " Toán học toàn diện là website tổng hợp kiến thức trọng tâm và công thức Toán học bậc THPT (lớp 10, 11, 12), bám sát bộ sách giáo khoa Kết nối tri thức với cuộc sống theo chương trình GDPT 2018. Website được xây dựng như một thư viện Toán phổ thông, giúp người học tra cứu nhanh công thức mình đang cần thay vì phải lật tìm rời rạc trong sách vở. "
+      }
+    ],
+    "id": 0
+  },
+  {
+    "type": "section",
+    "level": 1,
+    "name": "2. Mục đích và đối tượng sử dụng",
+    "data": [
+      {
+        "type": "text",
+        "data": " Mục đích: hỗ trợ học tập và tra cứu nhanh kiến thức, công thức Toán; cung cấp nguồn tư liệu ôn tập có hệ thống cho các kỳ kiểm tra định kỳ và kỳ thi Tốt nghiệp THPT. "
+      },
+      {
+        "type": "text",
+        "data": " Đối tượng: học sinh THPT (đặc biệt khối 10, 11, 12 đang học bộ sách Kết nối tri thức với cuộc sống), giáo viên bộ môn Toán và phụ huynh muốn hỗ trợ con em tự học. "
+      }
+    ],
+    "id": 1
+  },
+  {
+    "type": "section",
+    "level": 1,
+    "name": "3. Cấu trúc website",
+    "data": [
+      {
+        "type": "text",
+        "data": " Website gồm 5 trang chính, liên kết với nhau qua thanh menu ngang. "
+      },
+      {
+        "type": "text",
+        "data": " Trang chủ: giới thiệu tổng quan, thanh tìm kiếm nhanh và lối tắt đến ba khối lớp. "
+      },
+      {
+        "type": "text",
+        "data": " Toán Lớp 10, Lớp 11, Lớp 12: mỗi lớp chia thành hai phần Đại số và Hình học, trong đó nội dung được tổ chức theo từng chương, kèm bảng công thức, điều kiện áp dụng và ví dụ minh họa. "
+      },
+      {
+        "type": "text",
+        "data": " Giới thiệu: mục tiêu của dự án và thông tin về các thành viên thực hiện. "
+      }
+    ],
+    "id": 2
+  },
+  {
+    "type": "section",
+    "level": 1,
+    "name": "4. Điểm nổi bật và chức năng",
+    "data": [
+      {
+        "type": "text",
+        "data": " Bám sát cấu trúc chương mục, ký hiệu và thuật ngữ chuẩn của sách giáo khoa; giao diện tối giản, không quảng cáo gây xao nhãng. "
+      },
+      {
+        "type": "text",
+        "data": " Có mục \"Lưu ý bẫy thường gặp\" ngay dưới mỗi nhóm công thức quan trọng để tránh nhầm lẫn khi làm bài. "
+      },
+      {
+        "type": "text",
+        "data": " Tìm kiếm thông tin là chức năng ưu tiên của nhóm, đặt ngay trên banner, bên phải logo. "
+      },
+      {
+        "type": "text",
+        "data": " Menu điều hướng giữa các trang, bảng mục lục (TOC) có thể ẩn, hiện, thu gọn, nút quay về đầu trang, liên kết đến các nguồn tham khảo bên ngoài và phương thức liên hệ của nhóm. "
+      }
+    ],
+    "id": 3
+  },
+  {
+    "type": "section",
+    "level": 1,
+    "name": "5. Ý tưởng giao diện",
+    "data": [
+      {
+        "type": "text",
+        "data": " Logo là chữ π nằm trong vòng tròn. Giao diện dùng tông màu xanh dương nhạt và trắng, phông chữ serif. Bố cục gồm Header, thanh Navigation, bảng mục lục (TOC) bên trái và phần nội dung chính ở giữa trang, kết thúc bằng Footer ghi tên nhóm. "
+      }
+    ],
+    "id": 4
+  },
+  {
+    "type": "section",
+    "level": 1,
+    "name": "6. Thành viên và nhiệm vụ",
+    "data": [
+      {
+        "type": "text",
+        "data": " Nhóm gồm 8 thành viên, mỗi người phụ trách một phần việc riêng. "
+      },
+      {
+        "type": "section",
+        "level": 2,
+        "name": "Nội dung Toán lớp 10",
+        "data": [
+          {
+            "type": "text",
+            "data": " Sản phẩm: file Word tổng hợp đầy đủ kiến thức lớp 10. "
+          },
+          {
+            "type": "text",
+            "data": " Phạm Đình Trung Kiên: biên soạn và kiểm duyệt nội dung Toán lớp 10. "
+          },
+          {
+            "type": "text",
+            "data": " Trần Huy Trung: biên soạn và kiểm duyệt nội dung Toán lớp 10. "
+          }
+        ],
+        "id": 5
+      },
+      {
+        "type": "section",
+        "level": 2,
+        "name": "Nội dung Toán lớp 11",
+        "data": [
+          {
+            "type": "text",
+            "data": " Sản phẩm: file Word tổng hợp đầy đủ kiến thức lớp 11. "
+          },
+          {
+            "type": "text",
+            "data": " Vũ Tuấn Anh: biên soạn và kiểm duyệt nội dung Toán lớp 11. "
+          },
+          {
+            "type": "text",
+            "data": " Trần Tuấn Nghĩa: biên soạn và kiểm duyệt nội dung Toán lớp 11. "
+          }
+        ],
+        "id": 6
+      },
+      {
+        "type": "section",
+        "level": 2,
+        "name": "Nội dung Toán lớp 12",
+        "data": [
+          {
+            "type": "text",
+            "data": " Sản phẩm: file Word tổng hợp đầy đủ kiến thức lớp 12. "
+          },
+          {
+            "type": "text",
+            "data": " Phạm Thị Yến Vy: biên soạn và kiểm duyệt nội dung Toán lớp 12. "
+          },
+          {
+            "type": "text",
+            "data": " Lê Phương Thảo: biên soạn và kiểm duyệt nội dung Toán lớp 12. "
+          },
+          {
+            "type": "text",
+            "data": " Lê Nguyễn Trúc Lan: biên soạn và kiểm duyệt nội dung Toán lớp 12. "
+          }
+        ],
+        "id": 7
+      },
+      {
+        "type": "section",
+        "level": 2,
+        "name": "Thiết kế và lập trình website",
+        "data": [
+          {
+            "type": "text",
+            "data": " Sản phẩm: website hoàn chỉnh. "
+          },
+          {
+            "type": "text",
+            "data": " Lê Trần Đức Dũng: thiết kế và viết mã cho website. "
+          }
+        ],
+        "id": 8
+      }
+    ],
+    "id": 9
+  },
+  {
+    "type": "section",
+    "level": 1,
+    "name": "7. Lộ trình thực hiện",
+    "data": [
+      {
+        "type": "text",
+        "data": " Chuẩn bị nội dung: chọn đề tài, xác định mục đích, cấu trúc và thu thập tư liệu. "
+      },
+      {
+        "type": "text",
+        "data": " Thiết kế giao diện: phác thảo bố cục, chọn màu sắc, kiểu chữ và cách trình bày. "
+      },
+      {
+        "type": "text",
+        "data": " Xây dựng website: dùng HTML tạo cấu trúc, CSS định dạng và bổ sung chức năng. "
+      },
+      {
+        "type": "text",
+        "data": " Kiểm thử và báo cáo: kiểm tra liên kết, nội dung, hình ảnh, hiển thị; hoàn thiện và thuyết trình. "
+      }
+    ],
+    "id": 10
+  }
+]

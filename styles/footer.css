@@ -1,0 +1,13 @@
+/* Footer */
+
+/* ===== Footer toàn chiều rộng (lề trùng với header) ===== */
+.site-footer {
+    margin: 0;
+    padding: 1rem max(1rem, calc((100% - var(--page-width)) / 2 - 15rem)) 1.25rem;
+    background: var(--paper);
+    border-top: 3px double var(--accent);
+    font: 400 .85rem var(--sans);
+    color: var(--muted);
+}
+.site-footer h4 { margin: 0; font-weight: 600; }
+.site-footer p { margin: .2rem 0 0; }

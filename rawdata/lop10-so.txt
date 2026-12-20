@@ -1,0 +1,268 @@
+@lv1 CHƯƠNG I. MỆNH ĐỀ VÀ TẬP HỢP
+@lv2 1. Lịch sử hình thành và phát triển
+{p} Lôgic học bắt đầu từ Aristotle (thế kỷ IV TCN) với các quy tắc suy luận bằng mệnh đề. Đến năm 1847, George Boole đưa lôgic vào đại số, còn Augustus De Morgan phát biểu các luật mang tên ông về phép phủ định. Georg Cantor (thập niên 1870–1890) xây dựng lí thuyết tập hợp, trở thành nền tảng của toán học hiện đại. Ký hiệu $\in$ do Giuseppe Peano đưa ra năm 1889, ông cũng đề xuất ký hiệu $\exists$ năm 1897; ký hiệu $\forall$ xuất hiện từ năm 1935 do Gerhard Gentzen. Biểu đồ Venn do John Venn phổ biến năm 1880 để minh họa quan hệ giữa các tập hợp. &e
+@/lv2
+@lv2 2. Các khái niệm cơ bản
+@lv3 Mệnh đề
+{p} Là một câu khẳng định hoặc đúng hoặc sai, không thể vừa đúng vừa sai. Mệnh đề chứa biến là câu khẳng định có chứa biến, trở thành mệnh đề khi gán giá trị cụ thể cho biến. &e
+@/lv3
+@lv3 Mệnh đề phủ định
+{p} Phủ định của mệnh đề $P$ ký hiệu $\overline{P}$; nếu $P$ đúng thì $\overline{P}$ sai và nếu $P$ sai thì $\overline{P}$ đúng. &e
+@/lv3
+@lv3 Mệnh đề kéo theo
+{p} Mệnh đề "Nếu $P$ thì $Q$", ký hiệu $P \Rightarrow Q$. Mệnh đề này chỉ sai khi $P$ đúng và $Q$ sai. Khi $P \Rightarrow Q$ đúng ta nói $P$ là điều kiện đủ để có $Q$ và $Q$ là điều kiện cần để có $P$. &e
+@/lv3
+@lv3 Mệnh đề đảo và mệnh đề tương đương
+{p} Mệnh đề đảo của $P \Rightarrow Q$ là $Q \Rightarrow P$. Nếu cả hai mệnh đề $P \Rightarrow Q$ và $Q \Rightarrow P$ đều đúng thì ta nói $P$ và $Q$ tương đương, ký hiệu $P \Leftrightarrow Q$, đọc là "$P$ khi và chỉ khi $Q$" hay "$P$ là điều kiện cần và đủ để có $Q$". &e
+@/lv3
+@lv3 Mệnh đề chứa kí hiệu $\forall$, $\exists$
+{p} "$\forall x \in X,\ P(x)$" nghĩa là mọi $x$ thuộc $X$ đều thỏa $P(x)$; "$\exists x \in X,\ P(x)$" nghĩa là tồn tại ít nhất một $x$ thuộc $X$ thỏa $P(x)$. &e
+@/lv3
+@lv3 Tập hợp và cách xác định
+{p} Tập hợp là khái niệm cơ bản của toán học; $a \in A$ đọc là "$a$ thuộc $A$", $a \notin A$ là "$a$ không thuộc $A$". Có hai cách xác định: liệt kê các phần tử $A = \{a_1; a_2; \dots; a_n\}$ hoặc nêu tính chất đặc trưng $A = \{x \mid P(x)\}$. Tập không có phần tử nào gọi là tập rỗng, ký hiệu $\emptyset$. &e
+@/lv3
+@lv3 Tập con và hai tập hợp bằng nhau
+{p} $A$ là tập con của $B$, ký hiệu $A \subset B$, nếu mọi phần tử của $A$ đều thuộc $B$. Hai tập hợp bằng nhau khi mỗi tập là tập con của tập kia. &e
+@/lv3
+@lv3 Các tập hợp số và khoảng, đoạn, nửa khoảng
+{p} Các tập số theo thứ tự bao nhau: $\mathbb{N}^* \subset \mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R}$. Khoảng $(a; b)$, đoạn $[a; b]$, nửa khoảng $[a; b)$, $(a; b]$ và các khoảng vô hạn $(a; +\infty)$, $(-\infty; b]$ là các tập con của $\mathbb{R}$. &e
+@/lv3
+@lv3 Các phép toán trên tập hợp
+{p} Giao $A \cap B$ gồm các phần tử thuộc cả $A$ và $B$; hợp $A \cup B$ gồm các phần tử thuộc $A$ hoặc thuộc $B$; hiệu $A \setminus B$ gồm các phần tử thuộc $A$ mà không thuộc $B$; nếu $A \subset E$ thì phần bù của $A$ trong $E$ là $C_E A = E \setminus A$. &e
+@/lv3
+{img} "/assets/content/ds10_hinh1.png" center &n Hình 1.1: Biểu đồ Venn minh họa hợp, giao, hiệu của hai tập hợp A, B và phần bù của A trong E.
+@/lv2
+@lv2 3. Hệ thống công thức trọng tâm
+@lv3 Bảng ký hiệu và công thức Mệnh đề và Tập hợp
+{p} Phủ định: $\overline{\overline{P}} = P$; $\quad$ phủ định của mệnh đề chứa kí hiệu: &e
+{p} - $\overline{\forall x \in X,\ P(x)} = \exists x \in X,\ \overline{P(x)}$ &e
+{p} - $\overline{\exists x \in X,\ P(x)} = \forall x \in X,\ \overline{P(x)}$ &e
+{p} Mệnh đề kéo theo: $P \Rightarrow Q$ sai $\Leftrightarrow$ $P$ đúng và $Q$ sai; $\quad$ mệnh đề đảo: $Q \Rightarrow P$; $\quad$ tương đương: $P \Leftrightarrow Q$ đúng khi $P$ và $Q$ cùng đúng hoặc cùng sai. &e
+{p} Quan hệ giữa các tập hợp: &e
+{p} - $A \subset B \Leftrightarrow (\forall x,\ x \in A \Rightarrow x \in B)$; $\quad A = B \Leftrightarrow (A \subset B \text{ và } B \subset A)$ &e
+{p} - $\emptyset \subset A$ với mọi tập $A$; $\quad A \subset A$; $\quad A \subset B,\ B \subset C \Rightarrow A \subset C$ &e
+{p} Các phép toán trên tập hợp: &e
+{p} - $A \cap B = \{x \mid x \in A \text{ và } x \in B\}$; $\quad A \cup B = \{x \mid x \in A \text{ hoặc } x \in B\}$ &e
+{p} - $A \setminus B = \{x \mid x \in A \text{ và } x \notin B\}$; $\quad C_E A = E \setminus A$ ($A \subset E$) &e
+{p} Khoảng, đoạn, nửa khoảng ($a < b$): &e
+{p} - $(a; b) = \{x \in \mathbb{R} \mid a < x < b\}$; $\quad [a; b] = \{x \in \mathbb{R} \mid a \le x \le b\}$ &e
+{p} - $[a; b) = \{x \in \mathbb{R} \mid a \le x < b\}$; $\quad (a; +\infty) = \{x \in \mathbb{R} \mid x > a\}$; $\quad (-\infty; b] = \{x \in \mathbb{R} \mid x \le b\}$ &e
+{p} Số phần tử và luật De Morgan (bổ trợ): &e
+{p} - $n(A \cup B) = n(A) + n(B) - n(A \cap B)$ &e
+{p} - $C_E(A \cup B) = C_E A \cap C_E B$; $\quad C_E(A \cap B) = C_E A \cup C_E B$ &e
+@/lv3
+@/lv2
+@/lv1
+@lv1 CHƯƠNG II. BẤT PHƯƠNG TRÌNH VÀ HỆ BẤT PHƯƠNG TRÌNH BẬC NHẤT HAI ẨN
+@lv2 1. Lịch sử hình thành và phát triển
+{p} Việc nghiên cứu hệ bất đẳng thức tuyến tính bắt đầu từ Joseph Fourier (khoảng năm 1827). Năm 1939, nhà toán học Liên Xô Leonid Kantorovich đặt nền móng cho quy hoạch tuyến tính khi giải bài toán phân bổ nguồn lực trong sản xuất. Năm 1947, George Dantzig đề xuất thuật toán đơn hình (simplex) để giải các bài toán tối ưu có nhiều ràng buộc. Kantorovich cùng Tjalling Koopmans nhận giải Nobel Kinh tế năm 1975 cho các đóng góp này. Ngày nay, quy hoạch tuyến tính được dùng rộng rãi trong sản xuất, vận tải và quản lí kinh doanh. &e
+@/lv2
+@lv2 2. Các khái niệm cơ bản
+@lv3 Bất phương trình bậc nhất hai ẩn
+{p} Có dạng $ax + by + c < 0$ (hoặc $>0$, $\le 0$, $\ge 0$) với $a, b$ không đồng thời bằng $0$. Cặp số $(x_0; y_0)$ thỏa bất phương trình gọi là một nghiệm của nó. &e
+@/lv3
+@lv3 Miền nghiệm của bất phương trình
+{p} Tập hợp các điểm có tọa độ là nghiệm. Miền nghiệm của $ax + by + c \le 0$ là một nửa mặt phẳng có bờ là đường thẳng $d: ax + by + c = 0$. Để xác định, lấy một điểm không thuộc $d$ (thường là $O(0; 0)$ nếu $c \neq 0$) rồi thay vào bất phương trình: nếu thỏa thì nửa mặt phẳng chứa điểm đó là miền nghiệm, ngược lại là nửa mặt phẳng còn lại. &e
+@/lv3
+@lv3 Quy ước về bờ của miền nghiệm
+{p} Bờ thuộc miền nghiệm (vẽ nét liền) khi dấu bất phương trình là $\le$ hoặc $\ge$; bờ không thuộc miền nghiệm (vẽ nét đứt) khi dấu là $<$ hoặc $>$. &e
+@/lv3
+@lv3 Hệ bất phương trình bậc nhất hai ẩn
+{p} Gồm một số bất phương trình bậc nhất hai ẩn; mỗi nghiệm chung là một nghiệm của hệ. Miền nghiệm của hệ là giao của các miền nghiệm của từng bất phương trình. &e
+@/lv3
+@lv3 Ứng dụng vào bài toán tối ưu
+{p} Tìm giá trị lớn nhất hoặc nhỏ nhất của biểu thức $F = ax + by$ khi $(x; y)$ thuộc miền nghiệm của một hệ bất phương trình. Nếu miền nghiệm là một đa giác lồi thì $F$ đạt giá trị lớn nhất và nhỏ nhất tại các đỉnh của đa giác. &e
+@/lv3
+{img} "/assets/content/ds10_hinh2.png" center &n Hình 2.1: Miền nghiệm của hệ x + y ≤ 4, 2x + y ≤ 5, x ≥ 0, y ≥ 0 và giá trị lớn nhất của F = 3x + 2y tại đỉnh.
+@/lv2
+@lv2 3. Hệ thống công thức trọng tâm
+@lv3 Bảng Bất phương trình và hệ bất phương trình bậc nhất hai ẩn
+{p} Dạng tổng quát: $ax + by + c \lessgtr 0$ với $a^2 + b^2 > 0$; $\quad$ đường thẳng bờ $d: ax + by + c = 0$. &e
+{p} Kiểm tra điểm $M_0(x_0; y_0)$ không thuộc $d$: &e
+{p} - Nếu $ax_0 + by_0 + c < 0$ thì $M_0$ nằm trong miền nghiệm của bất phương trình $ax + by + c < 0$ &e
+{p} - Nếu $ax_0 + by_0 + c > 0$ thì miền nghiệm của $ax + by + c < 0$ là nửa mặt phẳng không chứa $M_0$ &e
+{p} Hệ bất phương trình: $\begin{cases} a_1x + b_1y + c_1 \le 0 \\ a_2x + b_2y + c_2 \le 0 \end{cases}$, miền nghiệm là giao các nửa mặt phẳng. &e
+{p} Bài toán tối ưu: tìm $\max F$, $\min F$ với $F(x; y) = ax + by$ trên miền đa giác lồi có các đỉnh $A_1, A_2, \dots, A_k$: &e
+{p} - $\max F = \max\{F(A_1), F(A_2), \dots, F(A_k)\}$ &e
+{p} - $\min F = \min\{F(A_1), F(A_2), \dots, F(A_k)\}$ &e
+@/lv3
+@/lv2
+@/lv1
+@lv1 CHƯƠNG III. CÁC SỐ ĐẶC TRƯNG CỦA MẪU SỐ LIỆU KHÔNG GHÉP NHÓM
+@lv2 1. Lịch sử hình thành và phát triển
+{p} Thống kê ra đời từ nhu cầu điều tra dân số và đánh giá sai số đo đạc. Carl Friedrich Gauss (đầu thế kỷ XIX) nghiên cứu sai số khi đo đạc thiên văn và phát triển phương pháp bình phương tối thiểu. Francis Galton (cuối thế kỷ XIX) dùng trung vị và tứ phân vị để mô tả dữ liệu, Karl Pearson (năm 1894) đặt tên "độ lệch chuẩn", còn Ronald A. Fisher (năm 1918) đưa ra thuật ngữ "phương sai". Biểu đồ hộp (box plot) do John Tukey giới thiệu năm 1970 để tóm tắt nhanh sự phân bố của dữ liệu. &e
+@/lv2
+@lv2 2. Các khái niệm cơ bản
+@lv3 Số gần đúng và sai số
+{p} Khi không biết hoặc không thể biết giá trị đúng $\bar{a}$ của một đại lượng, ta dùng số gần đúng $a$. Sai số tuyệt đối $\Delta_a = |a - \bar{a}|$; nếu $\Delta_a \le d$ thì $d$ gọi là độ chính xác của số gần đúng và viết $\bar{a} = a \pm d$. Sai số tương đối $\delta_a = \frac{\Delta_a}{|a|}$. &e
+@/lv3
+@lv3 Số trung bình cộng
+{p} Là giá trị trung bình của mẫu số liệu, ký hiệu $\bar{x}$, phản ánh mức độ trung bình của các số liệu. &e
+@/lv3
+@lv3 Trung vị
+{p} Là giá trị chia mẫu số liệu đã sắp xếp theo thứ tự không giảm thành hai phần có số phần tử bằng nhau, ký hiệu $M_e$. Với cỡ mẫu lẻ, trung vị là số ở chính giữa; với cỡ mẫu chẵn, trung vị là trung bình cộng của hai số ở giữa. &e
+@/lv3
+@lv3 Tứ phân vị
+{p} Gồm ba giá trị $Q_1, Q_2, Q_3$ chia mẫu số liệu đã sắp xếp thành bốn phần có số phần tử bằng nhau. $Q_2$ chính là trung vị $M_e$; $Q_1$ là trung vị của nửa số liệu bên trái $Q_2$ và $Q_3$ là trung vị của nửa số liệu bên phải $Q_2$ (nếu cỡ mẫu lẻ thì các nửa này không chứa $Q_2$). &e
+@/lv3
+@lv3 Mốt
+{p} Là giá trị có tần số lớn nhất trong mẫu số liệu, ký hiệu $M_o$. Một mẫu có thể có nhiều mốt. &e
+@/lv3
+@lv3 Khoảng biến thiên và khoảng tứ phân vị
+{p} Khoảng biến thiên $R$ là hiệu giữa giá trị lớn nhất và giá trị nhỏ nhất. Khoảng tứ phân vị $\Delta_Q$ là hiệu $Q_3 - Q_1$, cho biết mức độ phân tán của $50\%$ số liệu ở giữa mẫu. &e
+@/lv3
+@lv3 Phương sai và độ lệch chuẩn
+{p} Phương sai $s^2$ là trung bình cộng của bình phương độ lệch giữa mỗi số liệu và số trung bình; độ lệch chuẩn $s = \sqrt{s^2}$. Hai số này càng nhỏ thì mẫu số liệu càng ít phân tán. &e
+@/lv3
+@lv3 Giá trị bất thường
+{p} Là giá trị quá lớn hoặc quá bé so với phần lớn các giá trị còn lại của mẫu số liệu, nằm ngoài khoảng $(Q_1 - 1{,}5\Delta_Q;\ Q_3 + 1{,}5\Delta_Q)$. &e
+@/lv3
+{img} "/assets/content/ds10_hinh3.png" center &n Hình 3.1: Biểu đồ hộp của mẫu số liệu gồm 10 giá trị, có một giá trị bất thường là 30.
+@/lv2
+@lv2 3. Hệ thống công thức trọng tâm
+@lv3 Công thức Các số đặc trưng của mẫu số liệu $x_1, x_2, \dots, x_n$ (không ghép nhóm)
+{p} Số gần đúng: $\Delta_a = |a - \bar{a}|$; $\quad \bar{a} = a \pm d$ khi $\Delta_a \le d$; $\quad \delta_a = \frac{\Delta_a}{|a|} \le \frac{d}{|a|}$. &e
+{p} Số trung bình cộng: $\bar{x} = \frac{x_1 + x_2 + \dots + x_n}{n}$; $\quad$ với bảng tần số: $\bar{x} = \frac{m_1x_1 + m_2x_2 + \dots + m_kx_k}{n}$. &e
+{p} Trung vị $M_e$ (mẫu đã sắp xếp không giảm): &e
+{p} - $n$ lẻ ($n = 2k + 1$): $M_e = x_{k+1}$ &e
+{p} - $n$ chẵn ($n = 2k$): $M_e = \frac{x_k + x_{k+1}}{2}$ &e
+{p} Tứ phân vị: $Q_2 = M_e$; $\quad Q_1$ là trung vị của nửa dưới; $\quad Q_3$ là trung vị của nửa trên. &e
+{p} Các số đo độ phân tán: &e
+{p} - $R = x_{\max} - x_{\min}$; $\quad \Delta_Q = Q_3 - Q_1$ &e
+{p} - $s^2 = \frac{(x_1 - \bar{x})^2 + (x_2 - \bar{x})^2 + \dots + (x_n - \bar{x})^2}{n} = \frac{x_1^2 + x_2^2 + \dots + x_n^2}{n} - \bar{x}^2$ &e
+{p} - $s = \sqrt{s^2}$ &e
+{p} Giá trị bất thường: $x < Q_1 - 1{,}5\Delta_Q$ hoặc $x > Q_3 + 1{,}5\Delta_Q$. &e
+@/lv3
+@/lv2
+@/lv1
+@lv1 CHƯƠNG IV. HÀM SỐ, ĐỒ THỊ VÀ ỨNG DỤNG
+@lv2 1. Lịch sử hình thành và phát triển
+{p} Người Babylon đã giải các bài toán dẫn đến phương trình bậc hai từ khoảng 2000 năm TCN. Nhà toán học Ấn Độ Brahmagupta (năm 628) đưa ra công thức nghiệm tổng quát, còn al-Khwarizmi (thế kỷ IX) hệ thống hóa cách giải. François Viète (cuối thế kỷ XVI) tìm ra mối liên hệ giữa nghiệm và hệ số (công thức Vi-ét). Khái niệm hàm số hình thành dần: Leibniz dùng từ "function" (năm 1673), Euler (năm 1748) viết $f(x)$, và Dirichlet (năm 1837) đưa ra định nghĩa hiện đại. Đường parabol được Menaechmus và Apollonius nghiên cứu từ thời Hy Lạp cổ đại, về sau Galileo chỉ ra quỹ đạo của vật ném xiên có dạng parabol. &e
+@/lv2
+@lv2 2. Các khái niệm cơ bản
+@lv3 Hàm số
+{p} Nếu mỗi giá trị $x$ thuộc tập $D \subset \mathbb{R}$ tương ứng với duy nhất một giá trị $y \in \mathbb{R}$ thì ta có một hàm số, $x$ là biến số, $y$ là giá trị của hàm số tại $x$, ký hiệu $y = f(x)$. Tập $D$ gọi là tập xác định của hàm số. Hàm số có thể cho bằng bảng, biểu đồ hoặc công thức. &e
+@/lv3
+@lv3 Đồ thị hàm số
+{p} Là tập hợp tất cả các điểm $M(x; f(x))$ trên mặt phẳng tọa độ với $x \in D$. &e
+@/lv3
+@lv3 Hàm số đồng biến, nghịch biến
+{p} Hàm số $y = f(x)$ đồng biến trên khoảng $(a; b)$ nếu $\forall x_1, x_2 \in (a; b),\ x_1 < x_2 \Rightarrow f(x_1) < f(x_2)$; nghịch biến nếu $x_1 < x_2 \Rightarrow f(x_1) > f(x_2)$. &e
+@/lv3
+@lv3 Hàm số bậc hai
+{p} Là hàm số cho bởi công thức $y = ax^2 + bx + c$ ($a \neq 0$), tập xác định $\mathbb{R}$. Đồ thị là một đường parabol có đỉnh $I\left(-\frac{b}{2a}; -\frac{\Delta}{4a}\right)$, trục đối xứng là đường thẳng $x = -\frac{b}{2a}$, cắt trục tung tại $(0; c)$. Parabol quay bề lõm lên trên khi $a > 0$ và xuống dưới khi $a < 0$. &e
+@/lv3
+@lv3 Tam thức bậc hai
+{p} Là biểu thức $f(x) = ax^2 + bx + c$ ($a \neq 0$). Biệt thức $\Delta = b^2 - 4ac$ quyết định số nghiệm của $f(x) = 0$ và dấu của $f(x)$. &e
+@/lv3
+@lv3 Dấu của tam thức bậc hai
+{p} Nếu $\Delta < 0$ thì $f(x)$ cùng dấu với $a$ với mọi $x$. Nếu $\Delta = 0$ thì $f(x)$ cùng dấu với $a$ với mọi $x \neq -\frac{b}{2a}$. Nếu $\Delta > 0$ thì $f(x)$ có hai nghiệm $x_1 < x_2$, cùng dấu với $a$ khi $x$ nằm ngoài đoạn $[x_1; x_2]$ và trái dấu với $a$ khi $x \in (x_1; x_2)$. &e
+@/lv3
+@lv3 Bất phương trình bậc hai một ẩn
+{p} Có dạng $ax^2 + bx + c > 0$ (hoặc $<0$, $\ge 0$, $\le 0$) với $a \neq 0$. Giải bằng cách xét dấu tam thức bậc hai $f(x) = ax^2 + bx + c$. &e
+@/lv3
+@lv3 Phương trình quy về phương trình bậc hai
+{p} Dạng chứa căn $\sqrt{f(x)} = \sqrt{g(x)}$ và $\sqrt{f(x)} = g(x)$ với $f(x), g(x)$ là các biểu thức bậc hai hoặc bậc nhất. Cách giải: bình phương hai vế đưa về phương trình bậc hai, giải rồi thử lại các nghiệm tìm được. &e
+@/lv3
+@lv3 Ứng dụng của hàm số bậc hai
+{p} Mô hình hóa các bài toán thực tế như quỹ đạo vật ném, diện tích lớn nhất, lợi nhuận lớn nhất, nhờ giá trị lớn nhất hoặc nhỏ nhất của hàm số tại đỉnh parabol. &e
+@/lv3
+{img} "/assets/content/ds10_hinh4.png" center &n Hình 4.1: Đồ thị parabol y = x^2 - 2x - 3 (a > 0, Δ > 0) và y = -x^2 + 2x - 1 (a < 0, Δ = 0) cùng dấu của tam thức bậc hai.
+@/lv2
+@lv2 3. Hệ thống công thức trọng tâm
+@lv3 Công thức Hàm số bậc hai, tam thức bậc hai và phương trình quy về bậc hai
+{p} Hàm số bậc hai $y = ax^2 + bx + c$ ($a \neq 0$): &e
+{p} - Biệt thức: $\Delta = b^2 - 4ac$; $\quad$ đỉnh $I\left(-\frac{b}{2a}; -\frac{\Delta}{4a}\right)$; $\quad$ trục đối xứng $x = -\frac{b}{2a}$ &e
+{p} - $a > 0$: hàm nghịch biến trên $\left(-\infty; -\frac{b}{2a}\right)$, đồng biến trên $\left(-\frac{b}{2a}; +\infty\right)$, giá trị nhỏ nhất $y_{\min} = -\frac{\Delta}{4a}$ &e
+{p} - $a < 0$: hàm đồng biến trên $\left(-\infty; -\frac{b}{2a}\right)$, nghịch biến trên $\left(-\frac{b}{2a}; +\infty\right)$, giá trị lớn nhất $y_{\max} = -\frac{\Delta}{4a}$ &e
+{p} Nghiệm của $ax^2 + bx + c = 0$: &e
+{p} - $\Delta > 0$: $x_{1,2} = \frac{-b \pm \sqrt{\Delta}}{2a}$; $\quad \Delta = 0$: $x_1 = x_2 = -\frac{b}{2a}$; $\quad \Delta < 0$: vô nghiệm &e
+{p} - Hệ thức Vi-ét: $x_1 + x_2 = -\frac{b}{a}$; $\quad x_1 x_2 = \frac{c}{a}$ &e
+{p} Dấu của tam thức bậc hai $f(x) = ax^2 + bx + c$: &e
+{p} - $\Delta < 0$: $a f(x) > 0,\ \forall x \in \mathbb{R}$ &e
+{p} - $\Delta = 0$: $a f(x) > 0,\ \forall x \neq -\frac{b}{2a}$ &e
+{p} - $\Delta > 0$: $a f(x) > 0$ khi $x < x_1$ hoặc $x > x_2$; $\quad a f(x) < 0$ khi $x_1 < x < x_2$ &e
+{p} Điều kiện để $f(x)$ không đổi dấu trên $\mathbb{R}$: &e
+{p} - $f(x) > 0,\ \forall x \in \mathbb{R} \Leftrightarrow a > 0$ và $\Delta < 0$; $\quad f(x) < 0,\ \forall x \in \mathbb{R} \Leftrightarrow a < 0$ và $\Delta < 0$ &e
+{p} Phương trình chứa căn thức bậc hai: &e
+{p} - $\sqrt{f(x)} = \sqrt{g(x)} \Rightarrow f(x) = g(x)$, thử lại điều kiện $f(x) \ge 0$ (hoặc $g(x) \ge 0$) &e
+{p} - $\sqrt{f(x)} = g(x) \Rightarrow f(x) = [g(x)]^2$, thử lại điều kiện $g(x) \ge 0$ &e
+@/lv3
+@/lv2
+@/lv1
+@lv1 CHƯƠNG V. ĐẠI SỐ TỔ HỢP
+@lv2 1. Lịch sử hình thành và phát triển
+{p} Các bài toán đếm xuất hiện từ rất sớm trong toán học Ấn Độ, Trung Quốc và Ba Tư. Tam giác số liệt kê các hệ số của khai triển nhị thức đã được Jia Xian (Giả Hiến, thế kỷ XI) và Yang Hui (Dương Huy, năm 1261) ở Trung Quốc, al-Karaji và Omar Khayyám ở Ba Tư biết đến từ trước. Năm 1654, Blaise Pascal công bố công trình hệ thống về tam giác này nên nó mang tên "tam giác Pascal". Isaac Newton (khoảng năm 1665) mở rộng công thức nhị thức cho số mũ không nguyên. Ký hiệu giai thừa $n!$ do Christian Kramp đưa ra năm 1808. &e
+@/lv2
+@lv2 2. Các khái niệm cơ bản
+@lv3 Quy tắc cộng
+{p} Một công việc có thể thực hiện theo phương án $1$ hoặc phương án $2$ (hai phương án không trùng nhau); phương án $1$ có $m$ cách, phương án $2$ có $n$ cách thì có $m + n$ cách thực hiện công việc. &e
+@/lv3
+@lv3 Quy tắc nhân
+{p} Một công việc gồm hai công đoạn liên tiếp; công đoạn $1$ có $m$ cách, công đoạn $2$ có $n$ cách thì có $m \cdot n$ cách hoàn thành công việc. Có thể dùng sơ đồ hình cây để liệt kê các trường hợp. &e
+@/lv3
+@lv3 Hoán vị
+{p} Mỗi cách sắp xếp $n$ phần tử khác nhau theo một thứ tự gọi là một hoán vị của $n$ phần tử. Số hoán vị là $P_n = n!$ với quy ước $0! = 1$. &e
+@/lv3
+@lv3 Chỉnh hợp
+{p} Mỗi cách lấy $k$ phần tử ($1 \le k \le n$) từ $n$ phần tử khác nhau và sắp xếp chúng theo một thứ tự gọi là một chỉnh hợp chập $k$ của $n$ phần tử, ký hiệu $A_n^k$. &e
+@/lv3
+@lv3 Tổ hợp
+{p} Mỗi tập con gồm $k$ phần tử ($0 \le k \le n$) lấy từ $n$ phần tử khác nhau gọi là một tổ hợp chập $k$ của $n$ phần tử, ký hiệu $C_n^k$. Chỉnh hợp có quan tâm đến thứ tự, tổ hợp thì không. &e
+@/lv3
+@lv3 Nhị thức Newton
+{p} Khai triển lũy thừa bậc $n$ của một tổng hai số hạng thành tổng các số hạng có hệ số là các số tổ hợp $C_n^k$; các hệ số này lập thành tam giác Pascal. &e
+@/lv3
+{img} "/assets/content/ds10_hinh5.png" center &n Hình 5.1: Tam giác Pascal với các hệ số của khai triển nhị thức Newton (dòng n = 4 ứng với (a + b)^4).
+@/lv2
+@lv2 3. Hệ thống công thức trọng tâm
+@lv3 Công thức Đại số tổ hợp ($n, k \in \mathbb{N}$)
+{p} Quy tắc đếm: $\text{cộng: } m + n$; $\quad \text{nhân: } m \cdot n$. &e
+{p} Giai thừa và hoán vị: $n! = n(n-1)(n-2)\dots 2 \cdot 1$; $\quad 0! = 1$; $\quad P_n = n!$. &e
+{p} Chỉnh hợp ($1 \le k \le n$): $A_n^k = \frac{n!}{(n-k)!} = n(n-1)(n-2)\dots(n-k+1)$; $\quad A_n^n = P_n$. &e
+{p} Tổ hợp ($0 \le k \le n$): $C_n^k = \frac{n!}{k!\,(n-k)!}$; $\quad A_n^k = k!\, C_n^k$. &e
+{p} Tính chất của tổ hợp: &e
+{p} - $C_n^0 = C_n^n = 1$; $\quad C_n^1 = C_n^{n-1} = n$; $\quad C_n^k = C_n^{n-k}$ &e
+{p} - Công thức Pascal: $C_n^k = C_{n-1}^{k-1} + C_{n-1}^{k}$ ($1 \le k \le n - 1$) &e
+{p} Nhị thức Newton: &e
+{p} - $(a + b)^n = C_n^0 a^n + C_n^1 a^{n-1}b + \dots + C_n^k a^{n-k}b^k + \dots + C_n^n b^n = \sum_{k=0}^{n} C_n^k a^{n-k} b^k$ &e
+{p} - Số hạng tổng quát: $T_{k+1} = C_n^k a^{n-k} b^k$; $\quad$ số hạng tổng cộng: $n + 1$ &e
+{p} - $(a + b)^4 = a^4 + 4a^3b + 6a^2b^2 + 4ab^3 + b^4$; $\quad (a - b)^n = \sum_{k=0}^{n} C_n^k a^{n-k} (-b)^k$ &e
+@/lv3
+@/lv2
+@/lv1
+@lv1 CHƯƠNG VI. TÍNH XÁC SUẤT THEO ĐỊNH NGHĨA CỔ ĐIỂN
+@lv2 1. Lịch sử hình thành và phát triển
+{p} Xác suất bắt nguồn từ các trò chơi may rủi. Girolamo Cardano (thế kỷ XVI) là người đầu tiên viết có hệ thống về tỉ lệ các kết quả khi gieo xúc xắc. Năm 1654, Blaise Pascal và Pierre de Fermat trao đổi thư từ về bài toán chia tiền cược, đặt nền móng cho lí thuyết xác suất; Christiaan Huygens công bố cuốn sách đầu tiên về chủ đề này năm 1657. Pierre-Simon Laplace (năm 1812) phát biểu định nghĩa cổ điển của xác suất là tỉ số giữa số kết quả thuận lợi và số kết quả có thể xảy ra khi các kết quả đồng khả năng. &e
+@/lv2
+@lv2 2. Các khái niệm cơ bản
+@lv3 Phép thử ngẫu nhiên và không gian mẫu
+{p} Phép thử ngẫu nhiên là phép thử mà kết quả của nó không đoán trước được, nhưng biết tất cả các kết quả có thể xảy ra. Tập hợp các kết quả có thể xảy ra gọi là không gian mẫu, ký hiệu $\Omega$. &e
+@/lv3
+@lv3 Biến cố
+{p} Là một tập con của không gian mẫu $\Omega$. Biến cố chắc chắn là $\Omega$, biến cố không thể là $\emptyset$. Biến cố đối của $A$ là $\overline{A} = \Omega \setminus A$ gồm các kết quả của $\Omega$ không thuộc $A$. &e
+@/lv3
+@lv3 Kết quả thuận lợi cho biến cố
+{p} Mỗi phần tử của $A$ gọi là một kết quả thuận lợi cho biến cố $A$. &e
+@/lv3
+@lv3 Xác suất của biến cố
+{p} Khi các kết quả của phép thử là đồng khả năng, xác suất của biến cố $A$ là tỉ số giữa số kết quả thuận lợi cho $A$ và số phần tử của không gian mẫu, ký hiệu $P(A)$. &e
+@/lv3
+@lv3 Tính chất của xác suất
+{p} Xác suất luôn nằm trong đoạn $[0; 1]$; biến cố chắc chắn có xác suất $1$, biến cố không thể có xác suất $0$; xác suất của biến cố đối bằng $1$ trừ xác suất của biến cố ban đầu. &e
+@/lv3
+{img} "/assets/content/ds10_hinh6.png" center &n Hình 6.1: Không gian mẫu của phép thử gieo hai con xúc xắc cân đối và biến cố A: "tổng số chấm bằng 7".
+@/lv2
+@lv2 3. Hệ thống công thức trọng tâm
+@lv3 Công thức Xác suất theo định nghĩa cổ điển
+{p} Không gian mẫu, biến cố: $\Omega$ là tập các kết quả có thể; $\quad A \subset \Omega$; $\quad \overline{A} = \Omega \setminus A$; $\quad n(\overline{A}) = n(\Omega) - n(A)$. &e
+{p} Xác suất cổ điển (các kết quả đồng khả năng): $P(A) = \frac{n(A)}{n(\Omega)}$. &e
+{p} Tính chất: &e
+{p} - $0 \le P(A) \le 1$; $\quad P(\Omega) = 1$; $\quad P(\emptyset) = 0$ &e
+{p} - $P(\overline{A}) = 1 - P(A)$ &e
+{p} Một số cỡ không gian mẫu thường gặp: &e
+{p} - Gieo một đồng xu $n$ lần: $n(\Omega) = 2^n$; $\quad$ gieo một con xúc xắc $n$ lần: $n(\Omega) = 6^n$ &e
+{p} - Chọn ngẫu nhiên $k$ phần tử từ $n$ phần tử (không quan tâm thứ tự): $n(\Omega) = C_n^k$ &e
+@/lv3
+@/lv2
+@/lv1

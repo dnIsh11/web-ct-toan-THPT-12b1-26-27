@@ -1,28 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Về chúng tôi</title>
+    <link rel="stylesheet" href="/styles/main.css">
+    <script type="module">
+        import * as i from '/scripts/init.js';
+        i.render_single_opt_pages('Về chúng tôi', '/data/abt_us.json');i.init();
+    </script>
 </head>
 <body>
-    <div id="topbox"></div>
-    <hr><br>
-    <h1 class="maintitle">Về nhóm TRẠI GIÁO DƯỠNG</h1>
-    <div>
-        <p>Nhóm trại giáo dưỡng là một trong tám nhóm học tin của lớp 12B1</p>
-        <p>Thành viên nhóm:</p>
-        <ul>
-            <li>Trần Tuấn Nghĩa</li>
-            <li>Trần Huy Trung</li>
-            <li>Phạm Đình Trung Kiên</li>
-            <li>Phạm Thị Yến Vi</li>
-            <li>Lê Trần Đức Dũng</li>
-            <li>Lê Phương Thảo</li>
-            <li>Lê Nguyễn Trúc Lan</li>
-            <li>Vũ Tuấn Anh</li>
-        </ul>
+
+    <div id="loading-screen"><div class="spinner"></div></div>
+    <header></header>
+    <div class="layout">
+        <aside class="sidebar"></aside>
+        <main class="m-content"></main>
     </div>
-    <script src="/scripts/index.js"></script>
+
+    <footer class="site-footer"></footer>
+    <script>
+        const a = document.querySelector('.vector-toc-list-item.vector-toc-list-level-1');
+        a?.classList.toggle('vector-toc-list-item-expanded');
+    </script>
 </body>
 </html>

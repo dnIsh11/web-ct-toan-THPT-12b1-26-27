@@ -1,597 +1,1220 @@
 [
   {
+    "title": "Mệnh đề và tập hợp",
+    "url": "/pages/l10.html?type=so#CHƯƠNG_I._MỆNH_ĐỀ_VÀ_TẬP_HỢP-lv1-13",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Mệnh đề",
+    "url": "/pages/l10.html?type=so#Mệnh_đề-lv3-1",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Mệnh đề phủ định",
+    "url": "/pages/l10.html?type=so#Mệnh_đề_phủ_định-lv3-2",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Mệnh đề kéo theo",
+    "url": "/pages/l10.html?type=so#Mệnh_đề_kéo_theo-lv3-3",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Mệnh đề đảo và mệnh đề tương đương",
+    "url": "/pages/l10.html?type=so#Mệnh_đề_đảo_và_mệnh_đề_tương_đương-lv3-4",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Mệnh đề chứa kí hiệu",
+    "url": "/pages/l10.html?type=so#Mệnh_đề_chứa_kí_hiệu_$\\forall$,_$\\exists$-lv3-5",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Tập hợp và cách xác định",
+    "url": "/pages/l10.html?type=so#Tập_hợp_và_cách_xác_định-lv3-6",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Tập con và hai tập hợp bằng nhau",
+    "url": "/pages/l10.html?type=so#Tập_con_và_hai_tập_hợp_bằng_nhau-lv3-7",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Các tập hợp số và khoảng, đoạn, nửa khoảng",
+    "url": "/pages/l10.html?type=so#Các_tập_hợp_số_và_khoảng,_đoạn,_nửa_khoảng-lv3-8",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Các phép toán trên tập hợp",
+    "url": "/pages/l10.html?type=so#Các_phép_toán_trên_tập_hợp-lv3-9",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Bảng ký hiệu và công thức Mệnh đề và Tập hợp",
+    "url": "/pages/l10.html?type=so#Bảng_ký_hiệu_và_công_thức_Mệnh_đề_và_Tập_hợp-lv3-11",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Bất phương trình và hệ bất phương trình bậc nhất hai ẩn",
+    "url": "/pages/l10.html?type=so#CHƯƠNG_II._BẤT_PHƯƠNG_TRÌNH_VÀ_HỆ_BẤT_PHƯƠNG_TRÌNH_BẬC_NHẤT_HAI_ẨN-lv1-23",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Bất phương trình bậc nhất hai ẩn",
+    "url": "/pages/l10.html?type=so#Bất_phương_trình_bậc_nhất_hai_ẩn-lv3-15",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Miền nghiệm của bất phương trình",
+    "url": "/pages/l10.html?type=so#Miền_nghiệm_của_bất_phương_trình-lv3-16",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Quy ước về bờ của miền nghiệm",
+    "url": "/pages/l10.html?type=so#Quy_ước_về_bờ_của_miền_nghiệm-lv3-17",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Hệ bất phương trình bậc nhất hai ẩn",
+    "url": "/pages/l10.html?type=so#Hệ_bất_phương_trình_bậc_nhất_hai_ẩn-lv3-18",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Ứng dụng vào bài toán tối ưu",
+    "url": "/pages/l10.html?type=so#Ứng_dụng_vào_bài_toán_tối_ưu-lv3-19",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Bảng Bất phương trình và hệ bất phương trình bậc nhất hai ẩn",
+    "url": "/pages/l10.html?type=so#Bảng_Bất_phương_trình_và_hệ_bất_phương_trình_bậc_nhất_hai_ẩn-lv3-21",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Các số đặc trưng của mẫu số liệu không ghép nhóm",
+    "url": "/pages/l10.html?type=so#CHƯƠNG_III._CÁC_SỐ_ĐẶC_TRƯNG_CỦA_MẪU_SỐ_LIỆU_KHÔNG_GHÉP_NHÓM-lv1-36",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Số gần đúng và sai số",
+    "url": "/pages/l10.html?type=so#Số_gần_đúng_và_sai_số-lv3-25",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Số trung bình cộng",
+    "url": "/pages/l10.html?type=so#Số_trung_bình_cộng-lv3-26",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Trung vị",
+    "url": "/pages/l10.html?type=so#Trung_vị-lv3-27",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Tứ phân vị",
+    "url": "/pages/l10.html?type=so#Tứ_phân_vị-lv3-28",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Mốt",
+    "url": "/pages/l10.html?type=so#Mốt-lv3-29",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Khoảng biến thiên và khoảng tứ phân vị",
+    "url": "/pages/l10.html?type=so#Khoảng_biến_thiên_và_khoảng_tứ_phân_vị-lv3-30",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Phương sai và độ lệch chuẩn",
+    "url": "/pages/l10.html?type=so#Phương_sai_và_độ_lệch_chuẩn-lv3-31",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Giá trị bất thường",
+    "url": "/pages/l10.html?type=so#Giá_trị_bất_thường-lv3-32",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Công thức Các số đặc trưng của mẫu số liệu (không ghép nhóm)",
+    "url": "/pages/l10.html?type=so#Công_thức_Các_số_đặc_trưng_của_mẫu_số_liệu_$x_1,_x_2,_\\dots,_x_n$_(không_ghép_nhóm)-lv3-34",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Hàm số, đồ thị và ứng dụng",
+    "url": "/pages/l10.html?type=so#CHƯƠNG_IV._HÀM_SỐ,_ĐỒ_THỊ_VÀ_ỨNG_DỤNG-lv1-50",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Hàm số",
+    "url": "/pages/l10.html?type=so#Hàm_số-lv3-38",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Đồ thị hàm số",
+    "url": "/pages/l10.html?type=so#Đồ_thị_hàm_số-lv3-39",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Hàm số đồng biến, nghịch biến",
+    "url": "/pages/l10.html?type=so#Hàm_số_đồng_biến,_nghịch_biến-lv3-40",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Hàm số bậc hai",
+    "url": "/pages/l10.html?type=so#Hàm_số_bậc_hai-lv3-41",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Tam thức bậc hai",
+    "url": "/pages/l10.html?type=so#Tam_thức_bậc_hai-lv3-42",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Dấu của tam thức bậc hai",
+    "url": "/pages/l10.html?type=so#Dấu_của_tam_thức_bậc_hai-lv3-43",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Bất phương trình bậc hai một ẩn",
+    "url": "/pages/l10.html?type=so#Bất_phương_trình_bậc_hai_một_ẩn-lv3-44",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Phương trình quy về phương trình bậc hai",
+    "url": "/pages/l10.html?type=so#Phương_trình_quy_về_phương_trình_bậc_hai-lv3-45",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Ứng dụng của hàm số bậc hai",
+    "url": "/pages/l10.html?type=so#Ứng_dụng_của_hàm_số_bậc_hai-lv3-46",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Công thức Hàm số bậc hai, tam thức bậc hai và phương trình quy về bậc hai",
+    "url": "/pages/l10.html?type=so#Công_thức_Hàm_số_bậc_hai,_tam_thức_bậc_hai_và_phương_trình_quy_về_bậc_hai-lv3-48",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Đại số tổ hợp",
+    "url": "/pages/l10.html?type=so#CHƯƠNG_V._ĐẠI_SỐ_TỔ_HỢP-lv1-61",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Quy tắc cộng",
+    "url": "/pages/l10.html?type=so#Quy_tắc_cộng-lv3-52",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Quy tắc nhân",
+    "url": "/pages/l10.html?type=so#Quy_tắc_nhân-lv3-53",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Hoán vị",
+    "url": "/pages/l10.html?type=so#Hoán_vị-lv3-54",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Chỉnh hợp",
+    "url": "/pages/l10.html?type=so#Chỉnh_hợp-lv3-55",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Tổ hợp",
+    "url": "/pages/l10.html?type=so#Tổ_hợp-lv3-56",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Nhị thức Newton",
+    "url": "/pages/l10.html?type=so#Nhị_thức_Newton-lv3-57",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Công thức Đại số tổ hợp",
+    "url": "/pages/l10.html?type=so#Công_thức_Đại_số_tổ_hợp_($n,_k_\\in_\\mathbb{N}$)-lv3-59",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Tính xác suất theo định nghĩa cổ điển",
+    "url": "/pages/l10.html?type=so#CHƯƠNG_VI._TÍNH_XÁC_SUẤT_THEO_ĐỊNH_NGHĨA_CỔ_ĐIỂN-lv1-71",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Phép thử ngẫu nhiên và không gian mẫu",
+    "url": "/pages/l10.html?type=so#Phép_thử_ngẫu_nhiên_và_không_gian_mẫu-lv3-63",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Biến cố",
+    "url": "/pages/l10.html?type=so#Biến_cố-lv3-64",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Kết quả thuận lợi cho biến cố",
+    "url": "/pages/l10.html?type=so#Kết_quả_thuận_lợi_cho_biến_cố-lv3-65",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Xác suất của biến cố",
+    "url": "/pages/l10.html?type=so#Xác_suất_của_biến_cố-lv3-66",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Tính chất của xác suất",
+    "url": "/pages/l10.html?type=so#Tính_chất_của_xác_suất-lv3-67",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Công thức Xác suất theo định nghĩa cổ điển",
+    "url": "/pages/l10.html?type=so#Công_thức_Xác_suất_theo_định_nghĩa_cổ_điển-lv3-69",
+    "meta": "Lớp 10",
+    "type": "so"
+  },
+  {
+    "title": "Hệ thức lượng trong tam giác",
+    "url": "/pages/l10.html?type=hi#CHƯƠNG_I._HỆ_THỨC_LƯỢNG_TRONG_TAM_GIÁC-lv1-11",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Giá trị lượng giác của một góc từ 0 đến 180 độ",
+    "url": "/pages/l10.html?type=hi#Giá_trị_lượng_giác_của_một_góc_từ_$0^\\circ$_đến_$180^\\circ$-lv3-1",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Quan hệ giữa các giá trị lượng giác",
+    "url": "/pages/l10.html?type=hi#Quan_hệ_giữa_các_giá_trị_lượng_giác-lv3-2",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Quy ước ký hiệu tam giác",
+    "url": "/pages/l10.html?type=hi#Quy_ước_ký_hiệu_tam_giác_$ABC$-lv3-3",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Định lí côsin",
+    "url": "/pages/l10.html?type=hi#Định_lí_côsin-lv3-4",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Định lí sin",
+    "url": "/pages/l10.html?type=hi#Định_lí_sin-lv3-5",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Giải tam giác",
+    "url": "/pages/l10.html?type=hi#Giải_tam_giác-lv3-6",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Diện tích tam giác",
+    "url": "/pages/l10.html?type=hi#Diện_tích_tam_giác-lv3-7",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Bảng công thức Giá trị lượng giác và Hệ thức lượng trong tam giác",
+    "url": "/pages/l10.html?type=hi#Bảng_công_thức_Giá_trị_lượng_giác_và_Hệ_thức_lượng_trong_tam_giác-lv3-9",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Vectơ",
+    "url": "/pages/l10.html?type=hi#CHƯƠNG_II._VECTƠ-lv1-24",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Vectơ",
+    "url": "/pages/l10.html?type=hi#Vectơ-lv3-13",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Vectơ cùng phương, cùng hướng, bằng nhau",
+    "url": "/pages/l10.html?type=hi#Vectơ_cùng_phương,_cùng_hướng,_bằng_nhau-lv3-14",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Vectơ đối",
+    "url": "/pages/l10.html?type=hi#Vectơ_đối-lv3-15",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Tổng của hai vectơ",
+    "url": "/pages/l10.html?type=hi#Tổng_của_hai_vectơ-lv3-16",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Hiệu của hai vectơ",
+    "url": "/pages/l10.html?type=hi#Hiệu_của_hai_vectơ-lv3-17",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Tích của một số với một vectơ",
+    "url": "/pages/l10.html?type=hi#Tích_của_một_số_với_một_vectơ-lv3-18",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Điều kiện cùng phương và ba điểm thẳng hàng",
+    "url": "/pages/l10.html?type=hi#Điều_kiện_cùng_phương_và_ba_điểm_thẳng_hàng-lv3-19",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Góc giữa hai vectơ và tích vô hướng",
+    "url": "/pages/l10.html?type=hi#Góc_giữa_hai_vectơ_và_tích_vô_hướng-lv3-20",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Công thức Vectơ",
+    "url": "/pages/l10.html?type=hi#Công_thức_Vectơ-lv3-22",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Phương pháp tọa độ trong mặt phẳng",
+    "url": "/pages/l10.html?type=hi#CHƯƠNG_III._PHƯƠNG_PHÁP_TỌA_ĐỘ_TRONG_MẶT_PHẲNG-lv1-38",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Tọa độ của vectơ",
+    "url": "/pages/l10.html?type=hi#Tọa_độ_của_vectơ-lv3-26",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Vectơ chỉ phương và vectơ pháp tuyến",
+    "url": "/pages/l10.html?type=hi#Vectơ_chỉ_phương_và_vectơ_pháp_tuyến-lv3-27",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Phương trình đường thẳng",
+    "url": "/pages/l10.html?type=hi#Phương_trình_đường_thẳng-lv3-28",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Vị trí tương đối và góc giữa hai đường thẳng",
+    "url": "/pages/l10.html?type=hi#Vị_trí_tương_đối_và_góc_giữa_hai_đường_thẳng-lv3-29",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Khoảng cách từ một điểm đến một đường thẳng",
+    "url": "/pages/l10.html?type=hi#Khoảng_cách_từ_một_điểm_đến_một_đường_thẳng-lv3-30",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Đường tròn trong mặt phẳng tọa độ",
+    "url": "/pages/l10.html?type=hi#Đường_tròn_trong_mặt_phẳng_tọa_độ-lv3-31",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Elip",
+    "url": "/pages/l10.html?type=hi#Elip-lv3-32",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Hypebol",
+    "url": "/pages/l10.html?type=hi#Hypebol-lv3-33",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Parabol",
+    "url": "/pages/l10.html?type=hi#Parabol-lv3-34",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
+    "title": "Công thức Phương pháp tọa độ trong mặt phẳng",
+    "url": "/pages/l10.html?type=hi#Công_thức_Phương_pháp_tọa_độ_trong_mặt_phẳng_($\\vec{a}_=_(a_1;_a_2)$,_$\\vec{b}_=_(b_1;_b_2)$)-lv3-36",
+    "meta": "Lớp 10",
+    "type": "hi"
+  },
+  {
     "title": "Hàm số lượng giác và phương trình lượng giác",
     "url": "/pages/l11.html?type=so#CHƯƠNG_I._HÀM_SỐ_LƯỢNG_GIÁC_VÀ_PHƯƠNG_TRÌNH_LƯỢNG_GIÁC-lv1-9",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Góc lượng giác",
     "url": "/pages/l11.html?type=so#Góc_lượng_giác-lv3-1",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Đơn vị Radian",
     "url": "/pages/l11.html?type=so#Đơn_vị_Radian-lv3-2",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Đường tròn lượng giác",
     "url": "/pages/l11.html?type=so#Đường_tròn_lượng_giác-lv3-3",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Giá trị lượng giác của góc",
     "url": "/pages/l11.html?type=so#Giá_trị_lượng_giác_của_góc_$\\alpha$-lv3-4",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Hàm số lượng giác",
     "url": "/pages/l11.html?type=so#Hàm_số_lượng_giác-lv3-5",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Bảng công thức Lượng giác và Phương trình lượng giác cơ bản",
     "url": "/pages/l11.html?type=so#Bảng_công_thức_Lượng_giác_&_Phương_trình_lượng_giác_cơ_bản_($k_\\in_\\mathbb{Z}$)-lv3-7",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Dãy số cấp số cộng và cấp số nhân",
     "url": "/pages/l11.html?type=so#CHƯƠNG_II._DÃY_SỐ._CẤP_SỐ_CỘNG_VÀ_CẤP_SỐ_NHÂN-lv1-18",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Dãy số vô hạn và hữu hạn",
     "url": "/pages/l11.html?type=so#Dãy_số_vô_hạn_&_hữu_hạn-lv3-11",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Tính đơn điệu và bị chặn",
     "url": "/pages/l11.html?type=so#Tính_đơn_điệu_và_bị_chặn-lv3-12",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Cấp số cộng CSC",
     "url": "/pages/l11.html?type=so#Cấp_số_cộng_(CSC)-lv3-13",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Cấp số nhân CSN",
     "url": "/pages/l11.html?type=so#Cấp_số_nhân_(CSN)-lv3-14",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Công thức Cấp số cộng và Cấp số nhân",
     "url": "/pages/l11.html?type=so#Công_thức_Cấp_số_cộng_và_Cấp_số_nhân_($n_\\in_\\mathbb{N}^*$)-lv3-16",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Các số đặc trưng đo xu thế trung tâm của mẫu số liệu ghép nhóm",
     "url": "/pages/l11.html?type=so#CHƯƠNG_III._CÁC_SỐ_ĐẶC_TRƯNG_ĐO_XU_THẾ_TRUNG_TÂM_CỦA_MẪU_SỐ_LIỆU_GHÉP_NHÓM-lv1-28",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Mẫu số liệu ghép nhóm",
     "url": "/pages/l11.html?type=so#Mẫu_số_liệu_ghép_nhóm-lv3-20",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Giá trị đại diện",
     "url": "/pages/l11.html?type=so#Giá_trị_đại_diện-lv3-21",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Các số đặc trưng đo xu thế trung tâm",
     "url": "/pages/l11.html?type=so#Các_số_đặc_trưng_đo_xu_thế_trung_tâm-lv3-22",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Công thức tính các số đặc trưng mẫu số liệu ghép nhóm",
     "url": "/pages/l11.html?type=so#Công_thức_tính_các_số_đặc_trưng_mẫu_số_liệu_ghép_nhóm_(cỡ_mẫu_$n_=_m_1_+_m_2_+_\\dots_+_m_k$)-lv3-24",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Tóm tắt các định lý quan hệ song song",
     "url": "/pages/l11.html?type=so#Tóm_tắt_các_định_lý_quan_hệ_song_song-lv3-26",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Giới hạn hàm số liên tục",
     "url": "/pages/l11.html?type=so#CHƯƠNG_IV._GIỚI_HẠN._HÀM_SỐ_LIÊN_TỤC-lv1-36",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Giới hạn hữu hạn của dãy số",
     "url": "/pages/l11.html?type=so#Giới_hạn_hữu_hạn_của_dãy_số-lv3-30",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Giới hạn của hàm số tại một điểm",
     "url": "/pages/l11.html?type=so#Giới_hạn_của_hàm_số_tại_một_điểm-lv3-31",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Hàm số liên tục",
     "url": "/pages/l11.html?type=so#Hàm_số_liên_tục-lv3-32",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Các giới hạn đặc biệt và định lý hàm số liên tục",
     "url": "/pages/l11.html?type=so#Các_giới_hạn_đặc_biệt_và_định_lý_hàm_số_liên_tục-lv3-34",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Hàm số mũ và hàm số lôgarit",
     "url": "/pages/l11.html?type=so#CHƯƠNG_V._HÀM_SỐ_MŨ_VÀ_HÀM_SỐ_LÔGARIT-lv1-44",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Lũy thừa với số mũ thực",
     "url": "/pages/l11.html?type=so#Lũy_thừa_với_số_mũ_thực-lv3-38",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Lôgarit",
     "url": "/pages/l11.html?type=so#Lôgarit-lv3-39",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Hàm số mũ và hàm số lôgarit",
     "url": "/pages/l11.html?type=so#Hàm_số_mũ_và_hàm_số_lôgarit-lv3-40",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Công thức Lũy thừa Lôgarit và Phương trình cơ bản",
     "url": "/pages/l11.html?type=so#Công_thức_Lũy_thừa,_Lôgarit_và_Phương_trình_cơ_bản_($a,_b,_c_>_0;_a,_c_\\neq_1$)-lv3-42",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Các quy tắc tính xác suất",
     "url": "/pages/l11.html?type=so#CHƯƠNG_VI._CÁC_QUY_TẮC_TÍNH_XÁC_SUẤT-lv1-52",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Biến cố hợp và biến cố giao",
     "url": "/pages/l11.html?type=so#Biến_cố_hợp_và_biến_cố_giao-lv3-46",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Biến cố xung khắc",
     "url": "/pages/l11.html?type=so#Biến_cố_xung_khắc-lv3-47",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Biến cố độc lập",
     "url": "/pages/l11.html?type=so#Biến_cố_độc_lập-lv3-48",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Các quy tắc tính xác suất",
     "url": "/pages/l11.html?type=so#Các_quy_tắc_tính_xác_suất-lv3-50",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Đạo hàm",
     "url": "/pages/l11.html?type=so#CHƯƠNG_VII._ĐẠO_HÀM-lv1-61",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Đạo hàm tại một điểm",
     "url": "/pages/l11.html?type=so#Đạo_hàm_tại_một_điểm-lv3-54",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Ý nghĩa hình học",
     "url": "/pages/l11.html?type=so#Ý_nghĩa_hình_học-lv3-55",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Ý nghĩa vật lý",
     "url": "/pages/l11.html?type=so#Ý_nghĩa_vật_lý-lv3-56",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Đạo hàm cấp hai",
     "url": "/pages/l11.html?type=so#Đạo_hàm_cấp_hai-lv3-57",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Bảng công thức Đạo hàm và Phương trình tiếp tuyến",
     "url": "/pages/l11.html?type=so#Bảng_công_thức_Đạo_hàm_và_Phương_trình_tiếp_tuyến-lv3-59",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "so"
   },
   {
     "title": "Đường thẳng và mặt phẳng quan hệ song song trong không gian",
     "url": "/pages/l11.html?type=hi#CHƯƠNG_I._ĐƯỜNG_THẲNG_VÀ_MẶT_PHẲNG._QUAN_HỆ_SONG_SONG_TRONG_KHÔNG_GIAN-lv1-9",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "hi"
   },
   {
     "title": "Tiên đề xác định mặt phẳng",
     "url": "/pages/l11.html?type=hi#Tiên_đề_xác_định_mặt_phẳng-lv3-1",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "hi"
   },
   {
     "title": "Hình chóp và hình tứ diện",
     "url": "/pages/l11.html?type=hi#Hình_chóp_và_hình_tứ_diện-lv3-2",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "hi"
   },
   {
     "title": "Hai đường thẳng song song và chéo nhau",
     "url": "/pages/l11.html?type=hi#Hai_đường_thẳng_song_song_&_chéo_nhau-lv3-3",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "hi"
   },
   {
     "title": "Đường thẳng song song mặt phẳng và Hai mặt phẳng song song",
     "url": "/pages/l11.html?type=hi#Đường_thẳng_song_song_mặt_phẳng_&_Hai_mặt_phẳng_song_song-lv3-4",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "hi"
   },
   {
     "title": "Hình lăng trụ hình hộp và phép chiếu song song",
     "url": "/pages/l11.html?type=hi#Hình_lăng_trụ,_hình_hộp_và_phép_chiếu_song_song-lv3-5",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "hi"
   },
   {
     "title": "Hệ thống ký hiệu và định lý quan hệ song song",
     "url": "/pages/l11.html?type=hi#Hệ_thống_ký_hiệu_&_định_lý_quan_hệ_song_song-lv3-7",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "hi"
   },
   {
     "title": "Quan hệ vuông góc trong không gian",
     "url": "/pages/l11.html?type=hi#CHƯƠNG_II._QUAN_HỆ_VUÔNG_GÓC_TRONG_KHÔNG_GIAN-lv1-19",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "hi"
   },
   {
     "title": "Góc giữa hai đường thẳng",
     "url": "/pages/l11.html?type=hi#Góc_giữa_hai_đường_thẳng-lv3-11",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "hi"
   },
   {
     "title": "Đường thẳng vuông góc với mặt phẳng",
     "url": "/pages/l11.html?type=hi#Đường_thẳng_vuông_góc_với_mặt_phẳng-lv3-12",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "hi"
   },
   {
     "title": "Phép chiếu vuông góc và Góc giữa đường thẳng và mặt phẳng",
     "url": "/pages/l11.html?type=hi#Phép_chiếu_vuông_góc_&_Góc_giữa_đường_thẳng_và_mặt_phẳng-lv3-13",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "hi"
   },
   {
     "title": "Góc nhị diện và hai mặt phẳng vuông góc",
     "url": "/pages/l11.html?type=hi#Góc_nhị_diện_và_hai_mặt_phẳng_vuông_góc-lv3-14",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "hi"
   },
   {
     "title": "Khoảng cách",
     "url": "/pages/l11.html?type=hi#Khoảng_cách-lv3-15",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "hi"
   },
   {
     "title": "Công thức Hình học không gian 11 Góc Khoảng cách và Thể tích",
     "url": "/pages/l11.html?type=hi#Công_thức_Hình_học_không_gian_11_(Góc,_Khoảng_cách_&_Thể_tích)-lv3-17",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "hi"
   },
   {
     "title": "Phép dời hình và phép đồng dạng trong mặt phẳng bổ trợ nâng cao",
     "url": "/pages/l11.html?type=hi#CHƯƠNG_III._PHÉP_DỜI_HÌNH_VÀ_PHÉP_ĐỒNG_DẠNG_TRONG_MẶT_PHẲNG_(BỔ_TRỢ_NÂNG_CAO)-lv1-27",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "hi"
   },
   {
     "title": "Phép biến hình và Phép dời hình",
     "url": "/pages/l11.html?type=hi#Phép_biến_hình_&_Phép_dời_hình-lv3-21",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "hi"
   },
   {
     "title": "Các phép dời hình cơ bản",
     "url": "/pages/l11.html?type=hi#Các_phép_dời_hình_cơ_bản-lv3-22",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "hi"
   },
   {
     "title": "Phép vị tự và Phép đồng dạng",
     "url": "/pages/l11.html?type=hi#Phép_vị_tự_và_Phép_đồng_dạng-lv3-23",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "hi"
   },
   {
     "title": "Biểu thức tọa độ các phép biến hình trong mặt phẳng Oxy",
     "url": "/pages/l11.html?type=hi#Biểu_thức_tọa_độ_các_phép_biến_hình_trong_mặt_phẳng_$Oxy$_($M(x;_y)_\\mapsto_M'(x';_y')$)-lv3-25",
-    "meta": "Lớp 11"
+    "meta": "Lớp 11",
+    "type": "hi"
   },
   {
     "title": "Ứng dụng đạo hàm để khảo sát và vẽ đồ thị của hàm số",
     "url": "/pages/l12.html?type=so#CHƯƠNG_I._ỨNG_DỤNG_ĐẠO_HÀM_ĐỂ_KHẢO_SÁT_VÀ_VẼ_ĐỒ_THỊ_CỦA_HÀM_SỐ-lv1-14",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Tính đơn điệu của hàm số",
     "url": "/pages/l12.html?type=so#Tính_đơn_điệu_của_hàm_số-lv3-1",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Dấu của đạo hàm và tính đơn điệu",
     "url": "/pages/l12.html?type=so#Dấu_của_đạo_hàm_và_tính_đơn_điệu-lv3-2",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Cực trị của hàm số",
     "url": "/pages/l12.html?type=so#Cực_trị_của_hàm_số-lv3-3",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Giá trị lớn nhất giá trị nhỏ nhất",
     "url": "/pages/l12.html?type=so#Giá_trị_lớn_nhất,_giá_trị_nhỏ_nhất-lv3-4",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Đường tiệm cận ngang",
     "url": "/pages/l12.html?type=so#Đường_tiệm_cận_ngang-lv3-5",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Đường tiệm cận đứng",
     "url": "/pages/l12.html?type=so#Đường_tiệm_cận_đứng-lv3-6",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Đường tiệm cận xiên",
     "url": "/pages/l12.html?type=so#Đường_tiệm_cận_xiên-lv3-7",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Sơ đồ khảo sát và vẽ đồ thị hàm số",
     "url": "/pages/l12.html?type=so#Sơ_đồ_khảo_sát_và_vẽ_đồ_thị_hàm_số-lv3-8",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Ba dạng hàm số thường khảo sát",
     "url": "/pages/l12.html?type=so#Ba_dạng_hàm_số_thường_khảo_sát-lv3-9",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Ứng dụng vào bài toán thực tế",
     "url": "/pages/l12.html?type=so#Ứng_dụng_vào_bài_toán_thực_tế-lv3-10",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Công thức Ứng dụng đạo hàm để khảo sát hàm số",
     "url": "/pages/l12.html?type=so#Công_thức_Ứng_dụng_đạo_hàm_để_khảo_sát_hàm_số-lv3-12",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm",
     "url": "/pages/l12.html?type=so#CHƯƠNG_II._CÁC_SỐ_ĐẶC_TRƯNG_ĐO_MỨC_ĐỘ_PHÂN_TÁN_CỦA_MẪU_SỐ_LIỆU_GHÉP_NHÓM-lv1-25",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Mẫu số liệu ghép nhóm",
     "url": "/pages/l12.html?type=so#Mẫu_số_liệu_ghép_nhóm-lv3-16",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Khoảng biến thiên",
     "url": "/pages/l12.html?type=so#Khoảng_biến_thiên-lv3-17",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Khoảng tứ phân vị",
     "url": "/pages/l12.html?type=so#Khoảng_tứ_phân_vị-lv3-18",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Phương sai",
     "url": "/pages/l12.html?type=so#Phương_sai-lv3-19",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Độ lệch chuẩn",
     "url": "/pages/l12.html?type=so#Độ_lệch_chuẩn-lv3-20",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "So sánh độ phân tán của hai mẫu",
     "url": "/pages/l12.html?type=so#So_sánh_độ_phân_tán_của_hai_mẫu-lv3-21",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Công thức tính các số đặc trưng đo mức độ phân tán",
     "url": "/pages/l12.html?type=so#Công_thức_tính_các_số_đặc_trưng_đo_mức_độ_phân_tán_(cỡ_mẫu_$n_=_m_1_+_m_2_+_\\dots_+_m_k$,_tần_số_tích_lũy_$cf_i_=_m_1_+_\\dots_+_m_i$,_$cf_0_=_0$)-lv3-23",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Nguyên hàm và tích phân",
     "url": "/pages/l12.html?type=so#CHƯƠNG_III._NGUYÊN_HÀM_VÀ_TÍCH_PHÂN-lv1-39",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Nguyên hàm",
     "url": "/pages/l12.html?type=so#Nguyên_hàm-lv3-27",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Tính chất của nguyên hàm",
     "url": "/pages/l12.html?type=so#Tính_chất_của_nguyên_hàm-lv3-28",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Tích phân",
     "url": "/pages/l12.html?type=so#Tích_phân-lv3-29",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Tính chất của tích phân",
     "url": "/pages/l12.html?type=so#Tính_chất_của_tích_phân-lv3-30",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Ý nghĩa hình học của tích phân",
     "url": "/pages/l12.html?type=so#Ý_nghĩa_hình_học_của_tích_phân-lv3-31",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Diện tích hình phẳng",
     "url": "/pages/l12.html?type=so#Diện_tích_hình_phẳng-lv3-32",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Thể tích vật thể",
     "url": "/pages/l12.html?type=so#Thể_tích_vật_thể-lv3-33",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Ứng dụng trong vật lí",
     "url": "/pages/l12.html?type=so#Ứng_dụng_trong_vật_lí-lv3-34",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Đổi biến số và tích phân từng phần bổ trợ",
     "url": "/pages/l12.html?type=so#Đổi_biến_số_và_tích_phân_từng_phần_(bổ_trợ)-lv3-35",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Bảng nguyên hàm tích phân và ứng dụng",
     "url": "/pages/l12.html?type=so#Bảng_nguyên_hàm,_tích_phân_và_ứng_dụng_($C_\\in_\\mathbb{R}$)-lv3-37",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Xác suất có điều kiện",
     "url": "/pages/l12.html?type=so#CHƯƠNG_IV._XÁC_SUẤT_CÓ_ĐIỀU_KIỆN-lv1-50",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Xác suất có điều kiện",
     "url": "/pages/l12.html?type=so#Xác_suất_có_điều_kiện-lv3-41",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Công thức nhân xác suất",
     "url": "/pages/l12.html?type=so#Công_thức_nhân_xác_suất-lv3-42",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Tính chất của xác suất có điều kiện",
     "url": "/pages/l12.html?type=so#Tính_chất_của_xác_suất_có_điều_kiện-lv3-43",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Công thức xác suất toàn phần",
     "url": "/pages/l12.html?type=so#Công_thức_xác_suất_toàn_phần-lv3-44",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Công thức Bayes",
     "url": "/pages/l12.html?type=so#Công_thức_Bayes-lv3-45",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Sơ đồ hình cây",
     "url": "/pages/l12.html?type=so#Sơ_đồ_hình_cây-lv3-46",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Các công thức xác suất có điều kiện",
     "url": "/pages/l12.html?type=so#Các_công_thức_xác_suất_có_điều_kiện-lv3-48",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "so"
   },
   {
     "title": "Vectơ và hệ tọa độ trong không gian",
     "url": "/pages/l12.html?type=hi#CHƯƠNG_I._VECTƠ_VÀ_HỆ_TỌA_ĐỘ_TRONG_KHÔNG_GIAN-lv1-12",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "hi"
   },
   {
     "title": "Vectơ trong không gian",
     "url": "/pages/l12.html?type=hi#Vectơ_trong_không_gian-lv3-1",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "hi"
   },
   {
     "title": "Hai vectơ bằng nhau đối nhau cùng phương",
     "url": "/pages/l12.html?type=hi#Hai_vectơ_bằng_nhau,_đối_nhau,_cùng_phương-lv3-2",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "hi"
   },
   {
     "title": "Tổng và hiệu hai vectơ",
     "url": "/pages/l12.html?type=hi#Tổng_và_hiệu_hai_vectơ-lv3-3",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "hi"
   },
   {
     "title": "Tích của một số với một vectơ",
     "url": "/pages/l12.html?type=hi#Tích_của_một_số_với_một_vectơ-lv3-4",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "hi"
   },
   {
     "title": "Góc giữa hai vectơ và tích vô hướng",
     "url": "/pages/l12.html?type=hi#Góc_giữa_hai_vectơ_và_tích_vô_hướng-lv3-5",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "hi"
   },
   {
     "title": "Hệ trục tọa độ Oxyz",
     "url": "/pages/l12.html?type=hi#Hệ_trục_tọa_độ_$Oxyz$-lv3-6",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "hi"
   },
   {
     "title": "Tọa độ của vectơ và của điểm",
     "url": "/pages/l12.html?type=hi#Tọa_độ_của_vectơ_và_của_điểm-lv3-7",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "hi"
   },
   {
     "title": "Tích có hướng của hai vectơ bổ trợ",
     "url": "/pages/l12.html?type=hi#Tích_có_hướng_của_hai_vectơ_(bổ_trợ)-lv3-8",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "hi"
   },
   {
     "title": "Công thức tọa độ trong không gian",
     "url": "/pages/l12.html?type=hi#Công_thức_tọa_độ_trong_không_gian_($\\vec{a}_=_(a_1;_a_2;_a_3)$,_$\\vec{b}_=_(b_1;_b_2;_b_3)$,_$k_\\in_\\mathbb{R}$)-lv3-10",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "hi"
   },
   {
     "title": "Phương pháp tọa độ trong không gian",
     "url": "/pages/l12.html?type=hi#CHƯƠNG_II._PHƯƠNG_PHÁP_TỌA_ĐỘ_TRONG_KHÔNG_GIAN-lv1-26",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "hi"
   },
   {
     "title": "Vectơ pháp tuyến của mặt phẳng",
     "url": "/pages/l12.html?type=hi#Vectơ_pháp_tuyến_của_mặt_phẳng-lv3-14",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "hi"
   },
   {
     "title": "Phương trình mặt phẳng",
     "url": "/pages/l12.html?type=hi#Phương_trình_mặt_phẳng-lv3-15",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "hi"
   },
   {
     "title": "Vị trí tương đối của hai mặt phẳng",
     "url": "/pages/l12.html?type=hi#Vị_trí_tương_đối_của_hai_mặt_phẳng-lv3-16",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "hi"
   },
   {
     "title": "Vectơ chỉ phương của đường thẳng",
     "url": "/pages/l12.html?type=hi#Vectơ_chỉ_phương_của_đường_thẳng-lv3-17",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "hi"
   },
   {
     "title": "Phương trình đường thẳng",
     "url": "/pages/l12.html?type=hi#Phương_trình_đường_thẳng-lv3-18",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "hi"
   },
   {
     "title": "Mặt cầu",
     "url": "/pages/l12.html?type=hi#Mặt_cầu-lv3-19",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "hi"
   },
   {
     "title": "Góc trong không gian",
     "url": "/pages/l12.html?type=hi#Góc_trong_không_gian-lv3-20",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "hi"
   },
   {
     "title": "Khoảng cách từ một điểm đến mặt phẳng",
     "url": "/pages/l12.html?type=hi#Khoảng_cách_từ_một_điểm_đến_mặt_phẳng-lv3-21",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "hi"
   },
   {
     "title": "Khoảng cách từ một điểm đến đường thẳng bổ trợ",
     "url": "/pages/l12.html?type=hi#Khoảng_cách_từ_một_điểm_đến_đường_thẳng_(bổ_trợ)-lv3-22",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "hi"
   },
   {
     "title": "Công thức Phương pháp tọa độ trong không gian",
     "url": "/pages/l12.html?type=hi#Công_thức_Phương_pháp_tọa_độ_trong_không_gian-lv3-24",
-    "meta": "Lớp 12"
+    "meta": "Lớp 12",
+    "type": "hi"
   }
 ]

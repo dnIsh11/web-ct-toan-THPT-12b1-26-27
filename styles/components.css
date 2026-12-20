@@ -1,0 +1,42 @@
+/* Thành phần dùng chung: infobox, mục lục trong bài */
+
+.infobox {
+    float: right;
+    width: 19rem;
+    margin: .25rem 0 1rem 1.5rem;
+    border: 1px solid var(--rule);
+    background: var(--panel);
+    font: 400 .86rem/1.5 var(--sans);
+}
+.infobox-title {
+    padding: .5rem .75rem;
+    background: var(--accent);
+    color: #fff;
+    font: 600 .95rem var(--sans);
+    text-align: center;
+}
+.infobox table { width: 100%; border-collapse: collapse; }
+.infobox th, .infobox td {
+    padding: .45rem .7rem;
+    vertical-align: top;
+    text-align: left;
+    border-top: 1px solid var(--rule);
+}
+.infobox th { width: 38%; font-weight: 600; background: var(--accent-soft); }
+
+.toc {
+    display: inline-block;
+    min-width: 15rem;
+    margin: .75rem 0 .5rem;
+    padding: .7rem 1.2rem .8rem .9rem;
+    border: 1px solid var(--rule);
+    background: var(--panel);
+    font: 400 .9rem/1.6 var(--sans);
+}
+.toc-title { margin-bottom: .3rem; font-weight: 600; text-align: center; }
+.toc ol { margin: 0; padding-left: 1.4rem; }
+.toc ol ol { padding-left: 1.2rem; }
+
+@media (max-width: 820px) {
+    .infobox { float: none; width: 100%; margin: 0 0 1rem; }
+}

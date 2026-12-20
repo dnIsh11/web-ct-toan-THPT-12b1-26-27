@@ -31,8 +31,8 @@ export function standard_render(){
 <a class="site-logo" href="/index.html">
     <span class="logo-mark" aria-hidden="true">π</span>
     <span class="logo-text">
-        <strong>WEB TỔNG HỢP CT TOÁN THPT</strong>
-        <small>Bách khoa toàn thư Toán học phổ thông</small>
+        <strong>TOÁN HỌC TOÀN DIỆN</strong>
+        <small>Bách khoa Toán học phổ thông</small>
     </span>
 </a>
 <nav class="topbox">
@@ -80,6 +80,54 @@ export function standard_render(){
     HEAD.insertAdjacentHTML("beforeend",header);
 }
 
+export async function render_single_opt_pages(html_name, data_path){
+    const insertbody = () => {
+    standard_render()
+    const sidebar = 
+`
+<h2>Mục lục</h2>
+<div class="sidebox sticky">
+    <div class='header-linkbox-buttons'>
+        <button class='selectbutton selectbutton-onActive-true' id='daiso' style='display:none'>Đại số</button>
+        <button class='selectbutton selectbutton-onActive-false' id='hinhhoc' style='display:none'>Hình học</button>
+    </div>
+    <nav class='linkcontainer'>
+        <ul class='container-show-true' id='ldaiso'></ul>
+        <ul class='container-show-false' id='lhinhhoc'></ul>
+    </nav>
+</div>
+`;
+    const content =
+`
+<h1 class="maintitle">${html_name}</h1>
+<p class="tagline">Từ Toán Học Toàn Diện, nơi tổng hợp chương trình Toán phổ thông</p>
+<div class="page_container">
+    <div class="vector-content">
+        <div class="body">
+            <div id="content-so" class="container-show-true"></div>
+            <div id="content-hi" class="container-show-false"></div>
+        </div>
+    </div>
+</div>
+`;
+
+    const SIDEBAR = document.querySelector('.sidebar');
+    const CONTENT = document.querySelector('.m-content');
+
+    SIDEBAR.innerHTML = sidebar;
+    CONTENT.innerHTML = content;
+
+    loadAndRender(data_path, ".body #content-so", "#ldaiso");
+    }
+
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", insertbody);
+    } else {
+        insertbody();
+    }
+}
+
 
 export async function render_content_pages(html_name, data_path=[]){
     const insertbody = () => {
@@ -101,7 +149,7 @@ export async function render_content_pages(html_name, data_path=[]){
     const content =
 `
 <h1 class="maintitle">${html_name}</h1>
-<p class="tagline">Từ Bách khoa Toán THPT, nơi tổng hợp chương trình Toán phổ thông</p>
+<p class="tagline">Từ Toán Học Toàn Diện, nơi tổng hợp chương trình Toán phổ thông</p>
 <div class="page_container">
     <div class="vector-content">
         <div class="body">

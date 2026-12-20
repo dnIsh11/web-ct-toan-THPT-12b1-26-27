@@ -2,7 +2,7 @@
     'use strict';
 
     const NAV = '.linkcontainer';
-    const OFFSET = 50;                       // tiêu đề chạm vạch này (px từ mép trên) là "đang đọc"
+    const OFFSET = 150;                       // tiêu đề chạm vạch này (px từ mép trên) là "đang đọc"
     const EXPANDED = 'vector-toc-list-item-expanded';
     const ACTIVE = 'vector-toc-list-item-active';
     const CURRENT = 'vector-toc-list-item-current';

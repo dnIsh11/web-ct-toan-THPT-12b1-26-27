@@ -1,0 +1,127 @@
+/* Mục lục bên trái (sidebar) */
+
+.sidebar {
+    grid-area: toc;
+    position: sticky;
+    top: calc(var(--bar-h) + 1rem);
+    padding: .5rem 1.25rem 1rem .5rem;
+    font: 400 .88rem var(--sans);
+    max-height: calc(100vh - var(--bar-h) - 2rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+}
+.sidebar h2 {
+    margin: 0 0 .5rem;
+    padding-bottom: .3rem;
+    font: 600 .95rem var(--sans);
+    color: var(--muted);
+    border-bottom: 1px solid var(--rule);
+}
+.sidebar ul { list-style: none; margin: 0; padding: 0; }
+.sidebar li { margin: 0; }
+.sidebar a { display: block; padding: .3rem 0; }
+
+/* ===== Mục lục (sidebar) ===== */
+.sidebox { font: 400 .88rem/1.45 var(--sans); }
+
+.sidebox .selectbutton {
+    margin: 0 .25rem .5rem 0;
+    padding: .3rem .7rem;
+    font: 500 .85rem var(--sans);
+    border: 1px solid;
+    border-radius: 3px;
+    cursor: pointer;
+}
+.sidebox .selectbutton.selectbutton-onActive-false {
+    color: var(--accent);
+    background: var(--paper);
+    border-color: var(--rule);
+
+}
+.sidebox .selectbutton:hover { background: var(--accent-soft); }
+.sidebox .selectbutton:active,
+.sidebox .selectbutton.selectbutton-onActive-true {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+}
+
+.sidebox a { display: block; padding: .25rem 0; }
+.sidebox .selectbutton.selectbutton-onActive-true:hover {background: var(--accent);}
+
+/* chỉ hiện một danh sách mục lục tại một thời điểm */
+.container-show-false { display: none; }
+.container-show-true { display: block; }
+
+/* danh sách liên kết */
+
+.sidebox .vector-toc-link, .sidebox .vector-toc-link:visited { color: var(--link); }
+.sidebox .vector-toc-list { list-style: none; margin: 0; padding: 0; }
+.sidebox .vector-toc-list-level-2 { padding-left: .9rem; }
+
+.vector-toc-list-item { position: relative; }
+
+
+/* mục con: thụt vào, có đường kẻ dọc bên trái */
+.linkcontainer .vector-toc-list .vector-toc-list {
+    margin: 0 0 .3rem .75rem;
+    padding-left: .6rem;
+    border-left: 1px solid var(--rule);
+}
+.linkcontainer .vector-toc-link {
+    padding: .3rem .4rem .3rem 1.6rem;
+    border-left: 3px solid transparent;
+}
+.linkcontainer .vector-toc-link:hover {
+    background: var(--accent-soft);
+    text-decoration: none;
+}
+
+/* mặc định ẩn các mục con (chỉ khi JS đã gắn nút bật/tắt) */
+.vector-toc-collapsible:not(.vector-toc-list-item-expanded) > .vector-toc-list { display: none; }
+
+/* nút mở/đóng: vuông, không hiệu ứng */
+.vector-toc-toggle {
+    position: absolute;
+    top: .14rem;
+    left: 0;
+    display: grid;
+    place-items: center;
+    width: 1.5rem;
+    height: 1.5rem;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    transition: background-color .2s ease;
+    border: 0;
+    border-radius: 3;
+    cursor: pointer;
+}
+.vector-toc-toggle:hover { background: rgba(0, 0, 0, .08); }
+.vector-toc-toggle::before {
+    content: "";
+    width: .42rem;
+    height: .42rem;
+    border: solid var(--muted);
+    border-width: 0 2px 2px 0;
+    transform: translateY(2px) rotate(-45deg);
+    transition: transform .2s;
+}
+.vector-toc-list-item-expanded > .vector-toc-toggle::before {
+   transform: translateY(2px) rotate(45deg);
+}
+.vector-toc-text p {
+    margin: 0rem;
+}
+/* mục đang đọc */
+.sidebox .vector-toc-list-item-active > .vector-toc-link,
+.sidebox .vector-toc-list-item-active > .vector-toc-link:visited { color: #000; }
+.sidebox .vector-toc-list-item-current > .vector-toc-link { font-weight: 700; }
+
+@media (max-width: 820px) {
+    .sidebar { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .vector-toc-toggle::before { transition: none; }
+}

@@ -1,0 +1,728 @@
+[
+  {
+    "type": "section",
+    "level": 1,
+    "name": "CHƯƠNG I. HỆ THỨC LƯỢNG TRONG TAM GIÁC",
+    "data": [
+      {
+        "type": "section",
+        "level": 2,
+        "name": "1. Lịch sử hình thành và phát triển",
+        "data": [
+          {
+            "type": "text",
+            "data": " Lượng giác ra đời từ nhu cầu đo đạc thiên văn: Hipparchus (thế kỷ II TCN) lập bảng dây cung đầu tiên, và Claudius Ptolemy (khoảng năm 150) hoàn thiện trong bộ sách Almagest. Các nhà toán học Ả Rập như al-Battani và Nasir al-Din al-Tusi (thế kỷ XIII) biến lượng giác thành một ngành riêng, trong đó định lí sin được phát biểu cho tam giác bất kì. Định lí côsin có nguồn gốc từ mệnh đề trong bộ Cơ sở của Euclid và được al-Kashi (năm 1427) viết thành công thức gần với dạng hiện nay. Công thức tính diện tích tam giác theo ba cạnh được Heron ở Alexandria ghi lại vào thế kỷ I. Regiomontanus (năm 1464) trình bày hệ thống lượng giác phẳng và cầu trong cuốn De triangulis omnimodis. "
+          }
+        ],
+        "id": 0
+      },
+      {
+        "type": "section",
+        "level": 2,
+        "name": "2. Các khái niệm cơ bản",
+        "data": [
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Giá trị lượng giác của một góc từ $0^\\circ$ đến $180^\\circ$",
+            "data": [
+              {
+                "type": "text",
+                "data": " Trên nửa đường tròn đơn vị, với góc $\\alpha$ ($0^\\circ \\le \\alpha \\le 180^\\circ$) lấy điểm $M(x_0; y_0)$ sao cho $\\widehat{xOM} = \\alpha$. Khi đó $\\sin\\alpha = y_0$ (tung độ), $\\cos\\alpha = x_0$ (hoành độ), $\\tan\\alpha = \\frac{y_0}{x_0}$ ($\\alpha \\neq 90^\\circ$), $\\cot\\alpha = \\frac{x_0}{y_0}$ ($\\alpha \\neq 0^\\circ$ và $\\alpha \\neq 180^\\circ$). "
+              }
+            ],
+            "id": 1
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Quan hệ giữa các giá trị lượng giác",
+            "data": [
+              {
+                "type": "text",
+                "data": " Hai góc bù nhau có $\\sin$ bằng nhau, còn $\\cos$, $\\tan$, $\\cot$ đối nhau. Hai góc phụ nhau có $\\sin$ góc này bằng $\\cos$ góc kia. Giá trị lượng giác của các góc đặc biệt được tra trong bảng ở phần công thức. "
+              }
+            ],
+            "id": 2
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Quy ước ký hiệu tam giác $ABC$",
+            "data": [
+              {
+                "type": "text",
+                "data": " Các cạnh $a = BC$, $b = CA$, $c = AB$; các góc $A, B, C$; nửa chu vi $p = \\frac{a + b + c}{2}$; bán kính đường tròn ngoại tiếp $R$ và nội tiếp $r$; đường cao $h_a$ hạ từ $A$; đường trung tuyến $m_a$ kẻ từ $A$; diện tích $S$. "
+              }
+            ],
+            "id": 3
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Định lí côsin",
+            "data": [
+              {
+                "type": "text",
+                "data": " Trong tam giác $ABC$, bình phương một cạnh bằng tổng bình phương hai cạnh còn lại trừ hai lần tích hai cạnh đó nhân với côsin của góc xen giữa. Khi $C = 90^\\circ$ định lí trở thành định lí Pythagore. "
+              }
+            ],
+            "id": 4
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Định lí sin",
+            "data": [
+              {
+                "type": "text",
+                "data": " Trong tam giác $ABC$, tỉ số giữa mỗi cạnh và sin của góc đối diện bằng nhau và bằng đường kính $2R$ của đường tròn ngoại tiếp tam giác. "
+              }
+            ],
+            "id": 5
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Giải tam giác",
+            "data": [
+              {
+                "type": "text",
+                "data": " Là tìm các yếu tố còn lại (cạnh, góc) khi đã biết một số yếu tố của tam giác. Dùng định lí côsin khi biết hai cạnh và góc xen giữa hoặc biết ba cạnh; dùng định lí sin khi biết một cạnh và hai góc hoặc hai cạnh và góc đối. "
+              }
+            ],
+            "id": 6
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Diện tích tam giác",
+            "data": [
+              {
+                "type": "text",
+                "data": " Có thể tính theo đáy và chiều cao, theo hai cạnh và góc xen giữa, theo bán kính đường tròn ngoại tiếp hoặc nội tiếp, hoặc theo ba cạnh bằng công thức Heron. "
+              }
+            ],
+            "id": 7
+          },
+          {
+            "type": "img",
+            "src": "/assets/content/hh10_hinh1.png",
+            "align": "center",
+            "name": "Hình 1.1: Giá trị lượng giác của góc α trên nửa đường tròn đơn vị và các yếu tố của tam giác ABC."
+          }
+        ],
+        "id": 8
+      },
+      {
+        "type": "section",
+        "level": 2,
+        "name": "3. Hệ thống công thức trọng tâm",
+        "data": [
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Bảng công thức Giá trị lượng giác và Hệ thức lượng trong tam giác",
+            "data": [
+              {
+                "type": "text",
+                "data": " Định nghĩa giá trị lượng giác của $\\alpha$ ($0^\\circ \\le \\alpha \\le 180^\\circ$), $M(x_0; y_0)$ trên nửa đường tròn đơn vị: "
+              },
+              {
+                "type": "text",
+                "data": " - $\\sin\\alpha = y_0$; $\\quad \\cos\\alpha = x_0$; $\\quad \\tan\\alpha = \\frac{\\sin\\alpha}{\\cos\\alpha}$ ($\\alpha \\neq 90^\\circ$); $\\quad \\cot\\alpha = \\frac{\\cos\\alpha}{\\sin\\alpha}$ ($\\alpha \\neq 0^\\circ, 180^\\circ$) "
+              },
+              {
+                "type": "text",
+                "data": " Hệ thức cơ bản: "
+              },
+              {
+                "type": "text",
+                "data": " - $\\sin^2\\alpha + \\cos^2\\alpha = 1$; $\\quad \\tan\\alpha \\cdot \\cot\\alpha = 1$ "
+              },
+              {
+                "type": "text",
+                "data": " - $1 + \\tan^2\\alpha = \\frac{1}{\\cos^2\\alpha}$ ($\\alpha \\neq 90^\\circ$); $\\quad 1 + \\cot^2\\alpha = \\frac{1}{\\sin^2\\alpha}$ ($\\alpha \\neq 0^\\circ, 180^\\circ$) "
+              },
+              {
+                "type": "text",
+                "data": " Hai góc bù nhau, hai góc phụ nhau: "
+              },
+              {
+                "type": "text",
+                "data": " - $\\sin(180^\\circ - \\alpha) = \\sin\\alpha$; $\\quad \\cos(180^\\circ - \\alpha) = -\\cos\\alpha$ "
+              },
+              {
+                "type": "text",
+                "data": " - $\\tan(180^\\circ - \\alpha) = -\\tan\\alpha$; $\\quad \\cot(180^\\circ - \\alpha) = -\\cot\\alpha$ "
+              },
+              {
+                "type": "text",
+                "data": " - $\\sin(90^\\circ - \\alpha) = \\cos\\alpha$; $\\quad \\cos(90^\\circ - \\alpha) = \\sin\\alpha$ "
+              },
+              {
+                "type": "text",
+                "data": " Giá trị lượng giác của các góc đặc biệt: "
+              },
+              {
+                "type": "text",
+                "data": " - $\\alpha = 0^\\circ$: $\\sin = 0$, $\\cos = 1$, $\\tan = 0$, $\\cot$ không xác định "
+              },
+              {
+                "type": "text",
+                "data": " - $\\alpha = 30^\\circ$: $\\sin = \\frac{1}{2}$, $\\cos = \\frac{\\sqrt{3}}{2}$, $\\tan = \\frac{\\sqrt{3}}{3}$, $\\cot = \\sqrt{3}$ "
+              },
+              {
+                "type": "text",
+                "data": " - $\\alpha = 45^\\circ$: $\\sin = \\frac{\\sqrt{2}}{2}$, $\\cos = \\frac{\\sqrt{2}}{2}$, $\\tan = 1$, $\\cot = 1$ "
+              },
+              {
+                "type": "text",
+                "data": " - $\\alpha = 60^\\circ$: $\\sin = \\frac{\\sqrt{3}}{2}$, $\\cos = \\frac{1}{2}$, $\\tan = \\sqrt{3}$, $\\cot = \\frac{\\sqrt{3}}{3}$ "
+              },
+              {
+                "type": "text",
+                "data": " - $\\alpha = 90^\\circ$: $\\sin = 1$, $\\cos = 0$, $\\tan$ không xác định, $\\cot = 0$ "
+              },
+              {
+                "type": "text",
+                "data": " - $\\alpha = 120^\\circ$: $\\sin = \\frac{\\sqrt{3}}{2}$, $\\cos = -\\frac{1}{2}$, $\\tan = -\\sqrt{3}$, $\\cot = -\\frac{\\sqrt{3}}{3}$ "
+              },
+              {
+                "type": "text",
+                "data": " - $\\alpha = 135^\\circ$: $\\sin = \\frac{\\sqrt{2}}{2}$, $\\cos = -\\frac{\\sqrt{2}}{2}$, $\\tan = -1$, $\\cot = -1$ "
+              },
+              {
+                "type": "text",
+                "data": " - $\\alpha = 150^\\circ$: $\\sin = \\frac{1}{2}$, $\\cos = -\\frac{\\sqrt{3}}{2}$, $\\tan = -\\frac{\\sqrt{3}}{3}$, $\\cot = -\\sqrt{3}$ "
+              },
+              {
+                "type": "text",
+                "data": " - $\\alpha = 180^\\circ$: $\\sin = 0$, $\\cos = -1$, $\\tan = 0$, $\\cot$ không xác định "
+              },
+              {
+                "type": "text",
+                "data": " Định lí côsin: "
+              },
+              {
+                "type": "text",
+                "data": " - $a^2 = b^2 + c^2 - 2bc\\cos A$; $\\quad b^2 = a^2 + c^2 - 2ac\\cos B$; $\\quad c^2 = a^2 + b^2 - 2ab\\cos C$ "
+              },
+              {
+                "type": "text",
+                "data": " - $\\cos A = \\frac{b^2 + c^2 - a^2}{2bc}$ "
+              },
+              {
+                "type": "text",
+                "data": " Định lí sin: $\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R$. "
+              },
+              {
+                "type": "text",
+                "data": " Diện tích tam giác $ABC$: "
+              },
+              {
+                "type": "text",
+                "data": " - $S = \\frac{1}{2}ah_a = \\frac{1}{2}bh_b = \\frac{1}{2}ch_c$; $\\quad S = \\frac{1}{2}bc\\sin A = \\frac{1}{2}ac\\sin B = \\frac{1}{2}ab\\sin C$ "
+              },
+              {
+                "type": "text",
+                "data": " - $S = \\frac{abc}{4R}$; $\\quad S = pr$; $\\quad S = \\sqrt{p(p - a)(p - b)(p - c)}$ (công thức Heron) "
+              },
+              {
+                "type": "text",
+                "data": " Độ dài đường trung tuyến (bổ trợ): $m_a^2 = \\frac{2b^2 + 2c^2 - a^2}{4}$. "
+              }
+            ],
+            "id": 9
+          }
+        ],
+        "id": 10
+      }
+    ],
+    "id": 11
+  },
+  {
+    "type": "section",
+    "level": 1,
+    "name": "CHƯƠNG II. VECTƠ",
+    "data": [
+      {
+        "type": "section",
+        "level": 2,
+        "name": "1. Lịch sử hình thành và phát triển",
+        "data": [
+          {
+            "type": "text",
+            "data": " Quy tắc hình bình hành để cộng các đại lượng có hướng như lực xuất hiện từ cuối thế kỷ XVI (Simon Stevin) và được Isaac Newton phát biểu trong bộ Principia (năm 1687). Từ \"vectơ\" (tiếng Latinh: người mang, người chuyên chở) được đưa vào toán học giữa thế kỷ XIX, gắn với William Rowan Hamilton (quaternion, năm 1843). Hermann Grassmann (năm 1844) phát triển một lí thuyết tổng quát cho các đại lượng có hướng. Cuối thế kỷ XIX, Josiah Willard Gibbs và Oliver Heaviside tách riêng phép tính vectơ với tích vô hướng và tích có hướng, hình thành cách dùng hiện nay trong toán học và vật lí. "
+          }
+        ],
+        "id": 12
+      },
+      {
+        "type": "section",
+        "level": 2,
+        "name": "2. Các khái niệm cơ bản",
+        "data": [
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Vectơ",
+            "data": [
+              {
+                "type": "text",
+                "data": " Là một đoạn thẳng có hướng, ký hiệu $\\overrightarrow{AB}$ (điểm đầu $A$, điểm cuối $B$) hoặc $\\vec{a}$. Đường thẳng đi qua điểm đầu và điểm cuối gọi là giá của vectơ; độ dài đoạn thẳng $AB$ gọi là độ dài của vectơ, ký hiệu $|\\overrightarrow{AB}| = AB$. "
+              }
+            ],
+            "id": 13
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Vectơ cùng phương, cùng hướng, bằng nhau",
+            "data": [
+              {
+                "type": "text",
+                "data": " Hai vectơ cùng phương nếu giá của chúng song song hoặc trùng nhau; cùng phương thì có thể cùng hướng hoặc ngược hướng. Hai vectơ bằng nhau khi cùng hướng và cùng độ dài. Vectơ có điểm đầu và điểm cuối trùng nhau gọi là vectơ không, ký hiệu $\\vec{0}$. "
+              }
+            ],
+            "id": 14
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Vectơ đối",
+            "data": [
+              {
+                "type": "text",
+                "data": " Vectơ đối của $\\vec{a}$ là vectơ có cùng độ dài và ngược hướng với $\\vec{a}$, ký hiệu $-\\vec{a}$. "
+              }
+            ],
+            "id": 15
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Tổng của hai vectơ",
+            "data": [
+              {
+                "type": "text",
+                "data": " Cho hai vectơ $\\vec{a}$, $\\vec{b}$; lấy $A$ tùy ý, vẽ $\\overrightarrow{AB} = \\vec{a}$, $\\overrightarrow{BC} = \\vec{b}$ thì $\\overrightarrow{AC}$ là vectơ tổng. Phép cộng vectơ có tính chất giao hoán, kết hợp và $\\vec{a} + \\vec{0} = \\vec{a}$. "
+              }
+            ],
+            "id": 16
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Hiệu của hai vectơ",
+            "data": [
+              {
+                "type": "text",
+                "data": " $\\vec{a} - \\vec{b} = \\vec{a} + (-\\vec{b})$. "
+              }
+            ],
+            "id": 17
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Tích của một số với một vectơ",
+            "data": [
+              {
+                "type": "text",
+                "data": " Với $k \\in \\mathbb{R}$ và vectơ $\\vec{a} \\neq \\vec{0}$, vectơ $k\\vec{a}$ cùng hướng với $\\vec{a}$ nếu $k > 0$, ngược hướng nếu $k < 0$ và có độ dài $|k| \\cdot |\\vec{a}|$. Quy ước $0\\vec{a} = \\vec{0}$ và $k\\vec{0} = \\vec{0}$. "
+              }
+            ],
+            "id": 18
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Điều kiện cùng phương và ba điểm thẳng hàng",
+            "data": [
+              {
+                "type": "text",
+                "data": " Hai vectơ $\\vec{a}$, $\\vec{b}$ ($\\vec{b} \\neq \\vec{0}$) cùng phương khi và chỉ khi có số $k$ để $\\vec{a} = k\\vec{b}$. Ba điểm phân biệt $A, B, C$ thẳng hàng khi và chỉ khi có số $k$ để $\\overrightarrow{AB} = k\\overrightarrow{AC}$. "
+              }
+            ],
+            "id": 19
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Góc giữa hai vectơ và tích vô hướng",
+            "data": [
+              {
+                "type": "text",
+                "data": " Với $\\vec{a}, \\vec{b}$ khác $\\vec{0}$, lấy $O$ và vẽ $\\overrightarrow{OA} = \\vec{a}$, $\\overrightarrow{OB} = \\vec{b}$; góc $\\widehat{AOB}$ ($0^\\circ \\le \\widehat{AOB} \\le 180^\\circ$) gọi là góc giữa hai vectơ, ký hiệu $(\\vec{a}, \\vec{b})$. Tích vô hướng của hai vectơ là một số, ký hiệu $\\vec{a} \\cdot \\vec{b}$. "
+              }
+            ],
+            "id": 20
+          },
+          {
+            "type": "img",
+            "src": "/assets/content/hh10_hinh2.png",
+            "align": "center",
+            "name": "Hình 2.1: Quy tắc ba điểm, quy tắc hình bình hành và góc giữa hai vectơ."
+          }
+        ],
+        "id": 21
+      },
+      {
+        "type": "section",
+        "level": 2,
+        "name": "3. Hệ thống công thức trọng tâm",
+        "data": [
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Công thức Vectơ",
+            "data": [
+              {
+                "type": "text",
+                "data": " Các quy tắc cộng, trừ vectơ: "
+              },
+              {
+                "type": "text",
+                "data": " - Quy tắc ba điểm: $\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$ với ba điểm $A, B, C$ bất kì "
+              },
+              {
+                "type": "text",
+                "data": " - Quy tắc hình bình hành: $\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$ ($ABCD$ là hình bình hành) "
+              },
+              {
+                "type": "text",
+                "data": " - Quy tắc hiệu: $\\overrightarrow{AB} - \\overrightarrow{AC} = \\overrightarrow{CB}$; $\\quad \\overrightarrow{AB} = \\overrightarrow{OB} - \\overrightarrow{OA}$ với mọi điểm $O$ "
+              },
+              {
+                "type": "text",
+                "data": " Trung điểm và trọng tâm: "
+              },
+              {
+                "type": "text",
+                "data": " - $I$ là trung điểm $AB$ $\\Leftrightarrow \\overrightarrow{IA} + \\overrightarrow{IB} = \\vec{0} \\Leftrightarrow \\overrightarrow{MA} + \\overrightarrow{MB} = 2\\overrightarrow{MI}$ với mọi điểm $M$ "
+              },
+              {
+                "type": "text",
+                "data": " - $G$ là trọng tâm tam giác $ABC$ $\\Leftrightarrow \\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0} \\Leftrightarrow \\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} = 3\\overrightarrow{MG}$ với mọi điểm $M$ "
+              },
+              {
+                "type": "text",
+                "data": " Tích của một số với một vectơ ($k, l \\in \\mathbb{R}$): "
+              },
+              {
+                "type": "text",
+                "data": " - $k(\\vec{a} + \\vec{b}) = k\\vec{a} + k\\vec{b}$; $\\quad (k + l)\\vec{a} = k\\vec{a} + l\\vec{a}$; $\\quad k(l\\vec{a}) = (kl)\\vec{a}$ "
+              },
+              {
+                "type": "text",
+                "data": " - $|k\\vec{a}| = |k| \\cdot |\\vec{a}|$; $\\quad \\vec{a} \\parallel \\vec{b}$ ($\\vec{b} \\neq \\vec{0}$) $\\Leftrightarrow \\vec{a} = k\\vec{b}$; $\\quad A, B, C$ thẳng hàng $\\Leftrightarrow \\overrightarrow{AB} = k\\overrightarrow{AC}$ "
+              },
+              {
+                "type": "text",
+                "data": " Tích vô hướng: "
+              },
+              {
+                "type": "text",
+                "data": " - $\\vec{a} \\cdot \\vec{b} = |\\vec{a}| \\cdot |\\vec{b}| \\cdot \\cos(\\vec{a}, \\vec{b})$; $\\quad \\vec{a} \\cdot \\vec{a} = \\vec{a}^2 = |\\vec{a}|^2$ "
+              },
+              {
+                "type": "text",
+                "data": " - $\\cos(\\vec{a}, \\vec{b}) = \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}| \\cdot |\\vec{b}|}$; $\\quad \\vec{a} \\perp \\vec{b} \\Leftrightarrow \\vec{a} \\cdot \\vec{b} = 0$ "
+              },
+              {
+                "type": "text",
+                "data": " - Giao hoán: $\\vec{a} \\cdot \\vec{b} = \\vec{b} \\cdot \\vec{a}$; $\\quad$ phân phối: $\\vec{a} \\cdot (\\vec{b} + \\vec{c}) = \\vec{a} \\cdot \\vec{b} + \\vec{a} \\cdot \\vec{c}$; $\\quad (k\\vec{a}) \\cdot \\vec{b} = k(\\vec{a} \\cdot \\vec{b})$ "
+              },
+              {
+                "type": "text",
+                "data": " Hằng đẳng thức vectơ (bổ trợ): "
+              },
+              {
+                "type": "text",
+                "data": " - $|\\vec{a} + \\vec{b}|^2 = |\\vec{a}|^2 + 2\\vec{a} \\cdot \\vec{b} + |\\vec{b}|^2$; $\\quad |\\vec{a} - \\vec{b}|^2 = |\\vec{a}|^2 - 2\\vec{a} \\cdot \\vec{b} + |\\vec{b}|^2$ "
+              },
+              {
+                "type": "text",
+                "data": " - $(\\vec{a} + \\vec{b}) \\cdot (\\vec{a} - \\vec{b}) = |\\vec{a}|^2 - |\\vec{b}|^2$ "
+              }
+            ],
+            "id": 22
+          }
+        ],
+        "id": 23
+      }
+    ],
+    "id": 24
+  },
+  {
+    "type": "section",
+    "level": 1,
+    "name": "CHƯƠNG III. PHƯƠNG PHÁP TỌA ĐỘ TRONG MẶT PHẲNG",
+    "data": [
+      {
+        "type": "section",
+        "level": 2,
+        "name": "1. Lịch sử hình thành và phát triển",
+        "data": [
+          {
+            "type": "text",
+            "data": " Phương pháp tọa độ do René Descartes và Pierre de Fermat sáng lập vào những năm 1630, cho phép mô tả điểm bằng cặp số và đường bằng phương trình, nhờ đó hình học và đại số được nối liền thành hình học giải tích. Các đường conic (elip, hypebol, parabol) được nghiên cứu từ rất sớm: Menaechmus (thế kỷ IV TCN) tìm ra chúng khi cắt hình nón, còn Apollonius ở Perga (thế kỷ III TCN) đặt các tên gọi trong bộ sách Conics. Johannes Kepler (năm 1609) khám phá rằng các hành tinh chuyển động theo quỹ đạo elip có Mặt Trời ở một tiêu điểm, và Isaac Newton giải thích điều đó bằng định luật vạn vật hấp dẫn. "
+          }
+        ],
+        "id": 25
+      },
+      {
+        "type": "section",
+        "level": 2,
+        "name": "2. Các khái niệm cơ bản",
+        "data": [
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Tọa độ của vectơ",
+            "data": [
+              {
+                "type": "text",
+                "data": " Trong mặt phẳng $Oxy$, nếu $\\vec{a} = x\\vec{i} + y\\vec{j}$ thì $\\vec{a} = (x; y)$, trong đó $\\vec{i}, \\vec{j}$ là hai vectơ đơn vị trên hai trục. Điểm $M(x; y)$ khi và chỉ khi $\\overrightarrow{OM} = (x; y)$. "
+              }
+            ],
+            "id": 26
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Vectơ chỉ phương và vectơ pháp tuyến",
+            "data": [
+              {
+                "type": "text",
+                "data": " Vectơ $\\vec{u} \\neq \\vec{0}$ có giá song song hoặc trùng với đường thẳng $\\Delta$ là vectơ chỉ phương của $\\Delta$. Vectơ $\\vec{n} \\neq \\vec{0}$ có giá vuông góc với $\\Delta$ là vectơ pháp tuyến của $\\Delta$. Nếu $\\vec{n} = (a; b)$ thì $\\vec{u} = (b; -a)$ là một vectơ chỉ phương. "
+              }
+            ],
+            "id": 27
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Phương trình đường thẳng",
+            "data": [
+              {
+                "type": "text",
+                "data": " Đường thẳng qua $M_0(x_0; y_0)$ nhận $\\vec{n} = (a; b)$ làm vectơ pháp tuyến có phương trình tổng quát $a(x - x_0) + b(y - y_0) = 0$, tức $ax + by + c = 0$ với $a^2 + b^2 > 0$. Nếu nhận $\\vec{u} = (u_1; u_2)$ làm vectơ chỉ phương thì có phương trình tham số. "
+              }
+            ],
+            "id": 28
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Vị trí tương đối và góc giữa hai đường thẳng",
+            "data": [
+              {
+                "type": "text",
+                "data": " Hai đường thẳng $\\Delta_1: a_1x + b_1y + c_1 = 0$ và $\\Delta_2: a_2x + b_2y + c_2 = 0$ có thể cắt nhau, song song hoặc trùng nhau, xét qua hệ phương trình hai đường thẳng hoặc qua quan hệ giữa hai vectơ pháp tuyến. Góc giữa hai đường thẳng nằm trong khoảng từ $0^\\circ$ đến $90^\\circ$. "
+              }
+            ],
+            "id": 29
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Khoảng cách từ một điểm đến một đường thẳng",
+            "data": [
+              {
+                "type": "text",
+                "data": " Là độ dài đoạn vuông góc hạ từ điểm đó xuống đường thẳng, tính trực tiếp theo tọa độ bằng công thức. "
+              }
+            ],
+            "id": 30
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Đường tròn trong mặt phẳng tọa độ",
+            "data": [
+              {
+                "type": "text",
+                "data": " Là tập hợp các điểm $M(x; y)$ cách điểm $I(a; b)$ cố định một khoảng $R > 0$ không đổi; $I$ là tâm, $R$ là bán kính. Tiếp tuyến của đường tròn tại điểm $M_0$ trên đường tròn là đường thẳng đi qua $M_0$ và vuông góc với bán kính $IM_0$. "
+              }
+            ],
+            "id": 31
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Elip",
+            "data": [
+              {
+                "type": "text",
+                "data": " Cho hai điểm cố định $F_1, F_2$ với $F_1F_2 = 2c$ và số $a > c > 0$. Elip là tập hợp các điểm $M$ thỏa mãn $MF_1 + MF_2 = 2a$; $F_1, F_2$ là hai tiêu điểm, $2c$ là tiêu cự. "
+              }
+            ],
+            "id": 32
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Hypebol",
+            "data": [
+              {
+                "type": "text",
+                "data": " Là tập hợp các điểm $M$ thỏa mãn $|MF_1 - MF_2| = 2a$ với $F_1F_2 = 2c$ và $c > a > 0$. Hypebol có hai nhánh và hai đường tiệm cận. "
+              }
+            ],
+            "id": 33
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Parabol",
+            "data": [
+              {
+                "type": "text",
+                "data": " Cho điểm $F$ và đường thẳng $\\Delta$ không đi qua $F$. Parabol là tập hợp các điểm $M$ cách đều $F$ và $\\Delta$, tức $MF = d(M, \\Delta)$; $F$ là tiêu điểm, $\\Delta$ là đường chuẩn. "
+              }
+            ],
+            "id": 34
+          },
+          {
+            "type": "img",
+            "src": "/assets/content/hh10_hinh3.png",
+            "align": "center",
+            "name": "Hình 3.1: Đường thẳng Δ với vectơ pháp tuyến, vectơ chỉ phương và khoảng cách từ điểm M đến Δ."
+          },
+          {
+            "type": "img",
+            "src": "/assets/content/hh10_hinh4.png",
+            "align": "center",
+            "name": "Hình 3.2: Đường tròn tâm I(a; b), bán kính R và tiếp tuyến tại điểm M0."
+          },
+          {
+            "type": "img",
+            "src": "/assets/content/hh10_hinh5.png",
+            "align": "center",
+            "name": "Hình 3.3: Ba đường conic: elip, hypebol và parabol với tiêu điểm."
+          }
+        ],
+        "id": 35
+      },
+      {
+        "type": "section",
+        "level": 2,
+        "name": "3. Hệ thống công thức trọng tâm",
+        "data": [
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Công thức Phương pháp tọa độ trong mặt phẳng ($\\vec{a} = (a_1; a_2)$, $\\vec{b} = (b_1; b_2)$)",
+            "data": [
+              {
+                "type": "text",
+                "data": " Tọa độ vectơ và điểm: "
+              },
+              {
+                "type": "text",
+                "data": " - $\\vec{a} \\pm \\vec{b} = (a_1 \\pm b_1;\\ a_2 \\pm b_2)$; $\\quad k\\vec{a} = (ka_1;\\ ka_2)$; $\\quad \\vec{a} \\cdot \\vec{b} = a_1b_1 + a_2b_2$ "
+              },
+              {
+                "type": "text",
+                "data": " - $|\\vec{a}| = \\sqrt{a_1^2 + a_2^2}$; $\\quad \\cos(\\vec{a}, \\vec{b}) = \\frac{a_1b_1 + a_2b_2}{\\sqrt{a_1^2 + a_2^2} \\cdot \\sqrt{b_1^2 + b_2^2}}$; $\\quad \\vec{a} \\perp \\vec{b} \\Leftrightarrow a_1b_1 + a_2b_2 = 0$ "
+              },
+              {
+                "type": "text",
+                "data": " - $\\overrightarrow{AB} = (x_B - x_A;\\ y_B - y_A)$; $\\quad AB = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$ "
+              },
+              {
+                "type": "text",
+                "data": " - Trung điểm $M$ của $AB$: $M\\left(\\frac{x_A + x_B}{2};\\ \\frac{y_A + y_B}{2}\\right)$; $\\quad$ trọng tâm $G$ của tam giác $ABC$: $G\\left(\\frac{x_A + x_B + x_C}{3};\\ \\frac{y_A + y_B + y_C}{3}\\right)$ "
+              },
+              {
+                "type": "text",
+                "data": " Phương trình đường thẳng $\\Delta$ qua $M_0(x_0; y_0)$: "
+              },
+              {
+                "type": "text",
+                "data": " - Vectơ pháp tuyến $\\vec{n} = (a; b)$: $a(x - x_0) + b(y - y_0) = 0$; $\\quad$ tổng quát: $ax + by + c = 0$ ($a^2 + b^2 > 0$) "
+              },
+              {
+                "type": "text",
+                "data": " - Vectơ chỉ phương $\\vec{u} = (u_1; u_2)$, phương trình tham số: $\\begin{cases} x = x_0 + u_1t \\\\ y = y_0 + u_2t \\end{cases}$ ($t \\in \\mathbb{R}$) "
+              },
+              {
+                "type": "text",
+                "data": " - Hệ số góc $k$: $y = k(x - x_0) + y_0$ (đường thẳng không song song với $Oy$) "
+              },
+              {
+                "type": "text",
+                "data": " Vị trí tương đối của $\\Delta_1: a_1x + b_1y + c_1 = 0$ và $\\Delta_2: a_2x + b_2y + c_2 = 0$ (vectơ pháp tuyến $\\vec{n}_1, \\vec{n}_2$): "
+              },
+              {
+                "type": "text",
+                "data": " - $\\Delta_1 \\perp \\Delta_2 \\Leftrightarrow a_1a_2 + b_1b_2 = 0$; $\\quad \\Delta_1 \\parallel \\Delta_2$ hoặc trùng nhau $\\Leftrightarrow \\vec{n}_1 = k\\vec{n}_2$ "
+              },
+              {
+                "type": "text",
+                "data": " - Góc giữa hai đường thẳng: $\\cos(\\Delta_1, \\Delta_2) = \\frac{|a_1a_2 + b_1b_2|}{\\sqrt{a_1^2 + b_1^2} \\cdot \\sqrt{a_2^2 + b_2^2}}$ "
+              },
+              {
+                "type": "text",
+                "data": " Khoảng cách từ $M_0(x_0; y_0)$ đến $\\Delta: ax + by + c = 0$: "
+              },
+              {
+                "type": "text",
+                "data": " - $d(M_0, \\Delta) = \\frac{|ax_0 + by_0 + c|}{\\sqrt{a^2 + b^2}}$ "
+              },
+              {
+                "type": "text",
+                "data": " Đường tròn tâm $I(a; b)$, bán kính $R$: "
+              },
+              {
+                "type": "text",
+                "data": " - Phương trình: $(x - a)^2 + (y - b)^2 = R^2$; $\\quad$ dạng khai triển: $x^2 + y^2 - 2ax - 2by + c = 0$ với $a^2 + b^2 - c > 0$ và $R = \\sqrt{a^2 + b^2 - c}$ "
+              },
+              {
+                "type": "text",
+                "data": " - Tiếp tuyến tại $M_0(x_0; y_0)$ thuộc đường tròn: $(x_0 - a)(x - x_0) + (y_0 - b)(y - y_0) = 0$ "
+              },
+              {
+                "type": "text",
+                "data": " Elip $(E)$: $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a > b > 0$): "
+              },
+              {
+                "type": "text",
+                "data": " - $c^2 = a^2 - b^2$; $\\quad$ tiêu điểm $F_1(-c; 0)$, $F_2(c; 0)$; $\\quad$ tiêu cự $F_1F_2 = 2c$; $\\quad MF_1 + MF_2 = 2a$ "
+              },
+              {
+                "type": "text",
+                "data": " - Độ dài trục lớn $2a$; $\\quad$ độ dài trục nhỏ $2b$; $\\quad$ tâm sai $e = \\frac{c}{a} < 1$ "
+              },
+              {
+                "type": "text",
+                "data": " Hypebol $(H)$: $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ ($a, b > 0$): "
+              },
+              {
+                "type": "text",
+                "data": " - $c^2 = a^2 + b^2$; $\\quad$ tiêu điểm $F_1(-c; 0)$, $F_2(c; 0)$; $\\quad |MF_1 - MF_2| = 2a$ "
+              },
+              {
+                "type": "text",
+                "data": " - Tiệm cận: $y = \\pm\\frac{b}{a}x$; $\\quad$ tâm sai $e = \\frac{c}{a} > 1$ "
+              },
+              {
+                "type": "text",
+                "data": " Parabol $(P)$: $y^2 = 2px$ ($p > 0$): "
+              },
+              {
+                "type": "text",
+                "data": " - Tiêu điểm $F\\left(\\frac{p}{2}; 0\\right)$; $\\quad$ đường chuẩn $\\Delta: x = -\\frac{p}{2}$; $\\quad MF = d(M, \\Delta)$ "
+              }
+            ],
+            "id": 36
+          }
+        ],
+        "id": 37
+      }
+    ],
+    "id": 38
+  }
+]

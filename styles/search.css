@@ -1,0 +1,102 @@
+/* Ô tìm kiếm và danh sách gợi ý */
+
+/* ô tìm kiếm */
+.site-search {
+    grid-area: search;
+    align-self: center;
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    width: 17rem;
+    max-width: 100%;
+    height: var(--search-h);
+    margin: .8rem 0 .3rem;
+    padding: .4rem .8rem;
+    background: var(--panel);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    color: var(--muted);
+}
+.site-search:focus-within {
+    border-color: var(--accent);
+    background: var(--paper);
+}
+.site-search svg { flex: none; width: 1rem; height: 1rem; }
+.site-search input {
+    flex: 1;
+    min-width: 0;
+    padding: .1rem 0;
+    font: 400 .88rem var(--sans);
+    color: var(--ink);
+    background: transparent;
+    border: 0;
+    outline: 0;
+}
+.site-search input::placeholder { color: var(--muted); }
+
+.site-search { position: relative; }
+ 
+.site-search__list {
+    position: absolute;
+    top: calc(100% + .35rem);
+    right: 0;
+    width: max(100%, 22rem);
+    max-height: min(20rem, calc(100vh - var(--bar-h) - 2rem));
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-top: 3px solid var(--accent);
+    border-radius: 0 0 4px 4px;
+    font: 400 .88rem/1.45 var(--sans);
+    color: var(--ink);
+    z-index: 20;
+}
+.site-search__list[hidden] { display: none; }
+ 
+.site-search__item {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: .75rem;
+    padding: .5rem .8rem;
+    border-left: 3px solid transparent;
+    border-bottom: 1px solid var(--accent-soft);
+    cursor: pointer;
+}
+.site-search__item:last-child { border-bottom: 0; }
+ 
+.site-search__item:hover,
+.site-search__item.is-active {
+    background: var(--accent-soft);
+    border-left-color: var(--accent);
+}
+ 
+.site-search__item mark {
+    background: none;
+    color: var(--accent);
+    font-weight: 700;
+}
+ 
+.site-search__meta {
+    flex: none;
+    font-size: .75rem;
+    color: var(--muted);
+}
+ 
+.site-search__empty {
+    padding: .6rem .8rem;
+    color: var(--muted);
+    font-style: italic;
+}
+
+@media (max-width: 820px) {
+    .site-search { width: 100%; margin: .6rem 0 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .site-search__list { left: 0; right: 0; width: auto; }
+}

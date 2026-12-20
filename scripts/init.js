@@ -1,5 +1,5 @@
 const BASE = new URL('..', import.meta.url).href;
-import { loadAndRender } from `${BASE}/scripts/render.js`;
+import { loadAndRender } from `./render.js`;
 window.MathJax = {
     tex: {
         inlineMath: [['$', '$'], ['\\(', '\\)']],
@@ -8,8 +8,8 @@ window.MathJax = {
 };
 
 const SCRIPTS = [
-    BASE+'/scripts/toc.js',
-    BASE+'/scripts/search.js'
+    './toc.js',
+    './search.js'
 ]
 const STYLES = []
 

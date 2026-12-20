@@ -23,7 +23,7 @@ function imgHtml(img){
     }
     return (
     `<figure class="figImg">
-        <img src="${escapeHtml(img.src)}" style="${style}" onerror="this.onerror=null; this.src='/assets/emergency-image-on-failedLoading.jpg';">
+        <img src="..${escapeHtml(img.src)}" style="${style}" onerror="this.onerror=null; this.src='/assets/emergency-image-on-failedLoading.jpg';">
         <figcaption> ${escapeHtml(img.name)} </figcaption>
     </figure>`);
 }

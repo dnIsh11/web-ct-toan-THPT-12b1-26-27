@@ -1,4 +1,4 @@
-import { loadAndRender } from '/scripts/render.js';
+import { loadAndRender } from './scripts/render.js';
 
 window.MathJax = {
     tex: {
@@ -8,8 +8,8 @@ window.MathJax = {
 };
 
 const SCRIPTS = [
-    '/scripts/toc.js',
-    '/scripts/search.js'
+    './scripts/toc.js',
+    './scripts/search.js'
 ]
 const STYLES = []
 
@@ -28,7 +28,7 @@ export function standard_render(){
 
     htmlblock.innerHTML = 
 `
-<a class="site-logo" href="/index.html">
+<a class="site-logo" href="./index.html">
     <span class="logo-mark" aria-hidden="true">π</span>
     <span class="logo-text">
         <strong>TOÁN HỌC TOÀN DIỆN</strong>
@@ -36,16 +36,16 @@ export function standard_render(){
     </span>
 </a>
 <nav class="topbox">
-<a href='/index.html'>
+<a href='./index.html'>
 <button>Trang chủ</button>
 </a>
-<a href='/pages/l10.html'>
+<a href='./pages/l10.html'>
 <button>Lớp 10</button>
 </a>
-<a href='/pages/l11.html'>
+<a href='./pages/l11.html'>
 <button>Lớp 11</button>
 </a>
-<a href='/pages/l12.html'>
+<a href='./pages/l12.html'>
 <button>Lớp 12</button>
 </a>
 </nav>

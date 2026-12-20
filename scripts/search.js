@@ -5,7 +5,7 @@
   const SEARCH_URL  = "/search";   // trang kết quả khi nhấn Enter mà không chọn gợi ý
   const MAX_RESULTS = 8;
  
-  const data = await fetch("/data/search_data.json");
+  const data = await fetch("./data/search_data.json");
   const DATA = await data.json();
  
   const root  = document.querySelector(".site-search");
@@ -66,7 +66,7 @@
     const results = search(q);
     list.innerHTML = results.length
       ? results.map((r, i) => 
-          `<li class="site-search__item" id="site-search-opt-${i}" role="option" data-url="${escapeHtml(r.url)}">` +
+          `<li class="site-search__item" id="site-search-opt-${i}" role="option" data-url=".${escapeHtml(r.url)}">` +
             `<span>${highlight(r.title, r.idx, r.len)}</span>` +
             (r.meta ? `<span class="site-search__meta">${escapeHtml(r.meta)}</span>` : "") +
           `</li>`).join("")

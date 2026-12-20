@@ -1,58 +1,40 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Web tổng hợp chương trình Toán THPT: kiến thức Toán lớp 10, 11, 12 theo chương trình GDPT 2018.">
     <title>Trang chủ – Bách khoa Toán THPT</title>
-    <link rel="stylesheet" href="/styles/main.css">
-    <script type="module">
+    <!-- main.css do init.js (standard_render) nạp; changes.js dựng header/footer và ô tìm kiếm -->
+     <link rel="stylesheet" href="/styles/main.css">
+    <script type="module" src="/scripts/changes.js"></script>
+        <script type="module">
         import { standard_render } from '/scripts/init.js';
         standard_render();
     </script>
 </head>
 <body>
-    <div id="loading-screen"><div class="spinner"></div></div>
     <header class="site-header"></header>
+
     <div class="layout">
-        <aside class="sidebar" aria-label="Thanh bên"></aside>
-
         <main class="m-content">
-            <h1 class="maintitle">Trang chủ</h1>
-            <p class="tagline">Từ Bách khoa Toán THPT, nơi tổng hợp chương trình Toán phổ thông</p>
+            <!-- Khung giới thiệu -->
+            <section aria-labelledby="trang-chu">
+                <h1 class="maintitle" id="trang-chu">Trang chủ</h1>
+                <p class="tagline">Từ Bách khoa Toán THPT, nơi tổng hợp chương trình Toán phổ thông</p>
+                <p class="lead">
+                    <b>Web tổng hợp chương trình Toán THPT</b> là nơi hệ thống hoá kiến thức Toán học
+                    phổ thông theo từng khối lớp, trình bày dưới dạng các mục từ có định nghĩa,
+                    định lí và ví dụ.
+                </p>
+            </section>
 
-            <aside class="infobox" aria-label="Thông tin nhanh">
-                <div class="infobox-title">Toán học THPT</div>
-                <table>
-                    <tr><th>Cấp học</th><td>Trung học phổ thông</td></tr>
-                    <tr><th>Số khối lớp</th><td>3 (lớp 10, 11, 12)</td></tr>
-                    <tr><th>Chương trình</th><td>GDPT 2018</td></tr>
-                    <tr><th>Phân môn</th><td>Đại số, Giải tích, Hình học, Thống kê và Xác suất</td></tr>
-                </table>
-            </aside>
-
-            <p class="lead">
-                <b>Web tổng hợp chương trình Toán THPT</b> là nơi hệ thống hoá kiến thức Toán học
-                phổ thông theo từng khối lớp, trình bày dưới dạng các mục từ có định nghĩa,
-                định lí và ví dụ.
-            </p>
-
-            <nav class="toc" aria-label="Mục lục">
-                <div class="toc-title">Mục lục</div>
-                <ol>
-                    <li><a href="#chon-khoi-lop">Chọn khối lớp</a>
-                        <ol>
-                            <li><a href="#l10-main-box-container">Lớp 10</a></li>
-                            <li><a href="#l11-main-box-container">Lớp 11</a></li>
-                            <li><a href="#l12-main-box-container">Lớp 12</a></li>
-                        </ol>
-                    </li>
-                </ol>
-            </nav>
-
-            <h2 class="subtitle" id="chon-khoi-lop">Chọn khối lớp</h2>
+            <!-- Ba hộp khối lớp -->
             <div class="page_container">
                 <div class="vector-content">
                     <div class="head"></div>
                     <div class="main-body">
-                        <section>
+                        <section aria-label="Chọn khối lớp">
                             <div class="box-section">
                                 <div class="main-box" id="l10-main-box-container" style="order:0">
                                     <div class="main-box-head">
@@ -84,6 +66,12 @@
                     <div class="footer"></div>
                 </div>
             </div>
+
+            <!-- Hộp "Về chúng tôi" -->
+            <section aria-labelledby="ve-chung-toi">
+                <h2 id="ve-chung-toi"><a href="/pages/about.html">Về chúng tôi</a></h2>
+                <p>Nhóm biên soạn Web tổng hợp chương trình Toán THPT.</p>
+            </section>
         </main>
     </div>
 

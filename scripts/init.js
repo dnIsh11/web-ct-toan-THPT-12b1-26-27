@@ -24,11 +24,11 @@ export function standard_render(){
     htmlblock.innerHTML = 
 `
 <a class="site-logo" href="/index.html">
-<span class="logo-mark" aria-hidden="true">π</span>
-<span class="logo-text">
-<strong>WEB TỔNG HỢP CT TOÁN THPT</strong>
-<small>Bách khoa toàn thư Toán học phổ thông</small>
-</span>
+    <span class="logo-mark" aria-hidden="true">π</span>
+    <span class="logo-text">
+        <strong>WEB TỔNG HỢP CT TOÁN THPT</strong>
+        <small>Bách khoa toàn thư Toán học phổ thông</small>
+    </span>
 </a>
 <nav class="topbox">
 <a href='/index.html'>

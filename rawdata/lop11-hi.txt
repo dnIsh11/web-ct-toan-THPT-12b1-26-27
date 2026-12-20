@@ -1,0 +1,140 @@
+@lv1 CHƯƠNG I. ĐƯỜNG THẲNG VÀ MẶT PHẲNG. QUAN HỆ SONG SONG TRONG KHÔNG GIAN
+@lv2 1. Lịch sử hình thành và phát triển
+{p} Từ nhu cầu đo đạc ruộng đất và xây dựng các công trình kiến trúc kỳ vĩ thời Ai Cập cổ đại, hình học dần thoát khỏi tính thực nghiệm thuần túy để trở thành một hệ thống suy diễn logic chặt chẽ nhờ Thales, Pythagoras và đỉnh cao là Euclid (thế kỷ III TCN) với bộ sách Cơ sở. Đến thế kỷ XVIII, Gaspard Monge phát minh ra hình học họa hình, dùng phép chiếu song song để biểu diễn vật thể không gian ba chiều lên bản vẽ phẳng hai chiều. &e
+@/lv2
+@lv2 2. Các khái niệm cơ bản
+@lv3 Tiên đề xác định mặt phẳng
+{p} Qua 3 điểm không thẳng hàng $A, B, C$ có duy nhất một mặt phẳng $(ABC)$. Nếu một đường thẳng có hai điểm phân biệt thuộc một mặt phẳng thì mọi điểm của đường thẳng đều thuộc mặt phẳng đó. &e
+@/lv3
+@lv3 Hình chóp và hình tứ diện
+{p} Hình chóp $S.A_1A_2\dots A_n$ có đáy là đa giác $n$ cạnh và các mặt bên là các tam giác chung đỉnh $S$. Hình tứ diện $ABCD$ là hình chóp có đáy là tam giác (gồm $4$ đỉnh, $6$ cạnh, $4$ mặt). &e
+@/lv3
+@lv3 Hai đường thẳng song song & chéo nhau
+{p} Hai đường thẳng gọi là song song nếu chúng đồng phẳng và không có điểm chung. Hai đường thẳng gọi là chéo nhau nếu chúng không đồng phẳng. &e
+@/lv3
+@lv3 Đường thẳng song song mặt phẳng & Hai mặt phẳng song song
+{p} Đường thẳng song song mặt phẳng: &e
+{p} $$d \parallel (P) \Leftrightarrow d \cap (P) = \emptyset$$ &e
+{p} Hai mặt phẳng song song: &e
+{p} $$(P) \parallel (Q) \Leftrightarrow (P) \cap (Q) = \emptyset$$ &e
+@/lv3
+@lv3 Hình lăng trụ, hình hộp và phép chiếu song song
+{p} Hình lăng trụ có hai đáy là hai đa giác bằng nhau nằm trên hai mặt phẳng song song, các mặt bên là hình bình hành. Phép chiếu song song biến ba điểm thẳng hàng thành ba điểm thẳng hàng và giữ nguyên tỉ số độ dài hai đoạn thẳng cùng phương. &e
+@/lv3
+{img} "/assets/content/hh11_hinh1.png" center &n Hình 1.1: Thiết diện song song với mặt đáy hình tứ diện và hình lăng trụ tam giác.
+@/lv2
+@lv2 3. Các định lý, hệ thức và công thức hình học
+@lv3 Hệ thống ký hiệu & định lý quan hệ song song
+{p} Phương pháp tìm giao tuyến $(P) \cap (Q)$: tìm hai điểm chung phân biệt $A, B \in (P) \cap (Q)$. Khi đó: &e
+{p} $$(P) \cap (Q) = AB$$ &e
+{p} Phương pháp tìm giao điểm $M = d \cap (P)$: chọn mặt phẳng phụ $(Q) \supset d$, tìm $\Delta = (P) \cap (Q)$. Khi đó: &e
+{p} $$M = d \cap \Delta$$ &e
+{p} Định lý về giao tuyến song song: &e
+{p} $$\left\{\begin{array}{l} d_1 \subset (P),\; d_2 \subset (Q) \\ d_1 \parallel d_2 \\ (P) \cap (Q) = \Delta \end{array}\right. \Rightarrow \Delta \parallel d_1 \parallel d_2$$ &e
+{p} (hoặc $\Delta$ trùng một trong hai đường). &e
+{p} Điều kiện đường thẳng song song mặt phẳng: &e
+{p} $$d \not\subset (P) \text{ và } \exists d' \subset (P) \text{ sao cho } d \parallel d' \Rightarrow d \parallel (P)$$ &e
+{p} Tính chất hai mặt phẳng song song (với $(R)$ cắt $(P), (Q)$ theo hai giao tuyến $a, b$): &e
+{p} $$\left\{\begin{array}{l} (P) \parallel (Q) \\ (R) \cap (P) = a \\ (R) \cap (Q) = b \end{array}\right. \Rightarrow a \parallel b$$ &e
+{p} Định lý Thales thuận và đảo: Ba mặt phẳng đôi một song song chắn trên hai cát tuyến bất kỳ các đoạn thẳng tương ứng tỉ lệ: &e
+{p} $$\frac{AB}{BC} = \frac{A'B'}{B'C'}$$ &e
+@/lv3
+@/lv2
+@/lv1
+@lv1 CHƯƠNG II. QUAN HỆ VUÔNG GÓC TRONG KHÔNG GIAN
+@lv2 1. Lịch sử hình thành và phát triển
+{p} Khái niệm góc vuông và phương thẳng đứng gắn liền với dây dọi và thước ê-ke của các kiến trúc sư cổ đại. Trong toán học lý thuyết, Euclid đã chứng minh các định lý về đường thẳng vuông góc với mặt phẳng và góc nhị diện trong quyển XI bộ Cơ sở. Sang thế kỷ XVII–XIX, René Descartes và Hermann Grassmann đã đại số hóa hình học không gian, cho phép tính góc và khoảng cách bằng tọa độ và tích vô hướng vectơ. &e
+@/lv2
+@lv2 2. Các khái niệm cơ bản
+@lv3 Góc giữa hai đường thẳng
+{p} Góc giữa hai đường thẳng $a, b$ trong không gian, ký hiệu $(a, b)$, có số đo $0^\circ \le (a, b) \le 90^\circ$. Nếu $(a, b) = 90^\circ$ thì $a \perp b$. &e
+@/lv3
+@lv3 Đường thẳng vuông góc với mặt phẳng
+{p} $$d \perp (P) \Leftrightarrow d \perp a,\ \forall a \subset (P)$$ &e
+@/lv3
+@lv3 Phép chiếu vuông góc & Góc giữa đường thẳng và mặt phẳng
+{p} Phép chiếu vuông góc lên $(P)$ là phép chiếu song song theo phương vuông góc với $(P)$. Góc $\varphi$ giữa đường thẳng $d$ và $(P)$ thỏa mãn $0^\circ \le \varphi \le 90^\circ$, với $I = d \cap (P)$, $M \in d$: &e
+{p} $$\sin\varphi = \frac{d(M, (P))}{IM}$$ &e
+@/lv3
+@lv3 Góc nhị diện và hai mặt phẳng vuông góc
+{p} Góc nhị diện $[P, d, Q]$ đo bằng góc phẳng nhị diện $\widehat{xOy}$ tạo bởi hai tia $Ox \subset (P), Oy \subset (Q)$ cùng vuông góc với cạnh $d$ tại $O$. Hai mặt phẳng vuông góc khi góc giữa chúng bằng $90^\circ$. &e
+@/lv3
+@lv3 Khoảng cách
+{p} Khoảng cách từ điểm $M$ đến mặt phẳng $(P)$ là độ dài đoạn vuông góc $MH$ ($H \in (P)$). Khoảng cách giữa hai đường thẳng chéo nhau $a, b$ là độ dài đoạn vuông góc chung $MN$ ($M \in a, N \in b, MN \perp a, MN \perp b$). &e
+@/lv3
+{img} "/assets/content/hh11_hinh2.png" center &n Hình 2.1: Mô hình đường thẳng vuông góc với mặt phẳng và chiều cao hình chóp S.ABCD.
+@/lv2
+@lv2 3. Hệ thống công thức tính góc, khoảng cách và thể tích
+@lv3 Công thức Hình học không gian 11 (Góc, Khoảng cách & Thể tích)
+{p} Định lý 3 đường vuông góc: Cho $a \subset (P)$, hình chiếu của $b$ lên $(P)$ là $b'$. Khi đó: &e
+{p} $$a \perp b \Leftrightarrow a \perp b'$$ &e
+{p} Hệ thức lượng trong tam giác vuông ($\triangle ABC$ vuông tại $A$, đường cao $AH$): &e
+{p} $$AB^2 + AC^2 = BC^2$$ &e
+{p} $$\frac{1}{AH^2} = \frac{1}{AB^2} + \frac{1}{AC^2}$$ &e
+{p} $$AB^2 = BH \cdot BC$$ &e
+{p} $$AH^2 = BH \cdot CH$$ &e
+{p} Công thức diện tích tam giác & tứ giác đặc biệt: &e
+{p} Tam giác thường (với $p = \frac{a+b+c}{2}$): &e
+{p} $$S = \frac{1}{2} a h_a = \frac{1}{2} ab\sin C = \sqrt{p(p-a)(p-b)(p-c)}$$ &e
+{p} Tam giác đều cạnh $a$: &e
+{p} $$h = \frac{a\sqrt{3}}{2}$$ &e
+{p} $$S = \frac{a^2\sqrt{3}}{4}$$ &e
+{p} Hình thoi có hai đường chéo $d_1, d_2$: &e
+{p} $$S = \frac{1}{2} d_1 d_2$$ &e
+{p} Công thức đổi điểm tính khoảng cách: nếu $AB \cap (P) = \{I\}$ thì: &e
+{p} $$\frac{d(A, (P))}{d(B, (P))} = \frac{IA}{IB}$$ &e
+{p} Nếu $AB \parallel (P)$ thì: &e
+{p} $$d(A, (P)) = d(B, (P))$$ &e
+{p} Khoảng cách hai đường thẳng chéo nhau $a, b$ (với $(P)$ chứa $b$ và song song với $a$, $M \in a$): &e
+{p} $$d(a, b) = d(a, (P)) = d(M, (P))$$ &e
+{p} Thể tích khối chóp & lăng trụ: &e
+{p} Khối chóp: &e
+{p} $$V = \frac{1}{3} S_{\text{đáy}} \cdot h$$ &e
+{p} Tứ diện đều cạnh $a$: &e
+{p} $$V = \frac{a^3\sqrt{2}}{12}$$ &e
+{p} Khối lăng trụ: &e
+{p} $$V = S_{\text{đáy}} \cdot h$$ &e
+{p} Khối hộp chữ nhật: &e
+{p} $$V = abc$$ &e
+{p} Đường chéo khối hộp chữ nhật: &e
+{p} $$d = \sqrt{a^2 + b^2 + c^2}$$ &e
+{p} Khối chóp cụt đều: &e
+{p} $$V = \frac{1}{3} h \left(S_1 + \sqrt{S_1 S_2} + S_2\right)$$ &e
+@/lv3
+@/lv2
+@/lv1
+@lv1 CHƯƠNG III. PHÉP DỜI HÌNH VÀ PHÉP ĐỒNG DẠNG TRONG MẶT PHẲNG (BỔ TRỢ NÂNG CAO)
+@lv2 1. Lịch sử hình thành và phát triển
+{p} Năm 1872, nhà toán học Đức Felix Klein công bố Chương trình Erlangen nổi tiếng, định nghĩa hình học là ngành nghiên cứu các tính chất bất biến dưới tác động của một nhóm phép biến hình. Cách tiếp cận này thống nhất hình học Euclid cổ điển với hình học xạ ảnh và hình học phi Euclid thông qua các nhóm phép dời hình và phép đồng dạng. &e
+@/lv2
+@lv2 2. Các khái niệm cơ bản
+@lv3 Phép biến hình & Phép dời hình
+{p} Phép biến hình $F$ là quy tắc đặt tương ứng mỗi điểm $M$ với duy nhất một điểm $M' = F(M)$. Phép dời hình là phép biến hình bảo toàn khoảng cách giữa hai điểm bất kỳ: $M'N' = MN$. &e
+@/lv3
+@lv3 Các phép dời hình cơ bản
+{p} Gồm phép tịnh tiến $T_{\vec{v}}$, phép đối xứng trục $Đ_d$, phép đối xứng tâm $Đ_I$, và phép quay $Q_{(O, \varphi)}$. &e
+@/lv3
+@lv3 Phép vị tự và Phép đồng dạng
+{p} Phép vị tự tâm $O$ tỉ số $k \neq 0$, ký hiệu $V_{(O, k)}$, biến $M$ thành $M'$ sao cho $\vec{OM'} = k\vec{OM}$. Phép đồng dạng tỉ số $k > 0$ biến hai điểm $M, N$ thành $M', N'$ sao cho $M'N' = k MN$. &e
+@/lv3
+{img} "/assets/content/hh11_hinh3.png" center &n Hình 3.1: Minh họa phép tịnh tiến theo vectơ v và phép vị tự tâm O tỉ số k > 1.
+@/lv2
+@lv2 3. Hệ thống biểu thức tọa độ chuẩn LaTeX
+@lv3 Biểu thức tọa độ các phép biến hình trong mặt phẳng $Oxy$ ($M(x; y) \mapsto M'(x'; y')$)
+{p} Phép tịnh tiến theo vectơ $\vec{v} = (a; b)$: &e
+{p} $$\vec{MM'} = \vec{v} \Leftrightarrow \left\{\begin{array}{l} x' = x + a \\ y' = y + b \end{array}\right.$$ &e
+{p} Phép đối xứng trục $Ox$: &e
+{p} $$\left\{\begin{array}{l} x' = x \\ y' = -y \end{array}\right.$$ &e
+{p} Phép đối xứng trục $Oy$: &e
+{p} $$\left\{\begin{array}{l} x' = -x \\ y' = y \end{array}\right.$$ &e
+{p} Phép đối xứng tâm $I(a; b)$: &e
+{p} $$\vec{IM'} = -\vec{IM} \Leftrightarrow \left\{\begin{array}{l} x' = 2a - x \\ y' = 2b - y \end{array}\right.$$ &e
+{p} Phép quay tâm $O(0; 0)$, góc quay $\varphi$: &e
+{p} $$\left\{\begin{array}{l} x' = x\cos\varphi - y\sin\varphi \\ y' = x\sin\varphi + y\cos\varphi \end{array}\right.$$ &e
+{p} Phép vị tự tâm $I(a; b)$, tỉ số $k \neq 0$: &e
+{p} $$\vec{IM'} = k\vec{IM} \Leftrightarrow \left\{\begin{array}{l} x' = k(x - a) + a \\ y' = k(y - b) + b \end{array}\right.$$ &e
+{p} Tính chất tỉ số diện tích của phép đồng dạng tỉ số $k > 0$: &e
+{p} $$S_{\text{ảnh}} = k^2 \cdot S_{\text{gốc}}$$ &e
+@/lv3
+@/lv2
+@/lv1

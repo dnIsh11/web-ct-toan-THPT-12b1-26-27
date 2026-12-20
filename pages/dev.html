@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parsing.js → JSON</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 24px; }
+  main { max-width: 800px; margin: 0 auto; }
+  .drop { border: 1px dashed #888; padding: 24px; margin: 16px 0; }
+  .file-info, .hint, .status { margin: 10px 0; color: #555; }
+  button, .file-button { margin: 4px 4px 4px 0; padding: 7px 12px; cursor: pointer; }
+  input[type=file] { display: none; }
+  pre { border: 1px solid #ccc; padding: 12px; min-height: 120px; overflow: auto; white-space: pre-wrap; }
+  .error { color: #b00020; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Parsing.js → JSON</h1>
+    <p class="sub">Tải lên một file văn bản, phân tích nội dung và xuất kết quả JSON.</p>
+  </header>
+
+  <section class="panel">
+    <div class="drop" id="drop">
+      <div>
+        <strong>Kéo thả file vào đây</strong>
+        <p>Hoặc chọn file văn bản từ thiết bị của bạn</p>
+        <label class="file-button" for="file">Chọn file</label>
+        <input id="file" type="file" accept=".txt,.md,.text,.csv,.html,.xml,.json">
+      </div>
+    </div>
+    <div class="file-info" id="fileInfo">Chưa chọn file nào.</div>
+    <div class="actions">
+      <button id="parse" disabled>Phân tích file</button>
+      <button id="download" class="secondary" disabled>Tải JSON</button>
+      <button id="reset" class="secondary">Xóa</button>
+    </div>
+    <p class="hint">Trang này import hàm parseDocument từ file parsing.js cùng thư mục. Nội dung file được xử lý ngay trên trình duyệt.</p>
+  </section>
+
+  <section class="panel">
+    <div class="topline">
+      <h2>Kết quả JSON</h2>
+      <span class="status" id="status">Đang chờ file đầu vào</span>
+    </div>
+    <pre id="output" aria-live="polite">Kết quả sẽ hiển thị tại đây...</pre>
+    <p class="hint error" id="error" role="alert"></p>
+  </section>
+</main>
+
+<script type="module">
+import { parseDocument } from "/scripts/parsing.js";
+
+const fileInput = document.getElementById("file");
+const drop = document.getElementById("drop");
+const fileInfo = document.getElementById("fileInfo");
+const parseBtn = document.getElementById("parse");
+const downloadBtn = document.getElementById("download");
+const resetBtn = document.getElementById("reset");
+const output = document.getElementById("output");
+const status = document.getElementById("status");
+const errorBox = document.getElementById("error");
+
+let selectedFile = null;
+let resultJson = null;
+
+function setFile(file) {
+  if (!file) return;
+  selectedFile = file;
+  resultJson = null;
+  fileInfo.textContent = `File đã chọn: ${file.name} (${(file.size / 1024).toFixed(1)} KB)`;
+  parseBtn.disabled = false;
+  downloadBtn.disabled = true;
+  output.textContent = "Nhấn “Phân tích file” để tạo JSON.";
+  status.textContent = "Đã chọn file";
+  errorBox.textContent = "";
+}
+
+fileInput.addEventListener("change", () => setFile(fileInput.files?.[0]));
+
+["dragenter", "dragover"].forEach(type => drop.addEventListener(type, event => {
+  event.preventDefault();
+  drop.classList.add("drag");
+}));
+["dragleave", "drop"].forEach(type => drop.addEventListener(type, event => {
+  event.preventDefault();
+  drop.classList.remove("drag");
+}));
+drop.addEventListener("drop", event => setFile(event.dataTransfer.files?.[0]));
+
+parseBtn.addEventListener("click", async () => {
+  if (!selectedFile) return;
+  errorBox.textContent = "";
+  status.textContent = "Đang xử lý...";
+  parseBtn.disabled = true;
+  try {
+    const text = await selectedFile.text();
+    const parsed = parseDocument(text);
+    resultJson = JSON.stringify(parsed, null, 2);
+    output.textContent = resultJson;
+    status.textContent = `Hoàn tất · ${parsed.length} phần tử cấp cao nhất`;
+    downloadBtn.disabled = false;
+  } catch (error) {
+    errorBox.textContent = `Không thể phân tích file: ${error.message}`;
+    status.textContent = "Có lỗi xảy ra";
+    output.textContent = "Không tạo được JSON.";
+  } finally {
+    parseBtn.disabled = false;
+  }
+});
+
+downloadBtn.addEventListener("click", () => {
+  if (resultJson === null) return;
+  const blob = new Blob([resultJson], { type: "application/json;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  const baseName = (selectedFile?.name || "result").replace(/\.[^.]+$/, "");
+  a.href = url;
+  a.download = `${baseName}.json`;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+});
+
+resetBtn.addEventListener("click", () => {
+  selectedFile = null;
+  resultJson = null;
+  fileInput.value = "";
+  fileInfo.textContent = "Chưa chọn file nào.";
+  output.textContent = "Kết quả sẽ hiển thị tại đây...";
+  status.textContent = "Đang chờ file đầu vào";
+  errorBox.textContent = "";
+  parseBtn.disabled = true;
+  downloadBtn.disabled = true;
+});
+</script>
+</body>
+</html>

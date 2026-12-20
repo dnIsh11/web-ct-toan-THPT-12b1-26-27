@@ -1,0 +1,694 @@
+[
+  {
+    "type": "section",
+    "level": 1,
+    "name": "CHƯƠNG I. VECTƠ VÀ HỆ TỌA ĐỘ TRONG KHÔNG GIAN",
+    "data": [
+      {
+        "type": "section",
+        "level": 2,
+        "name": "1. Lịch sử hình thành và phát triển",
+        "data": [
+          {
+            "type": "text",
+            "data": " Hệ tọa độ do René Descartes và Pierre de Fermat xây dựng vào những năm 1630, nối liền hình học với đại số; việc mở rộng sang không gian ba chiều được hoàn thiện trong thế kỷ XVIII. Khái niệm vectơ hình thành từ cơ học (quy tắc hình bình hành để cộng lực) và từ các hệ số phức mở rộng: William Rowan Hamilton giới thiệu quaternion năm 1843, Hermann Grassmann công bố đại số mở rộng năm 1844. Cuối thế kỷ XIX, Josiah Willard Gibbs và Oliver Heaviside tách riêng phần phép tính vectơ, đưa ra tích vô hướng và tích có hướng như cách dùng hiện nay. "
+          }
+        ],
+        "id": 0
+      },
+      {
+        "type": "section",
+        "level": 2,
+        "name": "2. Các khái niệm cơ bản",
+        "data": [
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Vectơ trong không gian",
+            "data": [
+              {
+                "type": "text",
+                "data": " Là đoạn thẳng có hướng, ký hiệu $\\overrightarrow{AB}$ (điểm đầu $A$, điểm cuối $B$) hoặc $\\vec{a}$. Độ dài vectơ là độ dài đoạn thẳng: $|\\overrightarrow{AB}| = AB$. Vectơ có độ dài bằng $0$ gọi là vectơ không, ký hiệu $\\vec{0}$. "
+              }
+            ],
+            "id": 1
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Hai vectơ bằng nhau, đối nhau, cùng phương",
+            "data": [
+              {
+                "type": "text",
+                "data": " Hai vectơ bằng nhau nếu cùng hướng và cùng độ dài; đối nhau nếu ngược hướng và cùng độ dài. Hai vectơ khác $\\vec{0}$ gọi là cùng phương nếu giá của chúng song song hoặc trùng nhau. "
+              }
+            ],
+            "id": 2
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Tổng và hiệu hai vectơ",
+            "data": [
+              {
+                "type": "text",
+                "data": " Quy tắc ba điểm: "
+              },
+              {
+                "type": "text",
+                "data": " $$\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{AC}$$ "
+              },
+              {
+                "type": "text",
+                "data": " Quy tắc hình bình hành ($ABCD$ là hình bình hành): "
+              },
+              {
+                "type": "text",
+                "data": " $$\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{AC}$$ "
+              },
+              {
+                "type": "text",
+                "data": " Quy tắc hình hộp ($ABCD.A'B'C'D'$ là hình hộp): "
+              },
+              {
+                "type": "text",
+                "data": " $$\\overrightarrow{AB} + \\overrightarrow{AD} + \\overrightarrow{AA'} = \\overrightarrow{AC'}$$ "
+              },
+              {
+                "type": "text",
+                "data": " Hiệu hai vectơ: "
+              },
+              {
+                "type": "text",
+                "data": " $$\\overrightarrow{AB} - \\overrightarrow{AC} = \\overrightarrow{CB}$$ "
+              }
+            ],
+            "id": 3
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Tích của một số với một vectơ",
+            "data": [
+              {
+                "type": "text",
+                "data": " Vectơ $k\\vec{a}$ có độ dài $|k| \\cdot |\\vec{a}|$; cùng hướng với $\\vec{a}$ khi $k > 0$ và ngược hướng khi $k < 0$. Hai vectơ $\\vec{a}, \\vec{b}$ ($\\vec{b} \\neq \\vec{0}$) cùng phương khi và chỉ khi tồn tại số $k$ để $\\vec{a} = k\\vec{b}$. "
+              }
+            ],
+            "id": 4
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Góc giữa hai vectơ và tích vô hướng",
+            "data": [
+              {
+                "type": "text",
+                "data": " Với $\\vec{a} = \\overrightarrow{AB}$, $\\vec{b} = \\overrightarrow{AC}$ khác $\\vec{0}$, góc giữa hai vectơ là $(\\vec{a}, \\vec{b}) = \\widehat{BAC}$, có số đo từ $0^\\circ$ đến $180^\\circ$. Tích vô hướng: "
+              },
+              {
+                "type": "text",
+                "data": " $$\\vec{a} \\cdot \\vec{b} = |\\vec{a}| \\cdot |\\vec{b}| \\cdot \\cos(\\vec{a}, \\vec{b})$$ "
+              }
+            ],
+            "id": 5
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Hệ trục tọa độ $Oxyz$",
+            "data": [
+              {
+                "type": "text",
+                "data": " Gồm ba trục $Ox$, $Oy$, $Oz$ đôi một vuông góc tại gốc $O$, với các vectơ đơn vị $\\vec{i}, \\vec{j}, \\vec{k}$ trên các trục tương ứng, $|\\vec{i}| = |\\vec{j}| = |\\vec{k}| = 1$. "
+              }
+            ],
+            "id": 6
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Tọa độ của vectơ và của điểm",
+            "data": [
+              {
+                "type": "text",
+                "data": " $\\vec{a} = x\\vec{i} + y\\vec{j} + z\\vec{k}$ thì $\\vec{a} = (x; y; z)$. Điểm $M(x; y; z)$ khi và chỉ khi $\\overrightarrow{OM} = (x; y; z)$, tức $\\overrightarrow{OM} = x\\vec{i} + y\\vec{j} + z\\vec{k}$. "
+              }
+            ],
+            "id": 7
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Tích có hướng của hai vectơ (bổ trợ)",
+            "data": [
+              {
+                "type": "text",
+                "data": " Là một vectơ vuông góc với cả hai vectơ ban đầu, dùng để tính diện tích tam giác, thể tích hình hộp, tìm vectơ pháp tuyến của mặt phẳng. "
+              }
+            ],
+            "id": 8
+          },
+          {
+            "type": "img",
+            "src": "/assets/content/hh12_hinh1.png",
+            "align": "center",
+            "name": "Hình 1.1: Hệ trục tọa độ Oxyz, các vectơ đơn vị i, j, k và tọa độ điểm M."
+          },
+          {
+            "type": "img",
+            "src": "/assets/content/hh12_hinh2.png",
+            "align": "center",
+            "name": "Hình 1.2: Quy tắc hình hộp: AB + AD + AA' = AC' trong hình hộp ABCD.A'B'C'D'."
+          }
+        ],
+        "id": 9
+      },
+      {
+        "type": "section",
+        "level": 2,
+        "name": "3. Hệ thống công thức tính toán trên tọa độ",
+        "data": [
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Công thức tọa độ trong không gian ($\\vec{a} = (a_1; a_2; a_3)$, $\\vec{b} = (b_1; b_2; b_3)$, $k \\in \\mathbb{R}$)",
+            "data": [
+              {
+                "type": "text",
+                "data": " Các phép toán vectơ: "
+              },
+              {
+                "type": "text",
+                "data": " $$\\vec{a} \\pm \\vec{b} = (a_1 \\pm b_1;\\ a_2 \\pm b_2;\\ a_3 \\pm b_3)$$ "
+              },
+              {
+                "type": "text",
+                "data": " $$k\\vec{a} = (ka_1;\\ ka_2;\\ ka_3)$$ "
+              },
+              {
+                "type": "text",
+                "data": " $$\\vec{a} = \\vec{b} \\Leftrightarrow a_1 = b_1,\\ a_2 = b_2,\\ a_3 = b_3$$ "
+              },
+              {
+                "type": "text",
+                "data": " Tích vô hướng và độ dài: "
+              },
+              {
+                "type": "text",
+                "data": " $$\\vec{a} \\cdot \\vec{b} = a_1b_1 + a_2b_2 + a_3b_3$$ "
+              },
+              {
+                "type": "text",
+                "data": " $$|\\vec{a}| = \\sqrt{a_1^2 + a_2^2 + a_3^2}$$ "
+              },
+              {
+                "type": "text",
+                "data": " $$\\cos(\\vec{a}, \\vec{b}) = \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}| \\cdot |\\vec{b}|} = \\frac{a_1b_1 + a_2b_2 + a_3b_3}{\\sqrt{a_1^2 + a_2^2 + a_3^2} \\cdot \\sqrt{b_1^2 + b_2^2 + b_3^2}}$$ "
+              },
+              {
+                "type": "text",
+                "data": " $$\\vec{a} \\perp \\vec{b} \\Leftrightarrow \\vec{a} \\cdot \\vec{b} = 0$$ "
+              },
+              {
+                "type": "text",
+                "data": " $$\\vec{a} \\parallel \\vec{b}\\ (\\vec{b} \\neq \\vec{0}) \\Leftrightarrow \\vec{a} = k\\vec{b}$$ "
+              },
+              {
+                "type": "text",
+                "data": " Tọa độ điểm ($A(x_A; y_A; z_A)$, $B(x_B; y_B; z_B)$, $C(x_C; y_C; z_C)$): "
+              },
+              {
+                "type": "text",
+                "data": " $$\\overrightarrow{AB} = (x_B - x_A;\\ y_B - y_A;\\ z_B - z_A)$$ "
+              },
+              {
+                "type": "text",
+                "data": " $$AB = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2 + (z_B - z_A)^2}$$ "
+              },
+              {
+                "type": "text",
+                "data": " Trung điểm $M$ của $AB$: "
+              },
+              {
+                "type": "text",
+                "data": " $$M\\left(\\frac{x_A + x_B}{2};\\ \\frac{y_A + y_B}{2};\\ \\frac{z_A + z_B}{2}\\right)$$ "
+              },
+              {
+                "type": "text",
+                "data": " Trọng tâm $G$ của tam giác $ABC$: "
+              },
+              {
+                "type": "text",
+                "data": " $$G\\left(\\frac{x_A + x_B + x_C}{3};\\ \\frac{y_A + y_B + y_C}{3};\\ \\frac{z_A + z_B + z_C}{3}\\right)$$ "
+              },
+              {
+                "type": "text",
+                "data": " Hệ thức vectơ thường dùng: "
+              },
+              {
+                "type": "text",
+                "data": " $I$ là trung điểm $AB$: "
+              },
+              {
+                "type": "text",
+                "data": " $$\\overrightarrow{IA} + \\overrightarrow{IB} = \\vec{0}$$ "
+              },
+              {
+                "type": "text",
+                "data": " Với mọi điểm $M$: "
+              },
+              {
+                "type": "text",
+                "data": " $$\\overrightarrow{MA} + \\overrightarrow{MB} = 2\\overrightarrow{MI}$$ "
+              },
+              {
+                "type": "text",
+                "data": " $G$ là trọng tâm tam giác $ABC$: "
+              },
+              {
+                "type": "text",
+                "data": " $$\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0}$$ "
+              },
+              {
+                "type": "text",
+                "data": " Với mọi điểm $M$: "
+              },
+              {
+                "type": "text",
+                "data": " $$\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC} = 3\\overrightarrow{MG}$$ "
+              },
+              {
+                "type": "text",
+                "data": " $$\\vec{a}^2 = |\\vec{a}|^2$$ "
+              },
+              {
+                "type": "text",
+                "data": " $$\\vec{a} \\cdot \\vec{b} = \\vec{b} \\cdot \\vec{a}$$ "
+              },
+              {
+                "type": "text",
+                "data": " $$\\vec{a} \\cdot (\\vec{b} + \\vec{c}) = \\vec{a} \\cdot \\vec{b} + \\vec{a} \\cdot \\vec{c}$$ "
+              },
+              {
+                "type": "text",
+                "data": " Tích có hướng (bổ trợ): "
+              },
+              {
+                "type": "text",
+                "data": " $$[\\vec{a}, \\vec{b}] = \\left(a_2b_3 - a_3b_2;\\ a_3b_1 - a_1b_3;\\ a_1b_2 - a_2b_1\\right)$$ "
+              },
+              {
+                "type": "text",
+                "data": " $$[\\vec{a}, \\vec{b}] \\perp \\vec{a} \\text{ và } [\\vec{a}, \\vec{b}] \\perp \\vec{b}$$ "
+              },
+              {
+                "type": "text",
+                "data": " Diện tích tam giác $ABC$: "
+              },
+              {
+                "type": "text",
+                "data": " $$S_{ABC} = \\frac{1}{2}\\left|[\\overrightarrow{AB}, \\overrightarrow{AC}]\\right|$$ "
+              },
+              {
+                "type": "text",
+                "data": " Diện tích hình bình hành $ABCD$: "
+              },
+              {
+                "type": "text",
+                "data": " $$S = \\left|[\\overrightarrow{AB}, \\overrightarrow{AD}]\\right|$$ "
+              },
+              {
+                "type": "text",
+                "data": " Thể tích hình hộp $ABCD.A'B'C'D'$: "
+              },
+              {
+                "type": "text",
+                "data": " $$V = \\left|[\\overrightarrow{AB}, \\overrightarrow{AD}] \\cdot \\overrightarrow{AA'}\\right|$$ "
+              },
+              {
+                "type": "text",
+                "data": " Thể tích tứ diện $ABCD$: "
+              },
+              {
+                "type": "text",
+                "data": " $$V = \\frac{1}{6}\\left|[\\overrightarrow{AB}, \\overrightarrow{AC}] \\cdot \\overrightarrow{AD}\\right|$$ "
+              }
+            ],
+            "id": 10
+          }
+        ],
+        "id": 11
+      }
+    ],
+    "id": 12
+  },
+  {
+    "type": "section",
+    "level": 1,
+    "name": "CHƯƠNG II. PHƯƠNG PHÁP TỌA ĐỘ TRONG KHÔNG GIAN",
+    "data": [
+      {
+        "type": "section",
+        "level": 2,
+        "name": "1. Lịch sử hình thành và phát triển",
+        "data": [
+          {
+            "type": "text",
+            "data": " Hình học giải tích ra đời cùng hệ tọa độ của Descartes và Fermat (thế kỷ XVII), cho phép biểu diễn hình học bằng phương trình đại số. Leonhard Euler (năm 1748) phân loại các mặt bậc hai, trong đó có mặt cầu, bằng phương trình tổng quát. Gaspard Monge (cuối thế kỷ XVIII) cùng Joseph-Louis Lagrange phát triển hình học giải tích trong không gian, và Julius Plücker (thập niên 1830) nghiên cứu các cách biểu diễn đường thẳng bằng tọa độ. Ngày nay, phương pháp tọa độ là nền tảng của đồ họa máy tính, thiết kế kỹ thuật và định vị GPS. "
+          }
+        ],
+        "id": 13
+      },
+      {
+        "type": "section",
+        "level": 2,
+        "name": "2. Các khái niệm cơ bản",
+        "data": [
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Vectơ pháp tuyến của mặt phẳng",
+            "data": [
+              {
+                "type": "text",
+                "data": " Vectơ $\\vec{n} \\neq \\vec{0}$ có giá vuông góc với mặt phẳng $(P)$ gọi là vectơ pháp tuyến của $(P)$. Nếu $\\vec{n}$ là vectơ pháp tuyến thì $k\\vec{n}$ ($k \\neq 0$) cũng là vectơ pháp tuyến. "
+              }
+            ],
+            "id": 14
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Phương trình mặt phẳng",
+            "data": [
+              {
+                "type": "text",
+                "data": " Mặt phẳng qua $M_0(x_0; y_0; z_0)$ nhận $\\vec{n} = (A; B; C)$ làm vectơ pháp tuyến có phương trình: "
+              },
+              {
+                "type": "text",
+                "data": " $$A(x - x_0) + B(y - y_0) + C(z - z_0) = 0$$ "
+              },
+              {
+                "type": "text",
+                "data": " Dạng tổng quát (với $A^2 + B^2 + C^2 > 0$): "
+              },
+              {
+                "type": "text",
+                "data": " $$Ax + By + Cz + D = 0$$ "
+              }
+            ],
+            "id": 15
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Vị trí tương đối của hai mặt phẳng",
+            "data": [
+              {
+                "type": "text",
+                "data": " Hai mặt phẳng có thể song song, trùng nhau hoặc cắt nhau; trường hợp đặc biệt của cắt nhau là vuông góc. Có thể xét bằng quan hệ giữa hai vectơ pháp tuyến. "
+              }
+            ],
+            "id": 16
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Vectơ chỉ phương của đường thẳng",
+            "data": [
+              {
+                "type": "text",
+                "data": " Vectơ $\\vec{u} \\neq \\vec{0}$ có giá song song hoặc trùng với đường thẳng $\\Delta$ gọi là vectơ chỉ phương của $\\Delta$. "
+              }
+            ],
+            "id": 17
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Phương trình đường thẳng",
+            "data": [
+              {
+                "type": "text",
+                "data": " Đường thẳng qua $M_0(x_0; y_0; z_0)$ có vectơ chỉ phương $\\vec{u} = (a; b; c)$ có phương trình tham số ($t \\in \\mathbb{R}$): "
+              },
+              {
+                "type": "text",
+                "data": " $$\\begin{cases} x = x_0 + at \\\\ y = y_0 + bt \\\\ z = z_0 + ct \\end{cases}$$ "
+              },
+              {
+                "type": "text",
+                "data": " và phương trình chính tắc (khi $abc \\neq 0$): "
+              },
+              {
+                "type": "text",
+                "data": " $$\\frac{x - x_0}{a} = \\frac{y - y_0}{b} = \\frac{z - z_0}{c}$$ "
+              }
+            ],
+            "id": 18
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Mặt cầu",
+            "data": [
+              {
+                "type": "text",
+                "data": " Tập hợp các điểm $M$ trong không gian cách điểm $I$ cố định một khoảng $R > 0$ không đổi, gọi là mặt cầu tâm $I$ bán kính $R$, ký hiệu $S(I; R)$. Phương trình mặt cầu với tâm $I(a; b; c)$: "
+              },
+              {
+                "type": "text",
+                "data": " $$(x - a)^2 + (y - b)^2 + (z - c)^2 = R^2$$ "
+              }
+            ],
+            "id": 19
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Góc trong không gian",
+            "data": [
+              {
+                "type": "text",
+                "data": " Góc giữa hai đường thẳng, góc giữa đường thẳng và mặt phẳng, góc giữa hai mặt phẳng được tính qua vectơ chỉ phương và vectơ pháp tuyến tương ứng. "
+              }
+            ],
+            "id": 20
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Khoảng cách từ một điểm đến mặt phẳng",
+            "data": [
+              {
+                "type": "text",
+                "data": " Là độ dài đoạn vuông góc $MH$ với $H$ là hình chiếu vuông góc của $M$ lên mặt phẳng, tính trực tiếp bằng công thức theo tọa độ. "
+              }
+            ],
+            "id": 21
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Khoảng cách từ một điểm đến đường thẳng (bổ trợ)",
+            "data": [
+              {
+                "type": "text",
+                "data": " Dùng tích có hướng của vectơ chỉ phương và vectơ nối điểm bất kì trên đường thẳng với điểm cần tính. "
+              }
+            ],
+            "id": 22
+          },
+          {
+            "type": "img",
+            "src": "/assets/content/hh12_hinh3.png",
+            "align": "center",
+            "name": "Hình 2.1: Mặt phẳng (P) với vectơ pháp tuyến n và khoảng cách từ điểm M đến mặt phẳng."
+          },
+          {
+            "type": "img",
+            "src": "/assets/content/hh12_hinh4.png",
+            "align": "center",
+            "name": "Hình 2.2: Mặt phẳng (P) cắt mặt cầu S(I; R) theo đường tròn bán kính r = sqrt(R^2 - d^2)."
+          }
+        ],
+        "id": 23
+      },
+      {
+        "type": "section",
+        "level": 2,
+        "name": "3. Hệ thống công thức phương trình, góc và khoảng cách",
+        "data": [
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Công thức Phương pháp tọa độ trong không gian",
+            "data": [
+              {
+                "type": "text",
+                "data": " Phương trình mặt phẳng: "
+              },
+              {
+                "type": "text",
+                "data": " Qua $M_0(x_0; y_0; z_0)$, vectơ pháp tuyến $\\vec{n} = (A; B; C)$: "
+              },
+              {
+                "type": "text",
+                "data": " $$A(x - x_0) + B(y - y_0) + C(z - z_0) = 0$$ "
+              },
+              {
+                "type": "text",
+                "data": " Dạng tổng quát: "
+              },
+              {
+                "type": "text",
+                "data": " $$Ax + By + Cz + D = 0, \\quad D = -(Ax_0 + By_0 + Cz_0)$$ "
+              },
+              {
+                "type": "text",
+                "data": " Mặt phẳng theo đoạn chắn qua $A(a; 0; 0)$, $B(0; b; 0)$, $C(0; 0; c)$ ($abc \\neq 0$): "
+              },
+              {
+                "type": "text",
+                "data": " $$\\frac{x}{a} + \\frac{y}{b} + \\frac{z}{c} = 1$$ "
+              },
+              {
+                "type": "text",
+                "data": " Vị trí tương đối của $(P): A_1x + B_1y + C_1z + D_1 = 0$ và $(Q): A_2x + B_2y + C_2z + D_2 = 0$ (vectơ pháp tuyến $\\vec{n}_1$, $\\vec{n}_2$): "
+              },
+              {
+                "type": "text",
+                "data": " $$(P) \\parallel (Q) \\Leftrightarrow \\vec{n}_1 = k\\vec{n}_2 \\text{ và } D_1 \\neq kD_2$$ "
+              },
+              {
+                "type": "text",
+                "data": " $$(P) \\equiv (Q) \\Leftrightarrow \\vec{n}_1 = k\\vec{n}_2 \\text{ và } D_1 = kD_2$$ "
+              },
+              {
+                "type": "text",
+                "data": " $$(P) \\text{ cắt } (Q) \\Leftrightarrow \\vec{n}_1 \\text{ không cùng phương } \\vec{n}_2$$ "
+              },
+              {
+                "type": "text",
+                "data": " $$(P) \\perp (Q) \\Leftrightarrow \\vec{n}_1 \\cdot \\vec{n}_2 = 0$$ "
+              },
+              {
+                "type": "text",
+                "data": " Phương trình đường thẳng qua $M_0(x_0; y_0; z_0)$, vectơ chỉ phương $\\vec{u} = (a; b; c)$: "
+              },
+              {
+                "type": "text",
+                "data": " Tham số ($t \\in \\mathbb{R}$): "
+              },
+              {
+                "type": "text",
+                "data": " $$\\begin{cases} x = x_0 + at \\\\ y = y_0 + bt \\\\ z = z_0 + ct \\end{cases}$$ "
+              },
+              {
+                "type": "text",
+                "data": " Chính tắc ($abc \\neq 0$): "
+              },
+              {
+                "type": "text",
+                "data": " $$\\frac{x - x_0}{a} = \\frac{y - y_0}{b} = \\frac{z - z_0}{c}$$ "
+              },
+              {
+                "type": "text",
+                "data": " Phương trình mặt cầu: "
+              },
+              {
+                "type": "text",
+                "data": " Dạng chính tắc tâm $I(a; b; c)$, bán kính $R$: "
+              },
+              {
+                "type": "text",
+                "data": " $$(x - a)^2 + (y - b)^2 + (z - c)^2 = R^2$$ "
+              },
+              {
+                "type": "text",
+                "data": " Dạng khai triển (với $a^2 + b^2 + c^2 - d > 0$): "
+              },
+              {
+                "type": "text",
+                "data": " $$x^2 + y^2 + z^2 - 2ax - 2by - 2cz + d = 0$$ "
+              },
+              {
+                "type": "text",
+                "data": " Bán kính: "
+              },
+              {
+                "type": "text",
+                "data": " $$R = \\sqrt{a^2 + b^2 + c^2 - d}$$ "
+              },
+              {
+                "type": "text",
+                "data": " Công thức tính góc ($\\vec{u}_1, \\vec{u}_2$ là vectơ chỉ phương của $\\Delta_1, \\Delta_2$; $\\vec{u}$ là vectơ chỉ phương của $\\Delta$; $\\vec{n}_1, \\vec{n}_2$ là vectơ pháp tuyến của $(P), (Q)$): "
+              },
+              {
+                "type": "text",
+                "data": " Giữa hai đường thẳng: "
+              },
+              {
+                "type": "text",
+                "data": " $$\\cos(\\Delta_1, \\Delta_2) = \\frac{|\\vec{u}_1 \\cdot \\vec{u}_2|}{|\\vec{u}_1| \\cdot |\\vec{u}_2|}$$ "
+              },
+              {
+                "type": "text",
+                "data": " Giữa đường thẳng và mặt phẳng: "
+              },
+              {
+                "type": "text",
+                "data": " $$\\sin(\\Delta, (P)) = \\frac{|\\vec{u} \\cdot \\vec{n}|}{|\\vec{u}| \\cdot |\\vec{n}|}$$ "
+              },
+              {
+                "type": "text",
+                "data": " Giữa hai mặt phẳng: "
+              },
+              {
+                "type": "text",
+                "data": " $$\\cos((P), (Q)) = \\frac{|\\vec{n}_1 \\cdot \\vec{n}_2|}{|\\vec{n}_1| \\cdot |\\vec{n}_2|}$$ "
+              },
+              {
+                "type": "text",
+                "data": " Khoảng cách từ điểm $M_0(x_0; y_0; z_0)$ đến mặt phẳng $(P): Ax + By + Cz + D = 0$: "
+              },
+              {
+                "type": "text",
+                "data": " $$d(M_0, (P)) = \\frac{|Ax_0 + By_0 + Cz_0 + D|}{\\sqrt{A^2 + B^2 + C^2}}$$ "
+              },
+              {
+                "type": "text",
+                "data": " Vị trí tương đối của mặt phẳng $(P)$ và mặt cầu $S(I; R)$ (đặt $d = d(I, (P))$): "
+              },
+              {
+                "type": "text",
+                "data": " - $d > R$: không có điểm chung; $\\quad d = R$: tiếp xúc nhau (mặt phẳng tiếp diện) "
+              },
+              {
+                "type": "text",
+                "data": " - $d < R$: cắt nhau theo đường tròn có bán kính: "
+              },
+              {
+                "type": "text",
+                "data": " $$r = \\sqrt{R^2 - d^2}$$ "
+              },
+              {
+                "type": "text",
+                "data": " Khoảng cách từ điểm $M$ đến đường thẳng $\\Delta$ qua $M_0$ có vectơ chỉ phương $\\vec{u}$ (bổ trợ): "
+              },
+              {
+                "type": "text",
+                "data": " $$d(M, \\Delta) = \\frac{\\left|[\\overrightarrow{M_0M}, \\vec{u}]\\right|}{|\\vec{u}|}$$ "
+              }
+            ],
+            "id": 24
+          }
+        ],
+        "id": 25
+      }
+    ],
+    "id": 26
+  }
+]

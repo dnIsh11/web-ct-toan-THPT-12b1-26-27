@@ -1,5 +1,4 @@
 import { loadAndRender } from '/scripts/render.js';
-import { TOC } from '/scripts/toc.js';
 
 window.MathJax = {
     tex: {
@@ -7,6 +6,12 @@ window.MathJax = {
         displayMath: [['$$', '$$'], ['\\[', '\\]']]
     }
 };
+
+const SCRIPTS = [
+    '/scripts/toc.js',
+    '/scripts/search.js'
+]
+const STYLES = []
 
 const mathJaxScript = document.createElement('script');
 mathJaxScript.src = 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js';
@@ -52,6 +57,7 @@ export function standard_render(){
     </svg>
     <input type="search" name="q" placeholder="Tìm kiếm" autocomplete="off">
 </form>
+<ul class="site-search__list" id="search-suggestions" role="listbox" hidden></ul>
 `;
 
 
@@ -75,7 +81,7 @@ export function standard_render(){
 }
 
 
-export async function render_content_pages(html_name, data_path){
+export async function render_content_pages(html_name, data_path=[]){
     const insertbody = () => {
     standard_render()
     const sidebar = 
@@ -99,6 +105,8 @@ export async function render_content_pages(html_name, data_path){
 <div class="page_container">
     <div class="vector-content">
         <div class="body">
+            <div id="content-so" class="container-show-true"></div>
+            <div id="content-hi" class="container-show-false"></div>
         </div>
     </div>
 </div>
@@ -110,8 +118,8 @@ export async function render_content_pages(html_name, data_path){
     SIDEBAR.innerHTML = sidebar;
     CONTENT.innerHTML = content;
 
-    loadAndRender(data_path, ".body", "#ldaiso");
-    TOC();
+    loadAndRender(data_path[0], ".body #content-so", "#ldaiso");
+    loadAndRender(data_path[1], ".body #content-hi", "#lhinhhoc");
     }
 
 
@@ -131,3 +139,37 @@ window.addEventListener('load', () => {
     loader.style.display = 'none';
   }, 300);
 });
+
+
+function loadStyle(href) {
+const link = document.createElement("link");
+link.rel = "stylesheet";
+link.href = href;
+document.head.appendChild(link);
+}
+
+// Trả về Promise: resolve khi script đã tải và chạy xong
+function loadScript(src) {
+return new Promise((resolve, reject) => {
+    const s = document.createElement("script");
+    s.src = src;
+    s.onload = resolve;
+    s.onerror = () => reject(new Error("Không tải được " + src));
+    document.body.appendChild(s);
+});
+}
+
+
+export async function init() {
+    STYLES.forEach(loadStyle);
+    for (const src of SCRIPTS) {
+        try {
+            await loadScript(src);
+        } catch (err) {
+            console.error(err);
+        }
+    }
+    if (window.MathJax && window.MathJax.typesetPromise) {
+        MathJax.typesetPromise([document.querySelector('.body')]).catch((err) => console.log('Lỗi MathJax:', err));
+    }
+}

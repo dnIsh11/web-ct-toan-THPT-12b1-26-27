@@ -1,4 +1,4 @@
-export const TOC = () => {
+(function () {
     'use strict';
 
     const NAV = '.linkcontainer';
@@ -26,6 +26,7 @@ export const TOC = () => {
 
         nav.querySelectorAll(ITEM).forEach(li => {
             const link = li.querySelector(':scope > a.vector-toc-link');
+            const level = Number(li.getAttribute('data-level'));
             if (!link) return;
 
             if (hasChildren(li) && !li.querySelector(':scope > .vector-toc-toggle')) {
@@ -33,20 +34,16 @@ export const TOC = () => {
                 const btn = document.createElement('button');
                 btn.type = 'button';
                 btn.className = 'vector-toc-toggle';
-                btn.title = 'Bật/tắt mục con';
-                if (list.id) btn.setAttribute('aria-controls', list.id);
+                btn.style = `left: ${(level-1)*0.9}rem`
                 li.classList.add('vector-toc-collapsible');
                 li.insertBefore(btn, link);
             }
 
-            let id = (link.getAttribute('href') || '').slice(1);
-            try { id = decodeURIComponent(id); } catch (e) { /* giữ nguyên */ }
+            let id = (li.getAttribute('id') || '').slice(4);
             const target = id && document.getElementById(id);
             if (target) items.push({ li, target });
         });
 
-        items.sort((a, b) =>
-            a.target.compareDocumentPosition(b.target) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1);
     }
 
     /* Tính mục TOC cần tô đậm / tô đen */
@@ -108,6 +105,7 @@ export const TOC = () => {
     }
 
     function init() {
+        setupTocTabs()
         build();
         update();
     }
@@ -139,4 +137,33 @@ export const TOC = () => {
             timer = setTimeout(init, 50);
         }).observe(nav, { childList: true, subtree: true });
     }
-};
+
+    function setupTocTabs() {
+        const tabs = [
+            { button: document.getElementById('daiso'),   list: document.getElementById('ldaiso'), content: document.querySelector('.body #content-so')},
+            { button: document.getElementById('hinhhoc'), list: document.getElementById('lhinhhoc'), content: document.querySelector('.body #content-hi')}
+        ];
+        const params = new URLSearchParams(location.search);
+        const type = params.get("type");
+        function show(index) {
+            tabs.forEach((tab, i) => {
+                const on = i === index;
+                tab.button.className = 'selectbutton selectbutton-onActive-' + on;
+                tab.list.className = 'container-show-' + on;
+                tab.content.className = 'container-show-' + on;
+
+                // if (window.MathJax && window.MathJax.typesetPromise) {
+                //     MathJax.typesetPromise([tab.content]).catch((err) => console.log('Lỗi MathJax:', err));
+                // }
+            });
+        }
+    
+        tabs.forEach((tab, i) => tab.button.addEventListener('click', () => show(i)));
+        show(0); // mặc định: hiện Đại số, ẩn Hình học
+        if(type==="so"){
+            show(0);
+        } else if (type==="hi"){
+            show(1);
+        }
+    }
+})();

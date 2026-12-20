@@ -1,0 +1,568 @@
+[
+  {
+    "type": "section",
+    "level": 1,
+    "name": "CHƯƠNG I. ĐƯỜNG THẲNG VÀ MẶT PHẲNG. QUAN HỆ SONG SONG TRONG KHÔNG GIAN",
+    "data": [
+      {
+        "type": "section",
+        "level": 2,
+        "name": "1. Lịch sử hình thành và phát triển",
+        "data": [
+          {
+            "type": "text",
+            "data": " Từ nhu cầu đo đạc ruộng đất và xây dựng các công trình kiến trúc kỳ vĩ thời Ai Cập cổ đại, hình học dần thoát khỏi tính thực nghiệm thuần túy để trở thành một hệ thống suy diễn logic chặt chẽ nhờ Thales, Pythagoras và đỉnh cao là Euclid (thế kỷ III TCN) với bộ sách Cơ sở. Đến thế kỷ XVIII, Gaspard Monge phát minh ra hình học họa hình, dùng phép chiếu song song để biểu diễn vật thể không gian ba chiều lên bản vẽ phẳng hai chiều. "
+          }
+        ],
+        "id": 0
+      },
+      {
+        "type": "section",
+        "level": 2,
+        "name": "2. Các khái niệm cơ bản",
+        "data": [
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Tiên đề xác định mặt phẳng",
+            "data": [
+              {
+                "type": "text",
+                "data": " Qua 3 điểm không thẳng hàng $A, B, C$ có duy nhất một mặt phẳng $(ABC)$. Nếu một đường thẳng có hai điểm phân biệt thuộc một mặt phẳng thì mọi điểm của đường thẳng đều thuộc mặt phẳng đó. "
+              }
+            ],
+            "id": 1
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Hình chóp và hình tứ diện",
+            "data": [
+              {
+                "type": "text",
+                "data": " Hình chóp $S.A_1A_2\\dots A_n$ có đáy là đa giác $n$ cạnh và các mặt bên là các tam giác chung đỉnh $S$. Hình tứ diện $ABCD$ là hình chóp có đáy là tam giác (gồm $4$ đỉnh, $6$ cạnh, $4$ mặt). "
+              }
+            ],
+            "id": 2
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Hai đường thẳng song song & chéo nhau",
+            "data": [
+              {
+                "type": "text",
+                "data": " Hai đường thẳng gọi là song song nếu chúng đồng phẳng và không có điểm chung. Hai đường thẳng gọi là chéo nhau nếu chúng không đồng phẳng. "
+              }
+            ],
+            "id": 3
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Đường thẳng song song mặt phẳng & Hai mặt phẳng song song",
+            "data": [
+              {
+                "type": "text",
+                "data": " Đường thẳng song song mặt phẳng: "
+              },
+              {
+                "type": "text",
+                "data": " $$d \\parallel (P) \\Leftrightarrow d \\cap (P) = \\emptyset$$ "
+              },
+              {
+                "type": "text",
+                "data": " Hai mặt phẳng song song: "
+              },
+              {
+                "type": "text",
+                "data": " $$(P) \\parallel (Q) \\Leftrightarrow (P) \\cap (Q) = \\emptyset$$ "
+              }
+            ],
+            "id": 4
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Hình lăng trụ, hình hộp và phép chiếu song song",
+            "data": [
+              {
+                "type": "text",
+                "data": " Hình lăng trụ có hai đáy là hai đa giác bằng nhau nằm trên hai mặt phẳng song song, các mặt bên là hình bình hành. Phép chiếu song song biến ba điểm thẳng hàng thành ba điểm thẳng hàng và giữ nguyên tỉ số độ dài hai đoạn thẳng cùng phương. "
+              }
+            ],
+            "id": 5
+          },
+          {
+            "type": "img",
+            "src": "/assets/content/hh11_hinh1.png",
+            "align": "center",
+            "name": "Hình 1.1: Thiết diện song song với mặt đáy hình tứ diện và hình lăng trụ tam giác."
+          }
+        ],
+        "id": 6
+      },
+      {
+        "type": "section",
+        "level": 2,
+        "name": "3. Các định lý, hệ thức và công thức hình học",
+        "data": [
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Hệ thống ký hiệu & định lý quan hệ song song",
+            "data": [
+              {
+                "type": "text",
+                "data": " Phương pháp tìm giao tuyến $(P) \\cap (Q)$: tìm hai điểm chung phân biệt $A, B \\in (P) \\cap (Q)$. Khi đó: "
+              },
+              {
+                "type": "text",
+                "data": " $$(P) \\cap (Q) = AB$$ "
+              },
+              {
+                "type": "text",
+                "data": " Phương pháp tìm giao điểm $M = d \\cap (P)$: chọn mặt phẳng phụ $(Q) \\supset d$, tìm $\\Delta = (P) \\cap (Q)$. Khi đó: "
+              },
+              {
+                "type": "text",
+                "data": " $$M = d \\cap \\Delta$$ "
+              },
+              {
+                "type": "text",
+                "data": " Định lý về giao tuyến song song: "
+              },
+              {
+                "type": "text",
+                "data": " $$\\left\\{\\begin{array}{l} d_1 \\subset (P),\\; d_2 \\subset (Q) \\\\ d_1 \\parallel d_2 \\\\ (P) \\cap (Q) = \\Delta \\end{array}\\right. \\Rightarrow \\Delta \\parallel d_1 \\parallel d_2$$ "
+              },
+              {
+                "type": "text",
+                "data": " (hoặc $\\Delta$ trùng một trong hai đường). "
+              },
+              {
+                "type": "text",
+                "data": " Điều kiện đường thẳng song song mặt phẳng: "
+              },
+              {
+                "type": "text",
+                "data": " $$d \\not\\subset (P) \\text{ và } \\exists d' \\subset (P) \\text{ sao cho } d \\parallel d' \\Rightarrow d \\parallel (P)$$ "
+              },
+              {
+                "type": "text",
+                "data": " Tính chất hai mặt phẳng song song (với $(R)$ cắt $(P), (Q)$ theo hai giao tuyến $a, b$): "
+              },
+              {
+                "type": "text",
+                "data": " $$\\left\\{\\begin{array}{l} (P) \\parallel (Q) \\\\ (R) \\cap (P) = a \\\\ (R) \\cap (Q) = b \\end{array}\\right. \\Rightarrow a \\parallel b$$ "
+              },
+              {
+                "type": "text",
+                "data": " Định lý Thales thuận và đảo: Ba mặt phẳng đôi một song song chắn trên hai cát tuyến bất kỳ các đoạn thẳng tương ứng tỉ lệ: "
+              },
+              {
+                "type": "text",
+                "data": " $$\\frac{AB}{BC} = \\frac{A'B'}{B'C'}$$ "
+              }
+            ],
+            "id": 7
+          }
+        ],
+        "id": 8
+      }
+    ],
+    "id": 9
+  },
+  {
+    "type": "section",
+    "level": 1,
+    "name": "CHƯƠNG II. QUAN HỆ VUÔNG GÓC TRONG KHÔNG GIAN",
+    "data": [
+      {
+        "type": "section",
+        "level": 2,
+        "name": "1. Lịch sử hình thành và phát triển",
+        "data": [
+          {
+            "type": "text",
+            "data": " Khái niệm góc vuông và phương thẳng đứng gắn liền với dây dọi và thước ê-ke của các kiến trúc sư cổ đại. Trong toán học lý thuyết, Euclid đã chứng minh các định lý về đường thẳng vuông góc với mặt phẳng và góc nhị diện trong quyển XI bộ Cơ sở. Sang thế kỷ XVII–XIX, René Descartes và Hermann Grassmann đã đại số hóa hình học không gian, cho phép tính góc và khoảng cách bằng tọa độ và tích vô hướng vectơ. "
+          }
+        ],
+        "id": 10
+      },
+      {
+        "type": "section",
+        "level": 2,
+        "name": "2. Các khái niệm cơ bản",
+        "data": [
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Góc giữa hai đường thẳng",
+            "data": [
+              {
+                "type": "text",
+                "data": " Góc giữa hai đường thẳng $a, b$ trong không gian, ký hiệu $(a, b)$, có số đo $0^\\circ \\le (a, b) \\le 90^\\circ$. Nếu $(a, b) = 90^\\circ$ thì $a \\perp b$. "
+              }
+            ],
+            "id": 11
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Đường thẳng vuông góc với mặt phẳng",
+            "data": [
+              {
+                "type": "text",
+                "data": " $$d \\perp (P) \\Leftrightarrow d \\perp a,\\ \\forall a \\subset (P)$$ "
+              }
+            ],
+            "id": 12
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Phép chiếu vuông góc & Góc giữa đường thẳng và mặt phẳng",
+            "data": [
+              {
+                "type": "text",
+                "data": " Phép chiếu vuông góc lên $(P)$ là phép chiếu song song theo phương vuông góc với $(P)$. Góc $\\varphi$ giữa đường thẳng $d$ và $(P)$ thỏa mãn $0^\\circ \\le \\varphi \\le 90^\\circ$, với $I = d \\cap (P)$, $M \\in d$: "
+              },
+              {
+                "type": "text",
+                "data": " $$\\sin\\varphi = \\frac{d(M, (P))}{IM}$$ "
+              }
+            ],
+            "id": 13
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Góc nhị diện và hai mặt phẳng vuông góc",
+            "data": [
+              {
+                "type": "text",
+                "data": " Góc nhị diện $[P, d, Q]$ đo bằng góc phẳng nhị diện $\\widehat{xOy}$ tạo bởi hai tia $Ox \\subset (P), Oy \\subset (Q)$ cùng vuông góc với cạnh $d$ tại $O$. Hai mặt phẳng vuông góc khi góc giữa chúng bằng $90^\\circ$. "
+              }
+            ],
+            "id": 14
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Khoảng cách",
+            "data": [
+              {
+                "type": "text",
+                "data": " Khoảng cách từ điểm $M$ đến mặt phẳng $(P)$ là độ dài đoạn vuông góc $MH$ ($H \\in (P)$). Khoảng cách giữa hai đường thẳng chéo nhau $a, b$ là độ dài đoạn vuông góc chung $MN$ ($M \\in a, N \\in b, MN \\perp a, MN \\perp b$). "
+              }
+            ],
+            "id": 15
+          },
+          {
+            "type": "img",
+            "src": "/assets/content/hh11_hinh2.png",
+            "align": "center",
+            "name": "Hình 2.1: Mô hình đường thẳng vuông góc với mặt phẳng và chiều cao hình chóp S.ABCD."
+          }
+        ],
+        "id": 16
+      },
+      {
+        "type": "section",
+        "level": 2,
+        "name": "3. Hệ thống công thức tính góc, khoảng cách và thể tích",
+        "data": [
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Công thức Hình học không gian 11 (Góc, Khoảng cách & Thể tích)",
+            "data": [
+              {
+                "type": "text",
+                "data": " Định lý 3 đường vuông góc: Cho $a \\subset (P)$, hình chiếu của $b$ lên $(P)$ là $b'$. Khi đó: "
+              },
+              {
+                "type": "text",
+                "data": " $$a \\perp b \\Leftrightarrow a \\perp b'$$ "
+              },
+              {
+                "type": "text",
+                "data": " Hệ thức lượng trong tam giác vuông ($\\triangle ABC$ vuông tại $A$, đường cao $AH$): "
+              },
+              {
+                "type": "text",
+                "data": " $$AB^2 + AC^2 = BC^2$$ "
+              },
+              {
+                "type": "text",
+                "data": " $$\\frac{1}{AH^2} = \\frac{1}{AB^2} + \\frac{1}{AC^2}$$ "
+              },
+              {
+                "type": "text",
+                "data": " $$AB^2 = BH \\cdot BC$$ "
+              },
+              {
+                "type": "text",
+                "data": " $$AH^2 = BH \\cdot CH$$ "
+              },
+              {
+                "type": "text",
+                "data": " Công thức diện tích tam giác & tứ giác đặc biệt: "
+              },
+              {
+                "type": "text",
+                "data": " Tam giác thường (với $p = \\frac{a+b+c}{2}$): "
+              },
+              {
+                "type": "text",
+                "data": " $$S = \\frac{1}{2} a h_a = \\frac{1}{2} ab\\sin C = \\sqrt{p(p-a)(p-b)(p-c)}$$ "
+              },
+              {
+                "type": "text",
+                "data": " Tam giác đều cạnh $a$: "
+              },
+              {
+                "type": "text",
+                "data": " $$h = \\frac{a\\sqrt{3}}{2}$$ "
+              },
+              {
+                "type": "text",
+                "data": " $$S = \\frac{a^2\\sqrt{3}}{4}$$ "
+              },
+              {
+                "type": "text",
+                "data": " Hình thoi có hai đường chéo $d_1, d_2$: "
+              },
+              {
+                "type": "text",
+                "data": " $$S = \\frac{1}{2} d_1 d_2$$ "
+              },
+              {
+                "type": "text",
+                "data": " Công thức đổi điểm tính khoảng cách: nếu $AB \\cap (P) = \\{I\\}$ thì: "
+              },
+              {
+                "type": "text",
+                "data": " $$\\frac{d(A, (P))}{d(B, (P))} = \\frac{IA}{IB}$$ "
+              },
+              {
+                "type": "text",
+                "data": " Nếu $AB \\parallel (P)$ thì: "
+              },
+              {
+                "type": "text",
+                "data": " $$d(A, (P)) = d(B, (P))$$ "
+              },
+              {
+                "type": "text",
+                "data": " Khoảng cách hai đường thẳng chéo nhau $a, b$ (với $(P)$ chứa $b$ và song song với $a$, $M \\in a$): "
+              },
+              {
+                "type": "text",
+                "data": " $$d(a, b) = d(a, (P)) = d(M, (P))$$ "
+              },
+              {
+                "type": "text",
+                "data": " Thể tích khối chóp & lăng trụ: "
+              },
+              {
+                "type": "text",
+                "data": " Khối chóp: "
+              },
+              {
+                "type": "text",
+                "data": " $$V = \\frac{1}{3} S_{\\text{đáy}} \\cdot h$$ "
+              },
+              {
+                "type": "text",
+                "data": " Tứ diện đều cạnh $a$: "
+              },
+              {
+                "type": "text",
+                "data": " $$V = \\frac{a^3\\sqrt{2}}{12}$$ "
+              },
+              {
+                "type": "text",
+                "data": " Khối lăng trụ: "
+              },
+              {
+                "type": "text",
+                "data": " $$V = S_{\\text{đáy}} \\cdot h$$ "
+              },
+              {
+                "type": "text",
+                "data": " Khối hộp chữ nhật: "
+              },
+              {
+                "type": "text",
+                "data": " $$V = abc$$ "
+              },
+              {
+                "type": "text",
+                "data": " Đường chéo khối hộp chữ nhật: "
+              },
+              {
+                "type": "text",
+                "data": " $$d = \\sqrt{a^2 + b^2 + c^2}$$ "
+              },
+              {
+                "type": "text",
+                "data": " Khối chóp cụt đều: "
+              },
+              {
+                "type": "text",
+                "data": " $$V = \\frac{1}{3} h \\left(S_1 + \\sqrt{S_1 S_2} + S_2\\right)$$ "
+              }
+            ],
+            "id": 17
+          }
+        ],
+        "id": 18
+      }
+    ],
+    "id": 19
+  },
+  {
+    "type": "section",
+    "level": 1,
+    "name": "CHƯƠNG III. PHÉP DỜI HÌNH VÀ PHÉP ĐỒNG DẠNG TRONG MẶT PHẲNG (BỔ TRỢ NÂNG CAO)",
+    "data": [
+      {
+        "type": "section",
+        "level": 2,
+        "name": "1. Lịch sử hình thành và phát triển",
+        "data": [
+          {
+            "type": "text",
+            "data": " Năm 1872, nhà toán học Đức Felix Klein công bố Chương trình Erlangen nổi tiếng, định nghĩa hình học là ngành nghiên cứu các tính chất bất biến dưới tác động của một nhóm phép biến hình. Cách tiếp cận này thống nhất hình học Euclid cổ điển với hình học xạ ảnh và hình học phi Euclid thông qua các nhóm phép dời hình và phép đồng dạng. "
+          }
+        ],
+        "id": 20
+      },
+      {
+        "type": "section",
+        "level": 2,
+        "name": "2. Các khái niệm cơ bản",
+        "data": [
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Phép biến hình & Phép dời hình",
+            "data": [
+              {
+                "type": "text",
+                "data": " Phép biến hình $F$ là quy tắc đặt tương ứng mỗi điểm $M$ với duy nhất một điểm $M' = F(M)$. Phép dời hình là phép biến hình bảo toàn khoảng cách giữa hai điểm bất kỳ: $M'N' = MN$. "
+              }
+            ],
+            "id": 21
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Các phép dời hình cơ bản",
+            "data": [
+              {
+                "type": "text",
+                "data": " Gồm phép tịnh tiến $T_{\\vec{v}}$, phép đối xứng trục $Đ_d$, phép đối xứng tâm $Đ_I$, và phép quay $Q_{(O, \\varphi)}$. "
+              }
+            ],
+            "id": 22
+          },
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Phép vị tự và Phép đồng dạng",
+            "data": [
+              {
+                "type": "text",
+                "data": " Phép vị tự tâm $O$ tỉ số $k \\neq 0$, ký hiệu $V_{(O, k)}$, biến $M$ thành $M'$ sao cho $\\vec{OM'} = k\\vec{OM}$. Phép đồng dạng tỉ số $k > 0$ biến hai điểm $M, N$ thành $M', N'$ sao cho $M'N' = k MN$. "
+              }
+            ],
+            "id": 23
+          },
+          {
+            "type": "img",
+            "src": "/assets/content/hh11_hinh3.png",
+            "align": "center",
+            "name": "Hình 3.1: Minh họa phép tịnh tiến theo vectơ v và phép vị tự tâm O tỉ số k > 1."
+          }
+        ],
+        "id": 24
+      },
+      {
+        "type": "section",
+        "level": 2,
+        "name": "3. Hệ thống biểu thức tọa độ chuẩn LaTeX",
+        "data": [
+          {
+            "type": "section",
+            "level": 3,
+            "name": "Biểu thức tọa độ các phép biến hình trong mặt phẳng $Oxy$ ($M(x; y) \\mapsto M'(x'; y')$)",
+            "data": [
+              {
+                "type": "text",
+                "data": " Phép tịnh tiến theo vectơ $\\vec{v} = (a; b)$: "
+              },
+              {
+                "type": "text",
+                "data": " $$\\vec{MM'} = \\vec{v} \\Leftrightarrow \\left\\{\\begin{array}{l} x' = x + a \\\\ y' = y + b \\end{array}\\right.$$ "
+              },
+              {
+                "type": "text",
+                "data": " Phép đối xứng trục $Ox$: "
+              },
+              {
+                "type": "text",
+                "data": " $$\\left\\{\\begin{array}{l} x' = x \\\\ y' = -y \\end{array}\\right.$$ "
+              },
+              {
+                "type": "text",
+                "data": " Phép đối xứng trục $Oy$: "
+              },
+              {
+                "type": "text",
+                "data": " $$\\left\\{\\begin{array}{l} x' = -x \\\\ y' = y \\end{array}\\right.$$ "
+              },
+              {
+                "type": "text",
+                "data": " Phép đối xứng tâm $I(a; b)$: "
+              },
+              {
+                "type": "text",
+                "data": " $$\\vec{IM'} = -\\vec{IM} \\Leftrightarrow \\left\\{\\begin{array}{l} x' = 2a - x \\\\ y' = 2b - y \\end{array}\\right.$$ "
+              },
+              {
+                "type": "text",
+                "data": " Phép quay tâm $O(0; 0)$, góc quay $\\varphi$: "
+              },
+              {
+                "type": "text",
+                "data": " $$\\left\\{\\begin{array}{l} x' = x\\cos\\varphi - y\\sin\\varphi \\\\ y' = x\\sin\\varphi + y\\cos\\varphi \\end{array}\\right.$$ "
+              },
+              {
+                "type": "text",
+                "data": " Phép vị tự tâm $I(a; b)$, tỉ số $k \\neq 0$: "
+              },
+              {
+                "type": "text",
+                "data": " $$\\vec{IM'} = k\\vec{IM} \\Leftrightarrow \\left\\{\\begin{array}{l} x' = k(x - a) + a \\\\ y' = k(y - b) + b \\end{array}\\right.$$ "
+              },
+              {
+                "type": "text",
+                "data": " Tính chất tỉ số diện tích của phép đồng dạng tỉ số $k > 0$: "
+              },
+              {
+                "type": "text",
+                "data": " $$S_{\\text{ảnh}} = k^2 \\cdot S_{\\text{gốc}}$$ "
+              }
+            ],
+            "id": 25
+          }
+        ],
+        "id": 26
+      }
+    ],
+    "id": 27
+  }
+]

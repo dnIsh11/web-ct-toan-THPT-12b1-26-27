@@ -1,0 +1,271 @@
+@lv1 CHƯƠNG I. ỨNG DỤNG ĐẠO HÀM ĐỂ KHẢO SÁT VÀ VẼ ĐỒ THỊ CỦA HÀM SỐ
+@lv2 1. Lịch sử hình thành và phát triển
+{p} Ý tưởng tìm cực trị bằng tiếp tuyến nằm ngang xuất hiện từ Pierre de Fermat (khoảng năm 1636). Đến cuối thế kỷ XVII, Isaac Newton (phép tính "fluxion") và Gottfried Wilhelm Leibniz (ký hiệu $\frac{dy}{dx}$) xây dựng phép tính vi phân, biến đạo hàm thành công cụ khảo sát sự biến thiên của hàm số. Leonhard Euler (thế kỷ XVIII) phổ biến cách viết hàm số $y = f(x)$, Joseph-Louis Lagrange đưa ra ký hiệu $f'(x)$, còn Augustin-Louis Cauchy (thập niên 1820) đặt nền móng chặt chẽ bằng khái niệm giới hạn. Khái niệm đường tiệm cận bắt nguồn từ việc nghiên cứu đường hypebol của Apollonius (thế kỷ III TCN); thuật ngữ "asymptote" trong tiếng Hy Lạp có nghĩa là "không gặp nhau". &e
+@/lv2
+@lv2 2. Các khái niệm cơ bản
+@lv3 Tính đơn điệu của hàm số
+{p} Hàm số $y = f(x)$ xác định trên $K$ (khoảng, đoạn hoặc nửa khoảng) gọi là đồng biến trên $K$ nếu $\forall x_1, x_2 \in K,\ x_1 < x_2 \Rightarrow f(x_1) < f(x_2)$; gọi là nghịch biến trên $K$ nếu $\forall x_1, x_2 \in K,\ x_1 < x_2 \Rightarrow f(x_1) > f(x_2)$. &e
+@/lv3
+@lv3 Dấu của đạo hàm và tính đơn điệu
+{p} Cho hàm số $f(x)$ có đạo hàm trên $K$. Nếu $f'(x) > 0$ với mọi $x \in K$ thì $f(x)$ đồng biến trên $K$; nếu $f'(x) < 0$ với mọi $x \in K$ thì $f(x)$ nghịch biến trên $K$. Kết luận vẫn đúng khi $f'(x) \ge 0$ (hoặc $f'(x) \le 0$) với mọi $x \in K$ và dấu bằng chỉ xảy ra tại hữu hạn điểm. &e
+@/lv3
+@lv3 Cực trị của hàm số
+{p} Điểm $x_0$ là điểm cực đại nếu tồn tại khoảng $(a; b) \ni x_0$ sao cho $f(x) < f(x_0)$ với mọi $x \in (a; b) \setminus \{x_0\}$; khi đó $f(x_0)$ là giá trị cực đại. Điểm cực tiểu được định nghĩa tương tự với $f(x) > f(x_0)$. Nếu $f'(x)$ đổi dấu từ dương sang âm khi $x$ đi qua $x_0$ thì $x_0$ là điểm cực đại; đổi dấu từ âm sang dương thì $x_0$ là điểm cực tiểu. &e
+@/lv3
+@lv3 Giá trị lớn nhất, giá trị nhỏ nhất
+{p} Số $M$ là giá trị lớn nhất của $f(x)$ trên tập $D$, ký hiệu $M = \max_{x \in D} f(x)$, nếu $f(x) \le M$ với mọi $x \in D$ và tồn tại $x_0 \in D$ để $f(x_0) = M$. Giá trị nhỏ nhất $m = \min_{x \in D} f(x)$ được định nghĩa tương tự với $f(x) \ge m$. &e
+@/lv3
+@lv3 Đường tiệm cận ngang
+{p} Đường thẳng $y = y_0$ là tiệm cận ngang của đồ thị $y = f(x)$ nếu $\lim_{x \to +\infty} f(x) = y_0$ hoặc $\lim_{x \to -\infty} f(x) = y_0$. &e
+@/lv3
+@lv3 Đường tiệm cận đứng
+{p} Đường thẳng $x = x_0$ là tiệm cận đứng của đồ thị $y = f(x)$ nếu có ít nhất một trong các giới hạn $\lim_{x \to x_0^+} f(x) = \pm\infty$, $\lim_{x \to x_0^-} f(x) = \pm\infty$. &e
+@/lv3
+@lv3 Đường tiệm cận xiên
+{p} Đường thẳng $y = ax + b$ ($a \neq 0$) là tiệm cận xiên của đồ thị $y = f(x)$ nếu $\lim_{x \to +\infty} [f(x) - (ax + b)] = 0$ hoặc $\lim_{x \to -\infty} [f(x) - (ax + b)] = 0$. &e
+@/lv3
+@lv3 Sơ đồ khảo sát và vẽ đồ thị hàm số
+{p} Bước 1: tìm tập xác định. Bước 2: xét sự biến thiên gồm chiều biến thiên, cực trị, giới hạn, tiệm cận và lập bảng biến thiên. Bước 3: vẽ đồ thị dựa vào giao điểm với các trục tọa độ, các điểm đặc biệt và tính đối xứng của đồ thị. &e
+@/lv3
+@lv3 Ba dạng hàm số thường khảo sát
+{p} Hàm bậc ba $y = ax^3 + bx^2 + cx + d$ ($a \neq 0$); hàm phân thức bậc nhất trên bậc nhất $y = \frac{ax + b}{cx + d}$ ($c \neq 0$, $ad - bc \neq 0$); hàm phân thức bậc hai trên bậc nhất $y = \frac{ax^2 + bx + c}{mx + n}$ ($a \neq 0$, $m \neq 0$, đa thức tử không chia hết cho đa thức mẫu). &e
+@/lv3
+@lv3 Ứng dụng vào bài toán thực tế
+{p} Lập hàm số mô tả đại lượng cần tối ưu (diện tích, thể tích, chi phí, lợi nhuận), tìm miền giá trị của biến số, rồi tìm giá trị lớn nhất hoặc nhỏ nhất bằng đạo hàm và bảng biến thiên. &e
+@/lv3
+{img} "/assets/content/gt12_hinh1.png" center &n Hình 1.1: Đồ thị hàm bậc ba y = x^3 - 3x (có hai điểm cực trị) và hàm phân thức y = (2x - 1)/(x + 1) (có hai đường tiệm cận).
+@/lv2
+@lv2 3. Hệ thống công thức trọng tâm
+@lv3 Công thức Ứng dụng đạo hàm để khảo sát hàm số
+{p} Tính đơn điệu: &e
+{p} $$f'(x) > 0,\ \forall x \in K \Rightarrow f(x) \text{ đồng biến trên } K$$ &e
+{p} $$f'(x) < 0,\ \forall x \in K \Rightarrow f(x) \text{ nghịch biến trên } K$$ &e
+{p} Cực trị: nếu $f(x)$ liên tục tại $x_0$ và $f'(x)$ đổi dấu từ $+$ sang $-$ khi qua $x_0$ thì $x_0$ là điểm cực đại; đổi dấu từ $-$ sang $+$ thì $x_0$ là điểm cực tiểu. &e
+{p} Giá trị lớn nhất, nhỏ nhất trên đoạn $[a; b]$ ($f(x)$ liên tục; $x_1, \dots, x_m \in (a; b)$ là các điểm mà $f'(x_i) = 0$ hoặc $f'(x_i)$ không xác định): &e
+{p} $$\max_{[a;b]} f(x) = \max\{f(a), f(b), f(x_1), \dots, f(x_m)\}$$ &e
+{p} $$\min_{[a;b]} f(x) = \min\{f(a), f(b), f(x_1), \dots, f(x_m)\}$$ &e
+{p} Tiệm cận ngang: &e
+{p} $$\lim_{x \to \pm\infty} f(x) = y_0 \Rightarrow y = y_0$$ &e
+{p} Tiệm cận đứng: &e
+{p} $$\lim_{x \to x_0^{\pm}} f(x) = \pm\infty \Rightarrow x = x_0$$ &e
+{p} Tiệm cận xiên $y = ax + b$ của đồ thị $y = f(x)$: &e
+{p} $$a = \lim_{x \to \pm\infty} \frac{f(x)}{x} \neq 0$$ &e
+{p} $$b = \lim_{x \to \pm\infty} [f(x) - ax]$$ &e
+{p} Hàm bậc ba $y = ax^3 + bx^2 + cx + d$ ($a \neq 0$): &e
+{p} $$y' = 3ax^2 + 2bx + c$$ &e
+{p} $$\Delta' = b^2 - 3ac$$ &e
+{p} - $\Delta' > 0$: hàm số có hai điểm cực trị; $\quad \Delta' \le 0$: hàm số không có cực trị &e
+{p} Tâm đối xứng của đồ thị có hoành độ (nghiệm của $y'' = 6ax + 2b = 0$): &e
+{p} $$x_0 = -\frac{b}{3a}$$ &e
+{p} Hàm phân thức $y = \frac{ax + b}{cx + d}$ ($c \neq 0$, $ad - bc \neq 0$): &e
+{p} $$y' = \frac{ad - bc}{(cx + d)^2}$$ &e
+{p} Tiệm cận đứng: &e
+{p} $$x = -\frac{d}{c}$$ &e
+{p} Tiệm cận ngang: &e
+{p} $$y = \frac{a}{c}$$ &e
+{p} - $ad - bc > 0$: đồng biến trên từng khoảng xác định; $\quad ad - bc < 0$: nghịch biến trên từng khoảng xác định &e
+{p} Tâm đối xứng của đồ thị: &e
+{p} $$I\left(-\frac{d}{c}; \frac{a}{c}\right)$$ &e
+{p} Hàm phân thức $y = \frac{ax^2 + bx + c}{mx + n}$: chia đa thức để viết: &e
+{p} $$y = \alpha x + \beta + \frac{\gamma}{mx + n}$$ &e
+{p} Tiệm cận đứng: &e
+{p} $$x = -\frac{n}{m}$$ &e
+{p} Tiệm cận xiên: &e
+{p} $$y = \alpha x + \beta$$ &e
+@/lv3
+@/lv2
+@/lv1
+@lv1 CHƯƠNG II. CÁC SỐ ĐẶC TRƯNG ĐO MỨC ĐỘ PHÂN TÁN CỦA MẪU SỐ LIỆU GHÉP NHÓM
+@lv2 1. Lịch sử hình thành và phát triển
+{p} Thống kê mô tả hiện đại hình thành mạnh mẽ trong thế kỷ XIX. Francis Galton sử dụng tứ phân vị để mô tả sự dàn trải của dữ liệu quần thể, Karl Pearson (năm 1894) đặt tên "độ lệch chuẩn" (standard deviation) cùng ký hiệu $\sigma$, còn Ronald A. Fisher (năm 1918) đưa ra thuật ngữ "phương sai" (variance). Các số đặc trưng này cho biết dữ liệu tập trung hay dàn trải quanh giá trị trung tâm, bổ sung cho số trung bình, trung vị và mốt đã học ở lớp 11. &e
+@/lv2
+@lv2 2. Các khái niệm cơ bản
+@lv3 Mẫu số liệu ghép nhóm
+{p} Gồm $k$ nhóm $[a_1; a_2), [a_2; a_3), \dots, [a_k; a_{k+1})$ với tần số tương ứng $m_1, m_2, \dots, m_k$ và cỡ mẫu $n = m_1 + m_2 + \dots + m_k$. Giá trị đại diện của mỗi nhóm là $c_i = \frac{a_i + a_{i+1}}{2}$. &e
+@/lv3
+@lv3 Khoảng biến thiên
+{p} Là hiệu giữa đầu mút phải của nhóm cuối cùng và đầu mút trái của nhóm đầu tiên: &e
+{p} $$R = a_{k+1} - a_1$$ &e
+{p} Đại lượng này đo độ dàn trải của toàn bộ mẫu nhưng chỉ phụ thuộc hai giá trị ở hai đầu nên dễ bị ảnh hưởng bởi giá trị bất thường. &e
+@/lv3
+@lv3 Khoảng tứ phân vị
+{p} Đo độ phân tán của $50\%$ số liệu ở giữa mẫu: &e
+{p} $$\Delta_Q = Q_3 - Q_1$$ &e
+{p} Đại lượng này ít bị ảnh hưởng bởi các giá trị quá lớn hoặc quá bé hơn khoảng biến thiên. &e
+@/lv3
+@lv3 Phương sai
+{p} Ký hiệu $s^2$, là trung bình cộng của bình phương độ lệch giữa giá trị đại diện của mỗi nhóm và số trung bình $\bar{x}$, có tính đến tần số của từng nhóm. &e
+@/lv3
+@lv3 Độ lệch chuẩn
+{p} Có cùng đơn vị đo với số liệu: &e
+{p} $$s = \sqrt{s^2}$$ &e
+{p} Phương sai và độ lệch chuẩn càng nhỏ thì số liệu càng tập trung quanh số trung bình; càng lớn thì số liệu càng phân tán. &e
+@/lv3
+@lv3 So sánh độ phân tán của hai mẫu
+{p} Với hai mẫu có cùng đơn vị đo, mẫu có độ lệch chuẩn (hoặc khoảng tứ phân vị) nhỏ hơn thì ít phân tán hơn, tức là đồng đều và ổn định hơn. &e
+@/lv3
+{img} "/assets/content/gt12_hinh2.png" center &n Hình 2.1: Biểu đồ cột tần số của mẫu số liệu ghép nhóm cỡ mẫu n = 50 với khoảng biến thiên R và khoảng tứ phân vị.
+@/lv2
+@lv2 3. Hệ thống công thức trọng tâm
+@lv3 Công thức tính các số đặc trưng đo mức độ phân tán (cỡ mẫu $n = m_1 + m_2 + \dots + m_k$, tần số tích lũy $cf_i = m_1 + \dots + m_i$, $cf_0 = 0$)
+{p} Khoảng biến thiên: &e
+{p} $$R = a_{k+1} - a_1$$ &e
+{p} Khoảng tứ phân vị: &e
+{p} $$\Delta_Q = Q_3 - Q_1$$ &e
+{p} trong đó $Q_1$ (với $[a_p; a_{p+1})$ là nhóm đầu tiên có $cf_p \ge \frac{n}{4}$): &e
+{p} $$Q_1 = a_p + \frac{\frac{n}{4} - cf_{p-1}}{m_p} \cdot (a_{p+1} - a_p)$$ &e
+{p} và $Q_3$ (với $[a_q; a_{q+1})$ là nhóm đầu tiên có $cf_q \ge \frac{3n}{4}$): &e
+{p} $$Q_3 = a_q + \frac{\frac{3n}{4} - cf_{q-1}}{m_q} \cdot (a_{q+1} - a_q)$$ &e
+{p} Số trung bình cộng: &e
+{p} $$\bar{x} = \frac{m_1c_1 + m_2c_2 + \dots + m_kc_k}{n}$$ &e
+{p} Phương sai: &e
+{p} $$s^2 = \frac{m_1(c_1 - \bar{x})^2 + m_2(c_2 - \bar{x})^2 + \dots + m_k(c_k - \bar{x})^2}{n}$$ &e
+{p} Công thức rút gọn: &e
+{p} $$s^2 = \frac{m_1c_1^2 + m_2c_2^2 + \dots + m_kc_k^2}{n} - \bar{x}^2$$ &e
+{p} Độ lệch chuẩn: &e
+{p} $$s = \sqrt{s^2}$$ &e
+@/lv3
+@/lv2
+@/lv1
+@lv1 CHƯƠNG III. NGUYÊN HÀM VÀ TÍCH PHÂN
+@lv2 1. Lịch sử hình thành và phát triển
+{p} Phương pháp vét cạn của Archimedes (thế kỷ III TCN) dùng vô số hình nhỏ để tính diện tích hình viên phân parabol, được xem là tiền thân của tích phân. Đầu thế kỷ XVII, Bonaventura Cavalieri phát triển nguyên lý tính thể tích bằng các lát cắt song song. Cuối thế kỷ XVII, Newton và Leibniz chỉ ra mối liên hệ giữa đạo hàm và tích phân (định lí cơ bản của giải tích); Leibniz đưa ra ký hiệu $\int$ (chữ S kéo dài, viết tắt của từ "summa" nghĩa là tổng). Năm 1854, Bernhard Riemann định nghĩa tích phân chặt chẽ qua giới hạn của các tổng, gọi là tổng Riemann. &e
+@/lv2
+@lv2 2. Các khái niệm cơ bản
+@lv3 Nguyên hàm
+{p} Cho hàm số $f(x)$ xác định trên $K$. Hàm số $F(x)$ là nguyên hàm của $f(x)$ trên $K$ nếu $F'(x) = f(x)$ với mọi $x \in K$. Nếu $F(x)$ là một nguyên hàm thì mọi nguyên hàm của $f(x)$ đều có dạng $F(x) + C$ ($C \in \mathbb{R}$), ký hiệu: &e
+{p} $$\int f(x)\,dx = F(x) + C$$ &e
+@/lv3
+@lv3 Tính chất của nguyên hàm
+{p} $$\int k f(x)\,dx = k\int f(x)\,dx \quad (k \neq 0)$$ &e
+{p} $$\int [f(x) \pm g(x)]\,dx = \int f(x)\,dx \pm \int g(x)\,dx$$ &e
+@/lv3
+@lv3 Tích phân
+{p} Cho $f(x)$ liên tục trên $[a; b]$ và $F(x)$ là một nguyên hàm của $f(x)$ trên $[a; b]$. Hiệu số $F(b) - F(a)$ gọi là tích phân từ $a$ đến $b$ của $f(x)$ (công thức Newton–Leibniz): &e
+{p} $$\int_a^b f(x)\,dx = F(b) - F(a)$$ &e
+@/lv3
+@lv3 Tính chất của tích phân
+{p} $$\int_a^a f(x)\,dx = 0$$ &e
+{p} $$\int_a^b f(x)\,dx = -\int_b^a f(x)\,dx$$ &e
+{p} $$\int_a^b f(x)\,dx = \int_a^c f(x)\,dx + \int_c^b f(x)\,dx$$ &e
+{p} Tính chất tuyến tính tương tự như nguyên hàm. &e
+@/lv3
+@lv3 Ý nghĩa hình học của tích phân
+{p} Nếu $f(x) \ge 0$ trên $[a; b]$ thì $\int_a^b f(x)\,dx$ là diện tích hình thang cong giới hạn bởi đồ thị $y = f(x)$, trục $Ox$ và hai đường thẳng $x = a$, $x = b$. &e
+@/lv3
+@lv3 Diện tích hình phẳng
+{p} Hình phẳng giới hạn bởi đồ thị hai hàm số liên tục $y = f(x)$, $y = g(x)$ và hai đường thẳng $x = a$, $x = b$ có diện tích: &e
+{p} $$S = \int_a^b |f(x) - g(x)|\,dx$$ &e
+@/lv3
+@lv3 Thể tích vật thể
+{p} Vật thể nằm giữa hai mặt phẳng $x = a$ và $x = b$, mặt phẳng vuông góc với $Ox$ tại điểm $x$ cắt vật thể theo thiết diện có diện tích $S(x)$ liên tục thì thể tích là: &e
+{p} $$V = \int_a^b S(x)\,dx$$ &e
+{p} Khối tròn xoay sinh bởi hình phẳng giới hạn bởi $y = f(x)$, trục $Ox$, $x = a$, $x = b$ khi quay quanh $Ox$ có thể tích: &e
+{p} $$V = \pi\int_a^b [f(x)]^2\,dx$$ &e
+@/lv3
+@lv3 Ứng dụng trong vật lí
+{p} Vận tốc $v(t)$ là đạo hàm của quãng đường $s(t)$ nên $s(t)$ là một nguyên hàm của $v(t)$; quãng đường vật đi được trong khoảng thời gian $[t_1; t_2]$ là: &e
+{p} $$s = \int_{t_1}^{t_2} |v(t)|\,dt$$ &e
+@/lv3
+@lv3 Đổi biến số và tích phân từng phần (bổ trợ)
+{p} Hai phương pháp mở rộng để tính tích phân của hàm hợp và tích của hai hàm, xem công thức ở bảng bên dưới. &e
+@/lv3
+{img} "/assets/content/gt12_hinh3.png" center &n Hình 3.1: Diện tích hình phẳng giới hạn bởi hai đồ thị y = f(x), y = g(x) và thể tích khối tròn xoay sinh bởi đồ thị y = f(x) quay quanh trục Ox.
+@/lv2
+@lv2 3. Hệ thống công thức trọng tâm
+@lv3 Bảng nguyên hàm, tích phân và ứng dụng ($C \in \mathbb{R}$)
+{p} Nguyên hàm của hàm lũy thừa: &e
+{p} $$\int 0\,dx = C$$ &e
+{p} $$\int 1\,dx = x + C$$ &e
+{p} $$\int x^{\alpha}\,dx = \frac{x^{\alpha + 1}}{\alpha + 1} + C \quad (\alpha \neq -1)$$ &e
+{p} $$\int \frac{1}{x}\,dx = \ln|x| + C$$ &e
+{p} $$\int \frac{1}{x^2}\,dx = -\frac{1}{x} + C$$ &e
+{p} $$\int \frac{1}{\sqrt{x}}\,dx = 2\sqrt{x} + C$$ &e
+{p} Nguyên hàm của hàm lượng giác: &e
+{p} $$\int \cos x\,dx = \sin x + C$$ &e
+{p} $$\int \sin x\,dx = -\cos x + C$$ &e
+{p} $$\int \frac{1}{\cos^2 x}\,dx = \tan x + C$$ &e
+{p} $$\int \frac{1}{\sin^2 x}\,dx = -\cot x + C$$ &e
+{p} Nguyên hàm của hàm mũ: &e
+{p} $$\int e^x\,dx = e^x + C$$ &e
+{p} $$\int a^x\,dx = \frac{a^x}{\ln a} + C \quad (0 < a \neq 1)$$ &e
+{p} Công thức Newton–Leibniz: &e
+{p} $$\int_a^b f(x)\,dx = F(x)\Big|_a^b = F(b) - F(a)$$ &e
+{p} Diện tích hình phẳng: &e
+{p} $$S = \int_a^b |f(x) - g(x)|\,dx$$ &e
+{p} Diện tích hình thang cong: &e
+{p} $$S = \int_a^b |f(x)|\,dx$$ &e
+{p} Thể tích: &e
+{p} Vật thể có diện tích thiết diện $S(x)$: &e
+{p} $$V = \int_a^b S(x)\,dx$$ &e
+{p} Khối tròn xoay quanh trục $Ox$: &e
+{p} $$V = \pi\int_a^b [f(x)]^2\,dx$$ &e
+{p} Quãng đường và vận tốc: &e
+{p} $$s = \int_{t_1}^{t_2} |v(t)|\,dt$$ &e
+{p} Vận tốc ($a(t)$ là gia tốc): &e
+{p} $$v(t) = \int a(t)\,dt$$ &e
+{p} Đổi biến số (bổ trợ): &e
+{p} $$\int_a^b f(u(x))\,u'(x)\,dx = \int_{u(a)}^{u(b)} f(u)\,du$$ &e
+{p} Tích phân từng phần (bổ trợ): &e
+{p} $$\int_a^b u(x)\,v'(x)\,dx = \Big[u(x)v(x)\Big]_a^b - \int_a^b u'(x)\,v(x)\,dx$$ &e
+@/lv3
+@/lv2
+@/lv1
+@lv1 CHƯƠNG IV. XÁC SUẤT CÓ ĐIỀU KIỆN
+@lv2 1. Lịch sử hình thành và phát triển
+{p} Lý thuyết xác suất bắt đầu từ cuộc trao đổi thư giữa Blaise Pascal và Pierre de Fermat năm 1654 về các trò chơi may rủi. Thomas Bayes (1701–1761) nghiên cứu cách cập nhật xác suất khi có thêm thông tin; công trình của ông được Richard Price công bố năm 1763 sau khi ông qua đời và về sau mang tên công thức Bayes. Pierre-Simon Laplace tổng quát hóa và phổ biến phương pháp này từ cuối thế kỷ XVIII, còn Andrey Kolmogorov (năm 1933) xây dựng xác suất trên hệ tiên đề chặt chẽ, trong đó xác suất có điều kiện là khái niệm nền tảng. &e
+@/lv2
+@lv2 2. Các khái niệm cơ bản
+@lv3 Xác suất có điều kiện
+{p} Cho hai biến cố $A$ và $B$ với $P(B) > 0$. Xác suất của $A$ với điều kiện $B$ đã xảy ra, ký hiệu $P(A \mid B)$, được tính bởi: &e
+{p} $$P(A \mid B) = \frac{P(A \cap B)}{P(B)}$$ &e
+@/lv3
+@lv3 Công thức nhân xác suất
+{p} $$P(A \cap B) = P(B) \cdot P(A \mid B) \quad (P(B) > 0)$$ &e
+{p} $$P(A \cap B) = P(A) \cdot P(B \mid A) \quad (P(A) > 0)$$ &e
+@/lv3
+@lv3 Tính chất của xác suất có điều kiện
+{p} $$0 \le P(A \mid B) \le 1$$ &e
+{p} $$P(\overline{A} \mid B) = 1 - P(A \mid B)$$ &e
+{p} Hai biến cố $A$, $B$ với $P(B) > 0$ độc lập khi và chỉ khi: &e
+{p} $$P(A \mid B) = P(A)$$ &e
+{p} tức là: &e
+{p} $$P(A \cap B) = P(A) \cdot P(B)$$ &e
+@/lv3
+@lv3 Công thức xác suất toàn phần
+{p} Với hai biến cố $A$, $B$ và $0 < P(B) < 1$ thì: &e
+{p} $$P(A) = P(B) \cdot P(A \mid B) + P(\overline{B}) \cdot P(A \mid \overline{B})$$ &e
+{p} Tổng quát, nếu $B_1, B_2, \dots, B_n$ đôi một xung khắc, có hợp là không gian mẫu và $P(B_i) > 0$ thì: &e
+{p} $$P(A) = \sum_{i=1}^{n} P(B_i) \cdot P(A \mid B_i)$$ &e
+@/lv3
+@lv3 Công thức Bayes
+{p} Dùng để tính ngược xác suất của nguyên nhân khi đã biết kết quả: với $P(A) > 0$ và $P(B) > 0$ thì: &e
+{p} $$P(B \mid A) = \frac{P(B) \cdot P(A \mid B)}{P(A)}$$ &e
+@/lv3
+@lv3 Sơ đồ hình cây
+{p} Công cụ trực quan để tính xác suất: nhân các xác suất dọc theo một nhánh để được xác suất của biến cố giao, cộng các nhánh cùng dẫn đến một biến cố để được xác suất toàn phần. &e
+@/lv3
+{img} "/assets/content/gt12_hinh4.png" center &n Hình 4.1: Sơ đồ hình cây tính xác suất toàn phần P(A) và xác suất có điều kiện P(B|A) theo công thức Bayes.
+@/lv2
+@lv2 3. Hệ thống công thức trọng tâm
+@lv3 Các công thức xác suất có điều kiện
+{p} Xác suất có điều kiện ($P(B) > 0$): &e
+{p} $$P(A \mid B) = \frac{P(A \cap B)}{P(B)}$$ &e
+{p} Khi các kết quả đồng khả năng: &e
+{p} $$P(A \mid B) = \frac{n(A \cap B)}{n(B)}$$ &e
+{p} Công thức nhân: &e
+{p} $$P(A \cap B) = P(B) \cdot P(A \mid B) = P(A) \cdot P(B \mid A)$$ &e
+{p} Biến cố đối: &e
+{p} $$P(\overline{A} \mid B) = 1 - P(A \mid B)$$ &e
+{p} Hai biến cố độc lập ($P(B) > 0$): &e
+{p} $$P(A \cap B) = P(A) \cdot P(B) \Leftrightarrow P(A \mid B) = P(A)$$ &e
+{p} Công thức xác suất toàn phần: &e
+{p} $$P(A) = P(B) \cdot P(A \mid B) + P(\overline{B}) \cdot P(A \mid \overline{B})$$ &e
+{p} Với $B_1, \dots, B_n$ là hệ biến cố đầy đủ: &e
+{p} $$P(A) = \sum_{i=1}^{n} P(B_i) \cdot P(A \mid B_i)$$ &e
+{p} Công thức Bayes: &e
+{p} $$P(B \mid A) = \frac{P(B) \cdot P(A \mid B)}{P(A)} = \frac{P(B) \cdot P(A \mid B)}{P(B) \cdot P(A \mid B) + P(\overline{B}) \cdot P(A \mid \overline{B})}$$ &e
+{p} $$P(B_j \mid A) = \frac{P(B_j) \cdot P(A \mid B_j)}{\sum_{i=1}^{n} P(B_i) \cdot P(A \mid B_i)}$$ &e
+@/lv3
+@/lv2
+@/lv1

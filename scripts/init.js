@@ -1,5 +1,5 @@
-import { loadAndRender } from './render.js';
 const BASE = new URL('..', import.meta.url).href;
+import { loadAndRender } from `${BASE}/scripts/render.js`;
 window.MathJax = {
     tex: {
         inlineMath: [['$', '$'], ['\\(', '\\)']],

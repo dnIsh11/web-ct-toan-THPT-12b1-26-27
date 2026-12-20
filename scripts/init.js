@@ -1,4 +1,4 @@
-import { loadAndRender } from './scripts/render.js';
+import { loadAndRender } from './render.js';
 const BASE = new URL('..', import.meta.url).href;
 window.MathJax = {
     tex: {

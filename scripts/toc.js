@@ -143,7 +143,7 @@
             { button: document.getElementById('daiso'),   list: document.getElementById('ldaiso'), content: document.querySelector('.body #content-so')},
             { button: document.getElementById('hinhhoc'), list: document.getElementById('lhinhhoc'), content: document.querySelector('.body #content-hi')}
         ];
-        if (tab[0]===null){return 0;}
+        if (tabs[0].button===null){return 0;}
         const params = new URLSearchParams(location.search);
         const type = params.get("type");
         function show(index) {

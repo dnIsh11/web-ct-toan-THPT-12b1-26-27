@@ -5,7 +5,7 @@
   const SEARCH_URL  = "/search";   // trang kết quả khi nhấn Enter mà không chọn gợi ý
   const MAX_RESULTS = 8;
  
-  const data = await fetch("./data/search_data.json");
+  const data = await fetch("../data/search_data.json");
   const DATA = await data.json();
  
   const root  = document.querySelector(".site-search");

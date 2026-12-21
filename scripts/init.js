@@ -1,5 +1,4 @@
 import { loadAndRender } from './render.js';
-const BASE = new URL('..', import.meta.url).href;
 window.MathJax = {
     tex: {
         inlineMath: [['$', '$'], ['\\(', '\\)']],
@@ -8,8 +7,8 @@ window.MathJax = {
 };
 
 const SCRIPTS = [
-    '/scripts/toc.js',
-    '/scripts/search.js'
+    '../scripts/toc.js',
+    '../scripts/search.js'
 ]
 const STYLES = []
 
@@ -36,16 +35,16 @@ export function standard_render(){
     </span>
 </a>
 <nav class="topbox">
-<a href='${BASE}index.html'>
+<a href='./index.html'>
 <button>Trang chủ</button>
 </a>
-<a href='${BASE}pages/l10.html'>
+<a href='./l10.html'>
 <button>Lớp 10</button>
 </a>
-<a href='${BASE}pages/l11.html'>
+<a href='./l11.html'>
 <button>Lớp 11</button>
 </a>
-<a href='${BASE}pages/l12.html'>
+<a href='./l12.html'>
 <button>Lớp 12</button>
 </a>
 </nav>

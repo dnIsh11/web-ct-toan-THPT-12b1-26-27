@@ -8,8 +8,8 @@ window.MathJax = {
 };
 
 const SCRIPTS = [
-    './toc.js',
-    './search.js'
+    '/scripts/toc.js',
+    '/scripts/search.js'
 ]
 const STYLES = []
 
@@ -36,16 +36,16 @@ export function standard_render(){
     </span>
 </a>
 <nav class="topbox">
-<a href='./index.html'>
+<a href='${BASE}index.html'>
 <button>Trang chủ</button>
 </a>
-<a href='./pages/l10.html'>
+<a href='${BASE}pages/l10.html'>
 <button>Lớp 10</button>
 </a>
-<a href='./pages/l11.html'>
+<a href='${BASE}pages/l11.html'>
 <button>Lớp 11</button>
 </a>
-<a href='./pages/l12.html'>
+<a href='${BASE}pages/l12.html'>
 <button>Lớp 12</button>
 </a>
 </nav>
@@ -63,7 +63,6 @@ export function standard_render(){
 
     const header =
 `
-<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -212,7 +211,7 @@ export async function init() {
     STYLES.forEach(loadStyle);
     for (const src of SCRIPTS) {
         try {
-            await loadScript(src);
+            await loadScript(BASE+src);
         } catch (err) {
             console.error(err);
         }

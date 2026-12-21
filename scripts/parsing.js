@@ -1,7 +1,7 @@
 function parseImg(inner){
     const m = inner.match(/"([^"]*)"\s*\s*(left|center|right)\s*\s*&n([^\r\n]*)/i);
     if (m === null) {console.error("ảnh không hợp lệ"); return ""}
-    return {type:"img",src:m[1],align:m[2],name:m[3].trim()};
+    return {type:"img",src:".."+m[1],align:m[2],name:m[3].trim()};
 }
 
 function parseParts(text,lv){

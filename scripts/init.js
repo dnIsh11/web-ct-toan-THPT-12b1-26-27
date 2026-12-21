@@ -36,7 +36,7 @@ export function standard_render(){
     htmlblock.innerHTML = 
 `
 <a class="site-logo" href="./index.html">
-    <span class="logo-mark" aria-hidden="true">π</span>
+    <span class="logo-mark" aria-hidden="true"><img src='../assets/icon.svg'></img></span>
     <span class="logo-text">
         <strong>TOÁN HỌC TOÀN DIỆN</strong>
         <small>Bách khoa Toán học phổ thông</small>
@@ -74,12 +74,13 @@ export function standard_render(){
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="icon" href="../favicon.ico">
 `;
 
 
     FOOTER.innerHTML = 
 `
-<h4>Nhóm trại giáo dưỡng</h4>
+<h4>Nhóm Toán học toàn diện</h4>
 <p>Toán học toàn diện - bách khoa toán học THPT</p>
 `;
 
@@ -224,7 +225,8 @@ export async function init() {
         }
     }
     if (window.MathJax?.typesetPromise) {
-    await MathJax.typesetClear?.();
-    await MathJax.typesetPromise([containerEl]);
+        const containerEl = document.querySelector('.body');
+        await MathJax.typesetClear?.();
+        await MathJax.typesetPromise([containerEl]);
     }
 }

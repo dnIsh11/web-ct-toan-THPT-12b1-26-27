@@ -30,14 +30,28 @@ header {
 .site-logo:hover { text-decoration: none; }
 
 .logo-mark {
-    display: grid;
+    /* display: grid;
     place-items: center;
     width: 2.9rem;
     height: 2.9rem;
     border: 2px solid var(--accent);
     border-radius: 50%;
     font: italic 700 1.8rem/1 var(--serif);
-    color: var(--accent);
+    color: var(--accent); */
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.9rem;
+    height: 2.9rem;
+    flex-shrink: 0; 
+}
+
+.logo-mark img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
 }
 
 .logo-text { display: flex; flex-direction: column; line-height: 1.25; }

@@ -210,7 +210,7 @@ export async function init() {
     STYLES.forEach(loadStyle);
     for (const src of SCRIPTS) {
         try {
-            await loadScript(BASE+src);
+            await loadScript(src);
         } catch (err) {
             console.error(err);
         }

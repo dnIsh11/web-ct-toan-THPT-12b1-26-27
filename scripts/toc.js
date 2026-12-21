@@ -1,6 +1,9 @@
 (function () {
     'use strict';
 
+    const url = new URL('https://example.com');
+    const fileName = decodeURIComponent(url.pathname.split('/').pop());
+    if (fileName!=="index.html"){
     const NAV = '.linkcontainer';
     const OFFSET = 150;                       // tiêu đề chạm vạch này (px từ mép trên) là "đang đọc"
     const EXPANDED = 'vector-toc-list-item-expanded';
@@ -166,4 +169,4 @@
             show(1);
         }
     }
-})();
+}})();

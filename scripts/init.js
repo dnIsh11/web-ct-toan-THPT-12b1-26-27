@@ -223,22 +223,8 @@ export async function init() {
             console.error(err);
         }
     }
-    safeTypeset()
-}
-
-function safeTypeset(targetElement = document.body) {
-  if (window.MathJax && MathJax.startup) {
-    // Wait for initial startup to finish, then typeset the new content
-    MathJax.startup.promise.then(() => {
-      MathJax.typesetPromise([targetElement]).catch((err) => {
-        console.error('MathJax typeset failed:', err);
-      });
-    });
-  } else {
-    // If MathJax hasn't even initialized yet, wait for the script's load event
-    const mjScript = document.getElementById('MathJax-script');
-    if (mjScript) {
-      mjScript.addEventListener('load', () => safeTypeset(targetElement), { once: true });
+    if (window.MathJax?.typesetPromise) {
+    await MathJax.typesetClear?.();
+    await MathJax.typesetPromise([containerEl]);
     }
-  }
 }

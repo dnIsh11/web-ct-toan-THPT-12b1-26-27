@@ -3,7 +3,15 @@ window.MathJax = {
     tex: {
         inlineMath: [['$', '$'], ['\\(', '\\)']],
         displayMath: [['$$', '$$'], ['\\[', '\\]']]
-    }
+    },
+    chtml: {
+        matchFontHeight: false,
+        scale: 1.25
+    },
+    svg: {
+        matchFontHeight: false,
+        scale: 1.25
+  }
 };
 
 const SCRIPTS = [

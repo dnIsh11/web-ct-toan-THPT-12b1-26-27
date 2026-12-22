@@ -130,7 +130,7 @@ export function render_single_opt_pages(html_name, data_path = []) {
     SIDEBAR.innerHTML = sidebar;
     CONTENT.innerHTML = content;
             await Promise.all([
-                loadAndRender(data_path[0], ".body #content-so", "#ldaiso"),
+                loadAndRender(data_path, ".body #content-so", "#ldaiso"),
             ]);
             resolve();
         };

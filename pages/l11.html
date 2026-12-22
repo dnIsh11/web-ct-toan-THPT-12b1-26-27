@@ -6,8 +6,8 @@
     <link rel="stylesheet" href="../styles/main.css">
     <script type="module">
         import * as i from '../scripts/init.js';
-        const renderPromise = i.render_content_pages('Lớp 11', ['../data/lop11-so.json', '../data/lop11-hi.json']);
-        i.init(renderPromise);
+        const renderPromise = await i.render_content_pages('Lớp 11', ['../data/lop11-so.json', '../data/lop11-hi.json']);
+        await i.init(renderPromise);
     </script>
 </head>
 <body>

@@ -32,9 +32,9 @@ body {
     background-color: var(--bg);
 
     /* nền kẻ ô */
-    background-image:
+    /* background-image:
         linear-gradient(rgba(31, 78, 121, .045) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(31, 78, 121, .045) 1px, transparent 1px);
+        linear-gradient(90deg, rgba(31, 78, 121, .045) 1px, transparent 1px); */
     background-size: 24px 24px;
     color: var(--ink);
     font: 1.0625rem/1.7 var(--serif);

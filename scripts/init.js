@@ -20,11 +20,15 @@ const SCRIPTS = [
 ]
 const STYLES = []
 
-const mathJaxScript = document.createElement('script');
-mathJaxScript.src = 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js';
-mathJaxScript.id = 'MathJax-script';
-mathJaxScript.async = true;
-document.head.appendChild(mathJaxScript);
+const mathJaxReady = new Promise((resolve, reject) => {
+    const mathJaxScript = document.createElement('script');
+    mathJaxScript.src = 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js';
+    mathJaxScript.id = 'MathJax-script';
+    mathJaxScript.async = true;
+    mathJaxScript.onload = () => resolve(window.MathJax);
+    mathJaxScript.onerror = reject;
+    document.head.appendChild(mathJaxScript);
+});
 
 export function standard_render(){
     // ô tìm kiếm
@@ -87,9 +91,11 @@ export function standard_render(){
     HEAD.insertAdjacentHTML("beforeend",header);
 }
 
-export async function render_single_opt_pages(html_name, data_path){
-    const insertbody = () => {
-    standard_render()
+
+export function render_single_opt_pages(html_name, data_path = []) {
+    return new Promise((resolve) => {
+        const insertbody = async () => {
+            standard_render();
     const sidebar = 
 `
 <h2>Mục lục</h2>
@@ -123,22 +129,24 @@ export async function render_single_opt_pages(html_name, data_path){
 
     SIDEBAR.innerHTML = sidebar;
     CONTENT.innerHTML = content;
+            await Promise.all([
+                loadAndRender(data_path[0], ".body #content-so", "#ldaiso"),
+            ]);
+            resolve();
+        };
 
-    loadAndRender(data_path, ".body #content-so", "#ldaiso");
-    }
-
-
-    if (document.readyState === "loading") {
-        document.addEventListener("DOMContentLoaded", insertbody);
-    } else {
-        insertbody();
-    }
+        if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", insertbody);
+        } else {
+            insertbody();
+        }
+    });
 }
 
-
-export async function render_content_pages(html_name, data_path=[]){
-    const insertbody = () => {
-    standard_render()
+export function render_content_pages(html_name, data_path = []) {
+    return new Promise((resolve) => {
+        const insertbody = async () => {
+            standard_render();
     const sidebar = 
 `
 <h2>Mục lục</h2>
@@ -172,20 +180,21 @@ export async function render_content_pages(html_name, data_path=[]){
 
     SIDEBAR.innerHTML = sidebar;
     CONTENT.innerHTML = content;
+            await Promise.all([
+                loadAndRender(data_path[0], ".body #content-so", "#ldaiso"),
+                loadAndRender(data_path[1], ".body #content-hi", "#lhinhhoc")
+            ]);
+            resolve();
+        };
 
-    loadAndRender(data_path[0], ".body #content-so", "#ldaiso");
-    loadAndRender(data_path[1], ".body #content-hi", "#lhinhhoc");
-    }
-
-
-    if (document.readyState === "loading") {
-        document.addEventListener("DOMContentLoaded", insertbody);
-    } else {
-        insertbody();
-    }
-
-    
+        if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", insertbody);
+        } else {
+            insertbody();
+        }
+    });
 }
+
 
 window.addEventListener('load', () => {
   const loader = document.getElementById('loading-screen');
@@ -215,7 +224,7 @@ return new Promise((resolve, reject) => {
 }
 
 
-export async function init() {
+export async function init(contentReadyPromise) {
     STYLES.forEach(loadStyle);
     for (const src of SCRIPTS) {
         try {
@@ -224,9 +233,17 @@ export async function init() {
             console.error(err);
         }
     }
-    if (window.MathJax?.typesetPromise) {
-        const containerEl = document.querySelector('.body');
-        await MathJax.typesetClear?.();
-        await MathJax.typesetPromise([containerEl]);
+
+    if (contentReadyPromise) await contentReadyPromise;
+    await mathJaxReady;
+
+    if (window.MathJax?.startup?.promise) {
+        await window.MathJax.startup.promise;
+    }
+
+    const containerEl = document.querySelector('.body');
+    if (containerEl && window.MathJax?.typesetPromise) {
+        window.MathJax.typesetClear?.([containerEl]);
+        await window.MathJax.typesetPromise([containerEl]);
     }
 }

@@ -6,7 +6,8 @@
     <link rel="stylesheet" href="../styles/main.css">
     <script type="module">
         import * as i from '../scripts/init.js';
-        await i.render_single_opt_pages('Về chúng tôi', '../data/abt_us.json');i.init();
+        const renderPromise = i.render_single_opt_pages('Về chúng tôi', '../data/abt_us.json');
+        i.init(renderPromise);
     </script>
 </head>
 <body>
